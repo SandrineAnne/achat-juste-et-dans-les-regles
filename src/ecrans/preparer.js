@@ -114,8 +114,9 @@ function ecranRegles(m) {
     champ(a, 'conditionEnv', 'Condition demandée à l’entreprise', { lignes: 2, aide: 'Proposition à adapter.' }),
     el('h2', {}, 'La réponse des entreprises'), el('div', { class: 'duo' }, champ(a, 'dateLimite', 'Réponse attendue avant le', { type: 'date', aide: delaiDesAutres() || null }), consultation ? champ(a, 'heureLimite', 'Heure limite') : champ(a, 'courriel', 'Adresse courriel de réponse')),
     champ(a, 'piecesExigees', 'Pièces exigées', { lignes: 2, aide: 'Une ligne par pièce. Une pièce exigée qui manque peut faire rejeter l’offre : n’exigez que le nécessaire.', apres: relire }), avis,
-    champ(a, 'signataire', 'Signataire', { aide: 'Nom et fonction.' }));
-  m.append(...(consultation ? reglesConsultation(a, relire) : [champ(a, 'contact', 'Service à contacter pour les questions')]));
+    champ(a, 'signataire', 'Signataire', { aide: 'Nom et fonction.' }),
+    el('p', { class: 'info' }, 'Une date à tenir ? ', el('button', { type: 'button', class: 'lien', onclick: () => allerA('calendrier', 0) }, 'Le calendrier à l’envers'), ' calcule quand lancer l’achat.'));
+  m.append(...(consultation ? reglesConsultation(a, relire) : [champ(a, 'contact', 'Service à contacter pour les questions')]), el('h2', {}, 'La décision'), blocDecideur(() => afficherEtape(false)));
   textesDeLEtape(consultation ? ['R. 2152-7', 'R. 2152-11', 'L. 2152-7', 'L. 2112-2', 'R. 2123-4', 'R. 2123-5', 'R. 2143-3', 'R. 2151-1', 'R. 2152-2', 'L. 2113-10', 'L. 2113-11', 'R. 2112-10', 'R. 2112-11', 'R. 2191-3', 'R. 2191-7', 'R. 2191-33', 'R. 312-11', AJ.familles.ccagPour(a.famille, a.nature).penalite] : ['R. 2122-8', 'D. 8222-5', 'R. 2192-10', 'L. 2152-7']);
   relire();
 }
@@ -150,7 +151,7 @@ function ecranDocuments(m) {
   const a = etat.achat, d = actualiserDemarche();
   m.append(el('h1', {}, 'Les documents'));
   if (d.erreur || d.type === 'formalisee') { m.append(resultatDemarche(), el('button', { type: 'button', class: 'bouton', onclick: () => allerA('preparer', 0) }, 'Revenir à l’achat')); textesDeLEtape([]); return; }
-  const docs = AJ.trames.documentsPour(a, d.type), vides = AJ.trames.manquants(docs);
+  const docs = AJ.trames.documentsPour(a, d.type).concat(a.decideur === 'avant' ? [AJ.deliberation.deliberationAvant(a)] : [], [AJ.deliberation.pageDecider(a, null)]), vides = AJ.trames.manquants(docs);
   const conflits = AJ.controles.contradictions(docs.map(x => ({ nom: x.nom, texte: AJ.trames.texteDe(x) })));
   m.append(el('p', { class: 'chapo' }, vides.length ? 'Ce qui manque est en jaune (' + vides.length + '). Cliquez dessus pour le remplir.' : 'Tout est rempli. Relisez-les avant de les envoyer.'));
   if (d.type === 'devis') { const x = listeAlertes(docs.flatMap(k => AJ.controles.alertesProcedure(AJ.trames.texteDe(k)))); if (x) m.append(x); }
@@ -161,9 +162,12 @@ function ecranDocuments(m) {
 }
 
 // ——— Fichier de travail ———
-const CLES_ACHAT = ['acheteurId', 'abords', 'siret', 'comptable', 'cpv', 'cpvNom', 'lieuInsee', 'lieuCommune', 'motsComparables', 'commune', 'adresse', 'objet', 'famille', 'nature', 'cas', 'montant', 'autres', 'date', 'justification', 'lieu', 'contexte', 'attendu', 'contraintes', 'delai', 'intervention', 'visite', 'conditionEnv', 'dateLimite', 'heureLimite', 'courriel', 'piecesExigees', 'signataire', 'contact', 'profil', 'dateQuestions', 'capacites', 'lots', 'raisonLots', 'negociation', 'tribunal', 'duree', 'formePrix', 'revision', 'indice', 'formuleRevision', 'delaiCourt', 'avance', 'retenue', 'penalite'];
+const CLES_ACHAT = ['decideur', 'delegation', 'chapitre', 'seance', 'acheteurId', 'abords', 'siret', 'comptable', 'cpv', 'cpvNom', 'lieuInsee', 'lieuCommune', 'motsComparables', 'commune', 'adresse', 'objet', 'famille', 'nature', 'cas', 'montant', 'autres', 'date', 'justification', 'lieu', 'contexte', 'attendu', 'contraintes', 'delai', 'intervention', 'visite', 'conditionEnv', 'dateLimite', 'heureLimite', 'courriel', 'piecesExigees', 'signataire', 'contact', 'profil', 'dateQuestions', 'capacites', 'lots', 'raisonLots', 'negociation', 'tribunal', 'duree', 'formePrix', 'revision', 'indice', 'formuleRevision', 'delaiCourt', 'avance', 'retenue', 'penalite'];
+// RG-57 : le suivi et le calendrier voyagent avec l'achat. Mêmes précautions à la lecture : clés connues, texte ou nombre.
+const CLES_SUIVI = [...new Set(['entreprise', 'montant', 'cahier', 'demarche', 'notification', 'debut', 'fin', 'avis', 'pv', 'reception', 'reserves', 'listeReserves', 'finReserves', 'livraison', 'issue', 'baissePrix', 'admission', 'recue', 'executee', 'factureFausse', 'interrompue', 'completee', 'retenue', ...Object.keys(AJ.courriers.DOCS).flatMap(k => AJ.courriers.champsDe(k).map(c => c.cle))])];
+const choisirCles = (x, cles) => Object.fromEntries(cles.filter(k => x && x[k] != null && x[k] !== '').map(k => [k, x[k]]));
 function enregistrerTravail() {
-  const a = etat.achat, sortie = { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres } };
+  const a = etat.achat, sortie = { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees } };
   telecharger(BIB.strToU8(JSON.stringify(sortie, null, 1)), AJ.word.nomFichier('Achat juste - ' + (a.objet || 'achat')) + '.json', 'application/json');
   etat.enregistre = true;
 }
@@ -180,10 +184,17 @@ function lireTravail(texte) {
   const qui = a.acheteurId ? AJ.ref.acheteur(a.acheteurId) : null; if (qui) a.genre = qui.genre; else a.acheteurId = '';
   if (a.cpv && !AJ.ref.libelleCPV(a.cpv)) a.cpv = a.cpvNom = '';
   if (a.criteres) a.criteres.forEach(c => { c.prix = c.prix === true; c.env = c.env === true; });
-  return a;
+  a.suite = lireSuite(x, simple, rangs); return a;
+}
+function lireSuite(x, simple, rangs) {
+  const net = (o, cles) => { const r = {}; if (o && typeof o === 'object') for (const k of cles) if (k in o) r[k] = simple(o[k]); return r; }, s = net(x.suivi, CLES_SUIVI), c = net(x.calendrier, ['objectif', 'type', 'autorisation']);
+  s.modifications = rangs(x.suivi && x.suivi.modifications, ['nom', 'raison', 'montant', 'delai']) || []; s.faites = x.suivi && Array.isArray(x.suivi.faites) ? x.suivi.faites.slice(0, 20).map(simple) : [];
+  c.durees = net(x.calendrier && x.calendrier.durees, ['preparation', 'reponse', 'analyse', 'signature', 'travaux', 'reception']); return { suivi: s, cal: c };
 }
 async function ouvrirTravail(fichier) {
-  const a = fichier && fichier.size < 5e6 ? lireTravail(await fichier.text()) : null;
+  const texte = fichier && fichier.size < 5e6 ? await fichier.text() : ''; if (AJ.annee.lire(texte)) { ouvrirAnnee(texte); return; }
+  const a = lireTravail(texte);
   if (!a) { annoncer('Ce fichier n’est pas un travail enregistré par Achat juste (E-TRAVAIL-01).'); return; }
-  etat.achat = a; etat.exemple = false; etat.enregistre = true; annoncer('Travail rouvert.'); allerA(etat.parcours || 'preparer', etat.parcours === 'comparer' ? etat.etape : 0);
+  reprendreTravail(a); etat.exemple = false; etat.enregistre = true; annoncer('Travail rouvert.'); allerA(['comparer', 'suivre', 'calendrier'].includes(etat.parcours) ? etat.parcours : 'preparer', etat.parcours === 'comparer' ? etat.etape : 0);
 }
+function reprendreTravail(a) { etat.suivi = a.suite.suivi; etat.cal = a.suite.cal; delete a.suite; etat.achat = a; etat.identiteOuverte = false; etat.modifVue = null; }

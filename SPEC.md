@@ -1,4 +1,4 @@
-# SPEC — Achat juste — v0.4
+# SPEC — Achat juste — v0.5
 Statut : prototype à faire essayer par des communes volontaires
 Source : échanges avec l'émettrice du besoin et réactions publiques à un post LinkedIn sur les outils gratuits
 
@@ -24,7 +24,9 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 4. Import des offres en lot, après déclaration des liens ; contrôle des pièces
 5. Facultatif : masquage relu, dossier pour une IA autorisée
 6. Comparaison critère par critère, chaque constat avec son passage
-7. Choix, note, courriers
+7. Choix, décision (délibération ou délégation), note, courriers
+8. Suivi du contrat : lancer, modifier, recevoir, payer, garantir ; dates pour l'agenda
+9. À tout moment : « Que faire si… ? », calendrier à l'envers, achats de l'année, parcours « première fois »
 
 ## 4. Règles de gestion
 - RG-01 — La démarche dépend de la nature, du montant et de la date ; chaque obligation renvoie à son texte.
@@ -71,17 +73,32 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-42 — La page n'appelle jamais Internet. Dans la version installée, seul le navigateur récupère la nouvelle version, depuis le site de l'outil ; elle est proposée, puis prise au prochain démarrage ou au clic, jamais pendant un travail en cours.
 - RG-43 — Une liste épuisée se dit : quand le calendrier des vacances embarqué est terminé, l'outil l'écrit avec sa date de fin au lieu de faire disparaître le repère.
 
+- RG-44 — L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé ; les problèmes et l'année ont leur entrée.
+- RG-45 — Dans « Que faire si… ? », chaque étape cite un texte ou une décision de la base ; sinon elle est affichée comme conseil pratique et ne contient ni délai ni obligation. Ce qui dépend d'une réponse inconnue n'est pas deviné. Quand aucun texte n'est trouvé, l'outil le dit.
+- RG-46 — Chaque courrier de situation garde ses zones vides visibles ; une mise en demeure invite toujours l'entreprise à présenter ses observations ; la déclaration de lien avec une entreprise se remplit à la main et n'est pas gardée.
+- RG-47 — Chaque date du suivi affiche le texte qui la fixe. Le paiement est dû trente jours après la réception, ou après l'exécution si elle est plus tardive ; le délai ne s'interrompt qu'une fois.
+- RG-48 — Les hausses se cumulent et se comparent au montant de départ (moins de 15 % en travaux, moins de 10 % sinon) ; au-delà, l'outil ne choisit pas le fondement. Une baisse n'est pas déduite.
+- RG-49 — Un délai de CCAG n'est donné que si l'agent répond que le contrat y renvoie. Le CCAG des prestations intellectuelles n'est pas détaillé.
+- RG-50 — Le calendrier à l'envers calcule à partir du jour voulu. Une durée fixée par un texte est proposée avec ce texte ; les autres se demandent, jamais de valeur par défaut inventée.
+- RG-51 — Les dates à tenir par la collectivité dans le calendrier tombent un jour ouvré (onze fêtes légales) ; un délai en jours francs ne compte ni le jour de l'envoi ni celui de la séance. Hors jours propres à l'Alsace et à la Moselle.
+- RG-52 — La délibération prise avant l'achat fixe l'étendue du besoin et le montant prévisionnel ; prise après, elle indique l'objet, le montant exact et l'entreprise. Par délégation, une décision est écrite. Les mots et l'article changent avec l'acheteur.
+- RG-53 — La page pour décider reprend ce qui est déjà saisi, en une page, avec les vérifications qui restent.
+- RG-54 — Dans les achats de l'année, le regroupement appartient à l'agent ; l'outil additionne et compare au seuil de la date du dernier achat. Il ne qualifie pas une irrégularité.
+- RG-55 — L'export pour tableur neutralise les cellules qui commencent par un signe de calcul.
+- RG-56 — Le parcours « première fois » pose une question par écran, avec un exemple inventé, et remplit le même achat que le parcours complet. « Je ne sais pas encore » laisse la zone à compléter.
+- RG-57 — Le fichier de travail contient aussi le suivi et le calendrier ; à la lecture, seules les clés connues sont reprises, en texte ou en nombre.
+
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
 - Données embarquées : fichiers publics (Insee, DILA, DGCL, Union européenne, ministères de l'Économie, de la Culture et de l'Éducation nationale), voir `docs/mise-a-jour.md`
-- Sorties : Word (.docx), .json, .md
+- Sorties : Word (.docx), .json, .md, agenda (.ics), tableur (.csv)
 - Stockage : aucun (seule la première ouverture de l'aide est notée dans le navigateur)
 - Sensibilité : offres couvertes par le secret des affaires ; noms d'interlocuteurs
 - Logiciels en jeu : aucun
 
 ## 6. Format retenu et pourquoi
 A — un seul fichier HTML : rien à installer, les offres ne quittent pas le poste.
-- Navigateurs cibles : Edge, Chrome et Firefox récents (seul Chromium essayé en v0.1)
+- Navigateurs cibles : Edge, Chrome et Firefox récents (Chromium et Firefox essayés en v0.5)
 - Aide intégrée : tutoriel + assistant « Une question ? » — utilisateurs nombreux et occasionnels
 - Barèmes : seuils de la commande publique, valables jusqu'au 31/12/2027, mis à jour selon `docs/mise-a-jour.md`
 
@@ -96,10 +113,14 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-06 (RG-35) — Travaux à Beaulieu-sur-Loire : le site patrimonial remarquable et l'église Saint-Étienne sont signalés.
 - CA-07 (RG-37) — École à Châteauneuf-sur-Loire : les vacances d'été 2027 vont du 3 juillet au 2 septembre.
 - CA-08 (RG-40) — Une contradiction dont un passage est inventé n'est pas présentée comme retrouvée.
+- CA-09 (RG-47) — Une facture reçue le 1er juin 2027 se paie au plus tard le 1er juillet 2027.
+- CA-10 (RG-48) — Pour 100 000 € de travaux, 14 999,99 € de modifications restent sous la limite, 15 000 € l'atteignent.
+- CA-11 (RG-50) — Sans durée d'analyse indiquée, aucune date antérieure au choix n'est affichée.
+- CA-12 (RG-51) — Pour une séance le 19 mars 2027, trois jours francs donnent un envoi au plus tard le 15 mars.
 - CA-04 (RG-04) — Une zone vide est annoncée avant le téléchargement.
 
 ## 9. Hors périmètre
-Procédures formalisées, maîtrise d'œuvre, dispense pour petits lots, collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, suivi des factures, lecture optique des scans, notation automatique.
+Procédures formalisées, maîtrise d'œuvre, dispense pour petits lots, collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, décompte général, lecture optique des scans, notation automatique.
 
 ## 10. À faire préciser
 - Qui relit les trames et valide les mises à jour (juriste ou acheteur) ?

@@ -4,8 +4,8 @@ Usage : python3 build/assembler.py [dossier du module de prise en main, src/pris
 import base64, json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 lire = lambda p: (R / p).read_text(encoding='utf-8')
-MODULES = ['src/coeur/textes.js', 'src/coeur/referentiels.js', 'src/coeur/seuils.js', 'src/coeur/familles.js', 'src/coeur/controles.js', 'src/coeur/prix.js', 'src/coeur/masquage.js', 'src/coeur/trames.js', 'src/coeur/trace.js', 'src/coeur/donnees.js', 'src/coeur/ia.js', 'src/coeur/word.js', 'src/briques/tracabilite.js',
-           'src/ecrans/commun.js', 'src/ecrans/acheteur.js', 'src/ecrans/reperes.js', 'src/ecrans/preparer.js', 'src/ecrans/lecture.js', 'src/ecrans/comparer.js', 'src/ecrans/choix.js', 'src/ecrans/application.js', 'src/aide.js']
+MODULES = ['src/coeur/textes.js', 'src/coeur/dates.js', 'src/coeur/referentiels.js', 'src/coeur/seuils.js', 'src/coeur/familles.js', 'src/coeur/controles.js', 'src/coeur/prix.js', 'src/coeur/masquage.js', 'src/coeur/trames.js', 'src/coeur/trace.js', 'src/coeur/suivi.js', 'src/coeur/calendrier.js', 'src/coeur/courriers.js', 'src/coeur/deliberation.js', 'src/coeur/situations.js', 'src/coeur/annee.js', 'src/coeur/donnees.js', 'src/coeur/ia.js', 'src/coeur/word.js', 'src/briques/tracabilite.js',
+           'src/ecrans/commun.js', 'src/ecrans/acheteur.js', 'src/ecrans/reperes.js', 'src/ecrans/preparer.js', 'src/ecrans/lecture.js', 'src/ecrans/comparer.js', 'src/ecrans/choix.js', 'src/ecrans/calendrier.js', 'src/ecrans/suivre.js', 'src/ecrans/aider.js', 'src/ecrans/annee.js', 'src/ecrans/premiere.js', 'src/ecrans/application.js', 'src/aide.js']
 module = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / 'src/prise-en-main'
 def script(t, nom):
     if '</script' in t.lower(): sys.exit(f'Arrêt : {nom} contient « </script ».')

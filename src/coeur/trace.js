@@ -46,7 +46,7 @@
   // RG-40 : faire préciser, sans faire changer. Une seule lettre par entreprise.
   const demandePrecisions = (a, e, questions) => lettre('precisions-' + e.code, 'Demande de précisions ' + e.nom, a, e.nom, [p('Nous étudions votre proposition pour « ' + v(a.objet, 'objet de l’achat') + ' ». Pour bien la comprendre, merci de répondre aux questions suivantes avant le ' + v('', 'date de réponse') + ' :'), l(questions), p('Votre réponse précise votre offre. Elle ne change ni son contenu ni son prix.')]);
 
-  const S = T.selonAcheteur, api = { noteDeChoix: S(noteDeChoix), courrierAccord: S(courrierAccord), courrierRefus: S(courrierRefus), demandeExplications: S(demandeExplications), demandePrecisions: S(demandePrecisions), valide };
+  const S = T.selonAcheteur, api = { noteDeChoix: S(noteDeChoix), courrierAccord: S(courrierAccord), courrierRefus: S(courrierRefus), demandeExplications: S(demandeExplications), demandePrecisions: S(demandePrecisions), valide, lettre };
   racine.AJ = Object.assign(racine.AJ || {}, { trace: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

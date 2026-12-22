@@ -2,7 +2,7 @@
 
 # Achat juste, et dans les règles
 
-**Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre, écrit les documents, puis aide à comparer les offres et à garder la trace du choix.
+**Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre et écrit les documents. Il aide à comparer les offres, à décider, puis à suivre le contrat jusqu'à la fin des garanties.
 
 Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoyé, rien n'est gardé.**
 
@@ -13,7 +13,7 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 >
 > **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
 
-**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
+**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
 > **Prototype à essayer.** Les modèles n'ont pas encore été relus par un juriste. Pour une vraie consultation, les faire relire avant envoi.
 
@@ -25,7 +25,32 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 
 L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndicats de France. Ensuite, quatre questions suffisent pour connaître la démarche.
 
-**Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, courriers aux entreprises, données à publier.
+**Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, délibération ou décision, page pour le maire, courriers aux entreprises, données à publier.
+
+**C'est la première fois ?** Choisir « Être guidé, une question à la fois » sur l'accueil. Dix questions, un exemple à côté. « Je ne sais pas encore » est une réponse acceptée.
+
+---
+
+## Quelque chose coince ?
+
+![« L'entreprise ne vient plus. » Que faire ? L'écran donne les étapes, chacune avec son texte officiel, et la mise en demeure s'écrit à côté.](images/11-que-faire-si.webp)
+
+Écrire ce qui se passe, avec des mots simples : « facture fausse », « personne ne répond », « chantier en retard ». L'outil connaît **27 situations** et donne pour chacune :
+
+- **quoi faire**, étape par étape, avec le texte officiel ;
+- **quoi éviter**, avec parfois une vraie décision de justice ;
+- **une lettre** à compléter ;
+- **quand appeler un juriste**.
+
+Une étape sans texte de loi est marquée « Conseil pratique ». Et quand l'outil n'a pas trouvé de règle, il l'écrit.
+
+---
+
+## Quand commencer ?
+
+![L'école doit être prête le 1er septembre. Le calendrier à l'envers remonte le temps : début des travaux le 18 mai, conseil municipal au plus tard le 3 mai, convocation le 27 avril, premier jour utile le 25 février.](images/10-calendrier.webp)
+
+Donner le jour où tout doit être prêt. Le calendrier remonte jusqu'au jour où il faut commencer, en comptant le conseil municipal, l'urbanisme et les jours fériés. Il signale les vacances scolaires.
 
 ---
 
@@ -89,6 +114,36 @@ Il ne note pas, ne classe pas et n'écarte personne. Une pièce scannée, qu'il 
 
 ---
 
+## Une fois le contrat signé
+
+![Une date oubliée, une garantie perdue. Réception des travaux le 27 août 2027, puis trois garanties : un an, deux ans et dix ans.](images/12-garanties.webp)
+
+| Le moment | Ce que l'outil apporte |
+|---|---|
+| **Lancer** | La lettre à l'entreprise, l'ordre de commencer, les attestations à réunir |
+| **Modifier** | La limite à ne pas dépasser, et l'avenant |
+| **Recevoir** | La fiche de visite à imprimer, puis la décision, avec ou sans réserves |
+| **Payer** | La date limite, et la lettre si la facture est fausse |
+| **Garantir** | Les fins de garantie et la retenue à rendre |
+
+**Toutes les dates partent dans l'agenda** : un clic, un petit fichier à ouvrir.
+
+**Une question revient : « le contrat cite-t-il un CCAG ? »** C'est un cahier de règles écrit par l'État. Il ne s'applique que si le contrat signé le cite. La réponse change les délais.
+
+---
+
+## Les achats de l'année
+
+![Deux petits achats semblables font un grand achat. La tonte, 31 000 euros, et les haies, 22 500 euros : il reste 6 500 euros avant le seuil de 60 000 euros.](images/13-annee.webp)
+
+- **Regrouper** ce qui se ressemble, et voir ce qui reste avant le seuil.
+- **Reprendre d'un clic** les achats que la collectivité a déjà publiés.
+- **Voir venir les fins de contrat**, et calculer quand lancer le suivant.
+
+La liste se garde dans un petit fichier, à enregistrer sur l'ordinateur.
+
+---
+
 ## Et l'IA ?
 
 L'outil n'en contient pas et n'en appelle aucune. Deux aides sont possibles, **facultatives** :
@@ -136,7 +191,7 @@ Nulle part. Elles restent dans la page, sur l'ordinateur, et disparaissent à sa
 
 <details><summary><b>Est-ce que cela remplace un juriste ?</b></summary>
 
-Non. L'outil aide à démarrer et à ne rien oublier. Les procédures formalisées et la maîtrise d'œuvre n'y sont pas : il le dit et s'arrête.
+Non. L'outil aide à démarrer et à ne rien oublier. En cas de recours, de résiliation ou de faillite d'une entreprise, un juriste reste indispensable : l'outil le rappelle. Les procédures formalisées et la maîtrise d'œuvre n'y sont pas : il le dit et s'arrête.
 </details>
 
 <details><summary><b>Que se passe-t-il si la loi change ?</b></summary>
@@ -169,7 +224,7 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
 | Vacances scolaires | Ministère de l'Éducation nationale |
 | 9 454 codes d'achat | Union européenne |
-| 121 textes officiels, 23 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
+| 205 textes officiels, 30 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
 
 **Rien n'est inventé.** Une information absente reste à compléter. Un texte absent de la base ne peut pas être cité : un essai automatique le refuse. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 

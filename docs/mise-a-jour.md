@@ -1,6 +1,6 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.4.1
+Version documentée : 0.5.0
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 

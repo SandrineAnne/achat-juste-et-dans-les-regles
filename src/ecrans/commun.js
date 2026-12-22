@@ -1,8 +1,8 @@
 /* Achat juste — éléments d'écran communs. Tout texte passe par textContent : rien d'importé n'est interprété comme du HTML. */
 'use strict';
-const APP_VERSION = '0.4.1', VERSION_OUTIL = APP_VERSION;
+const APP_VERSION = '0.5.0', VERSION_OUTIL = APP_VERSION;
 const $ = id => document.getElementById(id);
-const etat = { parcours: '', etape: 0, achat: {}, comp: {} };
+const etat = { parcours: '', etape: 0, achat: {}, comp: {}, suivi: {}, cal: {}, annee: null, docs: null, avantFeuille: null };
 
 function el(balise, attributs, ...enfants) {
   const n = document.createElement(balise);
@@ -16,6 +16,7 @@ function el(balise, attributs, ...enfants) {
   for (const e of enfants.flat(3)) if (e != null && e !== false) n.append(e);
   return n;
 }
+const mettre = (n, ...x) => n.append(...x.flat(3).filter(e => e != null && e !== false)); // comme el() : ce qui est absent ne s'écrit pas
 const vider = n => { while (n.firstChild) n.removeChild(n.firstChild); return n; };
 const aujourdhui = () => { const d = new Date(); return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-'); };
 
@@ -40,7 +41,7 @@ function champ(cible, cle, libelle, options = {}) {
   const suivre = () => { cible[cle] = options.type === 'number' ? (saisie.value === '' ? '' : Number(saisie.value)) : saisie.value; if (options.apres) options.apres(); };
   if (options.choix && cible[cle] == null) cible[cle] = saisie.value;
   saisie.addEventListener(options.choix || options.type === 'date' ? 'change' : 'input', suivre);
-  return el('div', { class: 'champ', 'data-tuto': options.tuto }, el('label', { for: id }, libelle), options.aide ? el('span', { class: 'aide', id: idAide }, options.aide) : null, saisie);
+  return el('div', { class: 'champ', 'data-tuto': options.tuto, 'data-comble': options.comble }, el('label', { for: id }, libelle), options.aide ? el('span', { class: 'aide', id: idAide }, options.aide) : null, saisie);
 }
 /* Montant : accepte « 120 000 », « 120000 » ou « 120 000,50 € ». Un montant illisible est signalé, jamais deviné. */
 function champMontant(cible, cle, libelle, options, saisie, id, idAide) {
@@ -48,7 +49,7 @@ function champMontant(cible, cle, libelle, options, saisie, id, idAide) {
   saisie.value = ecrire(cible[cle]);
   saisie.addEventListener('input', () => { const c = AJ.prix.lireMontant(saisie.value); cible[cle] = c == null ? '' : c / 100; avis.textContent = ''; if (options.apres) options.apres(); });
   saisie.addEventListener('change', () => { if (saisie.value.trim() && cible[cle] === '') { avis.textContent = 'Montant illisible. Écrivez par exemple 120 000.'; saisie.setAttribute('aria-invalid', 'true'); } else { saisie.removeAttribute('aria-invalid'); saisie.value = ecrire(cible[cle]); } });
-  return el('div', { class: 'champ', 'data-tuto': options.tuto }, el('label', { for: id }, libelle), options.aide ? el('span', { class: 'aide', id: idAide }, options.aide) : null, el('span', { class: 'euro' + (options.grand ? ' grand' : '') }, saisie), avis);
+  return el('div', { class: 'champ', 'data-tuto': options.tuto, 'data-comble': options.comble }, el('label', { for: id }, libelle), options.aide ? el('span', { class: 'aide', id: idAide }, options.aide) : null, el('span', { class: 'euro' + (options.grand ? ' grand' : '') }, saisie), avis);
 }
 function boutonsRadio(cible, cle, legende, choix, apres) {
   const nom = 'r' + (++numeroChamp);
@@ -66,12 +67,17 @@ function caseACocher(libelle, coche, quand, attributs) {
 
 // ——— Texte officiel, à côté de la règle ———
 // Repères de lecture propres à l'outil : ils nomment le sujet, le texte officiel fait foi.
-const SUJETS = { 'L. 3': 'Égalité, liberté d’accès, transparence', 'R. 2121-1': 'Estimer le montant total', 'R. 2121-3': 'Date de l’estimation', 'R. 2121-4': 'Interdiction de découper', 'R. 2121-5': 'Travaux : toute l’opération', 'R. 2121-6': 'Fournitures et services semblables', 'R. 2121-7': 'Besoins réguliers', 'R. 2122-8': 'Achats sans mise en concurrence', 'Loi n° 2026-403, art. 13': 'Travaux : nouveau seuil en 2027', 'R. 2131-12': 'Publicité', 'R. 2132-2': 'Documents en ligne', 'R. 2132-7': 'Échanges électroniques', 'R. 2196-1': 'Données à publier', 'L. 2111-1': 'Définir le besoin', 'R. 2111-7': 'Marques', 'L. 2112-2': 'Conditions sur l’environnement', 'L. 2152-7': 'Choix de l’offre', 'R. 2152-7': 'Critères possibles', 'R. 2152-11': 'Annoncer les critères', 'R. 2123-4': 'Procédure adaptée', 'R. 2123-5': 'Négociation', 'R. 2143-3': 'Candidature', 'R. 2151-1': 'Délai pour répondre', 'R. 2152-1': 'Offres irrégulières', 'R. 2152-2': 'Régulariser une offre', 'L. 2152-1': 'Offres à écarter', 'L. 2152-2': 'Offre irrégulière', 'R. 2144-2': 'Compléter une candidature', 'L. 2113-10': 'Lots', 'L. 2113-11': 'Ne pas faire de lots', 'R. 2112-1': 'Marché écrit', 'R. 2112-10': 'Prix ferme', 'R. 2112-11': 'Actualiser le prix', 'R. 2191-3': 'Avance', 'R. 2191-7': 'Montant de l’avance', 'R. 2191-33': 'Retenue de garantie', 'R. 2192-10': 'Paiement à trente jours', 'R. 312-11': 'Tribunal compétent', 'D. 8222-5': 'Attestations sociales', 'D. 2131-5-1': 'Envoi à la préfecture', 'L. 2132-1': 'Secret des offres', 'L. 2141-10': 'Conflit d’intérêts', '432-12': 'Prise illégale d’intérêts', '432-14': 'Favoritisme', 'L. 311-6': 'Ce qui ne se communique pas', 'R. 2181-1': 'Prévenir les entreprises', 'R. 2181-2': 'Donner les raisons', 'R. 2182-4': 'Début du marché', 'L. 2122-22': 'Délégation au maire', 'L. 2122-21-1': 'Délibération avant l’achat', 'L. 551-1': 'Recours avant signature', 'L. 551-4': 'Ne pas signer pendant un recours', 'L. 541-2': 'Déchets', 'R. 554-21': 'Réseaux : projet de travaux', 'R. 554-25': 'Réseaux : début des travaux', 'R. 4412-97': 'Amiante', 'R. 4512-7': 'Plan de prévention', 'L. 4532-2': 'Coordination de la sécurité', 'L. 241-1': 'Assurance décennale', '1792-6': 'Réception des travaux', 'L. 253-7': 'Produits phytosanitaires', 'L. 230-5-1': 'Qualité des repas', 'L. 230-5-6': 'Menu végétarien', 'R. 2111-1': 'Se renseigner avant d’acheter', 'L. 621-30': 'Autour d’un monument', 'L. 621-32': 'Autour d’un monument : autorisation', 'L. 621-9': 'Bâtiment classé', 'L. 621-27': 'Bâtiment inscrit', 'L. 632-1': 'Site patrimonial remarquable', 'L. 632-2': 'Accord de l’architecte des Bâtiments de France', 'L. 5211-17': 'Compétences transférées', 'L. 5212-16': 'Syndicat « à la carte »', 'L. 5211-10': 'Délégation au président', 'R. 123-21': 'Délégation dans un CCAS', 'R. 221-3': 'Ressort des tribunaux', 'Arrêté du 22/12/2022, art. 1': 'Liste des données à publier' };
-const refBouton = ref => el('button', { type: 'button', class: 'ref', title: 'Lire le texte officiel', onclick: () => montrerTexte(ref) }, /^[LRD]\. |^\d/.test(ref) ? 'art. ' + ref : ref);
+const SUJETS = { 'L. 3': 'Égalité, liberté d’accès, transparence', 'R. 2121-1': 'Estimer le montant total', 'R. 2121-3': 'Date de l’estimation', 'R. 2121-4': 'Interdiction de découper', 'R. 2121-5': 'Travaux : toute l’opération', 'R. 2121-6': 'Fournitures et services semblables', 'R. 2121-7': 'Besoins réguliers', 'R. 2122-8': 'Achats sans mise en concurrence', 'Loi n° 2026-403, art. 13': 'Travaux : nouveau seuil en 2027', 'R. 2131-12': 'Publicité', 'R. 2132-2': 'Documents en ligne', 'R. 2132-7': 'Échanges électroniques', 'R. 2196-1': 'Données à publier', 'L. 2111-1': 'Définir le besoin', 'R. 2111-7': 'Marques', 'L. 2112-2': 'Conditions sur l’environnement', 'L. 2152-7': 'Choix de l’offre', 'R. 2152-7': 'Critères possibles', 'R. 2152-11': 'Annoncer les critères', 'R. 2123-4': 'Procédure adaptée', 'R. 2123-5': 'Négociation', 'R. 2143-3': 'Candidature', 'R. 2151-1': 'Délai pour répondre', 'R. 2152-1': 'Offres irrégulières', 'R. 2152-2': 'Régulariser une offre', 'L. 2152-1': 'Offres à écarter', 'L. 2152-2': 'Offre irrégulière', 'R. 2144-2': 'Compléter une candidature', 'L. 2113-10': 'Lots', 'L. 2113-11': 'Ne pas faire de lots', 'R. 2112-1': 'Marché écrit', 'R. 2112-10': 'Prix ferme', 'R. 2112-11': 'Actualiser le prix', 'R. 2191-3': 'Avance', 'R. 2191-7': 'Montant de l’avance', 'R. 2191-33': 'Retenue de garantie', 'R. 2192-10': 'Paiement à trente jours', 'R. 312-11': 'Tribunal compétent', 'D. 8222-5': 'Attestations sociales', 'D. 2131-5-1': 'Envoi à la préfecture', 'L. 2132-1': 'Secret des offres', 'L. 2141-10': 'Conflit d’intérêts', '432-12': 'Prise illégale d’intérêts', '432-14': 'Favoritisme', 'L. 311-6': 'Ce qui ne se communique pas', 'R. 2181-1': 'Prévenir les entreprises', 'R. 2181-2': 'Donner les raisons', 'R. 2182-4': 'Début du marché', 'L. 2122-22': 'Délégation au maire', 'L. 2122-21-1': 'Délibération avant l’achat', 'L. 551-1': 'Recours avant signature', 'L. 551-4': 'Ne pas signer pendant un recours', 'L. 541-2': 'Déchets', 'R. 554-21': 'Réseaux : projet de travaux', 'R. 554-25': 'Réseaux : début des travaux', 'R. 4412-97': 'Amiante', 'R. 4512-7': 'Plan de prévention', 'L. 4532-2': 'Coordination de la sécurité', 'L. 241-1': 'Assurance décennale', '1792-6': 'Réception des travaux', 'L. 253-7': 'Produits phytosanitaires', 'L. 230-5-1': 'Qualité des repas', 'L. 230-5-6': 'Menu végétarien', 'R. 2111-1': 'Se renseigner avant d’acheter', 'L. 621-30': 'Autour d’un monument', 'L. 621-32': 'Autour d’un monument : autorisation', 'L. 621-9': 'Bâtiment classé', 'L. 621-27': 'Bâtiment inscrit', 'L. 632-1': 'Site patrimonial remarquable', 'L. 632-2': 'Accord de l’architecte des Bâtiments de France', 'L. 5211-17': 'Compétences transférées', 'L. 5212-16': 'Syndicat « à la carte »', 'L. 5211-10': 'Délégation au président', 'R. 123-21': 'Délégation dans un CCAS', 'R. 221-3': 'Ressort des tribunaux', 'Arrêté du 22/12/2022, art. 1': 'Liste des données à publier' ,
+  '1792': 'Garantie de dix ans', '1792-3': 'Garantie des équipements, deux ans', '1792-4-1': 'Fin des garanties', 'L. 6': 'Pouvoirs de l’acheteur, imprévu', 'L. 2131-11': 'Élu intéressé à l’affaire', 'L. 311-1': 'Droit d’accès aux documents', 'L. 311-2': 'Documents en préparation', 'R. 311-12': 'Silence sur une demande', 'R. 311-13': 'Délai pour répondre à une demande', 'L. 551-13': 'Recours après la signature', 'R. 551-7': 'Délai du recours après signature', 'L. 2121-11': 'Convocation, moins de 3 500 habitants', 'L. 2121-12': 'Convocation, 3 500 habitants et plus', 'L. 2121-29': 'Rôle du conseil', 'L. 2122-23': 'Rendre compte', 'L. 2152-3': 'Offre au-dessus du budget', 'L. 2152-4': 'Offre sans rapport', 'L. 2152-5': 'Prix anormalement bas', 'L. 2152-6': 'Demander des explications', 'R. 2152-3': 'Justifier un prix', 'R. 2122-1': 'Urgence', 'R. 2122-2': 'Aucune offre', 'R. 2144-4': 'Preuves demandées au seul attributaire', 'R. 2144-7': 'Candidat éliminé, passer au suivant', 'R. 2151-4': 'Prolonger le délai de réponse', 'R. 2151-5': 'Offre hors délai', 'R. 2185-1': 'Arrêter une procédure', 'R. 2185-2': 'Dire pourquoi elle s’arrête', 'L. 2194-1': 'Modifier un contrat', 'R. 2194-1': 'Modification prévue au contrat', 'R. 2194-2': 'Supplément devenu nécessaire', 'R. 2194-3': 'Limite de 50 %', 'R. 2194-5': 'Circonstances imprévues', 'R. 2194-7': 'Changement substantiel', 'R. 2194-8': 'Modification de faible montant', 'R. 2194-9': 'Tout s’additionne', 'L. 2193-4': 'Déclarer un sous-traitant', 'R. 2193-1': 'Ce que dit la déclaration', 'R. 2193-3': 'Déclaration en cours de contrat', 'R. 2193-4': 'Vingt et un jours pour répondre', 'L. 2193-11': 'Paiement direct', 'R. 2193-10': 'Seuil du paiement direct', 'Loi n° 75-1334, art. 14-1': 'Sous-traitant non déclaré', 'L. 2195-3': 'Résilier', 'L. 2195-4': 'Entreprise en redressement', 'L. 622-13': 'Sauvegarde et redressement', 'L. 641-11-1': 'Liquidation', 'R. 2191-32': 'À quoi sert la retenue', 'R. 2191-35': 'Quand la rendre', 'R. 2191-36': 'Garantie à la place', 'R. 2192-12': 'Départ du délai de paiement', 'R. 2192-13': 'Facture arrivée trop tôt', 'R. 2192-27': 'Interrompre une seule fois', 'R. 2192-28': 'Comment prévenir l’entreprise', 'R. 2192-29': 'Nouveau délai', 'L. 2192-13': 'Intérêts de retard', 'D. 2192-35': 'Indemnité de 40 €', 'R. 2192-31': 'Taux des intérêts', 'R. 2192-32': 'Jours comptés', 'CCAG-Travaux, art. 8.1.3': 'Assurances', 'CCAG-Travaux, art. 12.3.2': 'Décompte final', 'CCAG-Travaux, art. 18.2': 'Prolonger le délai', 'CCAG-Travaux, art. 28.1': 'Préparation du chantier', 'CCAG-Travaux, art. 41.1': 'Visite de fin de chantier', 'CCAG-Travaux, art. 41.2': 'Procès-verbal', 'CCAG-Travaux, art. 41.3': 'Décision de réception', 'CCAG-Travaux, art. 41.6': 'Corriger les réserves', 'CCAG-Travaux, art. 41.8': 'Pas d’usage avant réception', 'CCAG-Travaux, art. 44.1': 'Garantie d’un an', 'CCAG-Travaux, art. 50.3.2': 'Avant une résiliation', 'CCAG-Travaux, art. 52.1': 'Mise en demeure', 'CCAG-Fournitures et services, art. 9': 'Assurances', 'CCAG-Fournitures et services, art. 13.3': 'Prolonger le délai', 'CCAG-Fournitures et services, art. 28.2': 'Quinze jours pour vérifier', 'CCAG-Fournitures et services, art. 30.1': 'Accepter', 'CCAG-Fournitures et services, art. 30.2': 'Faire corriger', 'CCAG-Fournitures et services, art. 30.3': 'Baisser le prix ou refuser', 'CCAG-Fournitures et services, art. 33': 'Garantie d’un an', 'CCAG-Fournitures et services, art. 41.2': 'Mise en demeure', 'CCAG-Fournitures et services, art. 45.1': 'Faire exécuter par une autre entreprise' };
+// Un article ouvre son texte ; une décision de justice s'ouvre sur le site officiel.
+const refBouton = ref => AJ.textes.JURISPRUDENCE.some(j => j.decision === ref) ? refDecision(ref) : el('button', { type: 'button', class: 'ref', title: 'Lire le texte officiel', onclick: () => montrerTexte(ref) }, /^[LRD]\. |^\d/.test(ref) ? 'art. ' + ref : ref);
+const refDecision = d => { const j = AJ.textes.JURISPRUDENCE.find(x => x.decision === d); return el('a', { class: 'ref long', href: j.lien, target: '_blank', rel: 'noopener noreferrer', title: j.dit }, d); };
 /* À droite : la feuille qui s'écrit, ou les textes officiels. */
 const coteVisible = () => getComputedStyle($('cote')).display !== 'none';
+const aFeuille = () => Boolean(etat.docs) || (etat.parcours === 'preparer' && etat.etape < 3);
+const documentsVus = () => (etat.docs ? etat.docs() : documentsEnCours());
 function basculer(mode) {
-  const feuille = etat.parcours === 'preparer' && etat.etape < 3; etat.cote = feuille ? mode : 'textes'; etat.anciens = null;
+  const feuille = aFeuille(); etat.cote = feuille ? mode : 'textes'; etat.anciens = null;
   vider($('bascule')).append(...(feuille ? [['feuille', 'Le document'], ['textes', 'Textes officiels']] : [['textes', 'Textes officiels']]).map(([k, t]) => el('button', { type: 'button', 'aria-pressed': String(k === etat.cote), onclick: () => basculer(k) }, t)));
   $('bascule').hidden = !feuille; $('cote-feuille').hidden = etat.cote !== 'feuille'; $('texte').hidden = etat.cote !== 'textes'; $('voir-feuille').hidden = !feuille;
   if (etat.cote === 'feuille') majFeuille(); else vider($('cote-feuille'));
@@ -84,14 +90,14 @@ function documentsEnCours() {
   return AJ.trames.documentsPour(a, d.type);
 }
 function feuilleVivante(cible, anciens) {
-  const docs = documentsEnCours(), i = Math.max(0, docs.findIndex(d => d.id === etat.documentVu)), page = apercu(docs[i]), complet = docs[0].id !== 'achat' && !AJ.trames.manquants(docs).length;
+  const docs = documentsVus(), i = Math.max(0, docs.findIndex(d => d.id === etat.documentVu)), page = apercu(docs[i]), complet = docs[0].id !== 'achat' && !AJ.trames.manquants(docs).length;
   let neuf = null; if (anciens && anciens.id === docs[i].id) for (const n of page.children) if (!anciens.textes.has(n.textContent)) { n.classList.add('neuf'); neuf = neuf || n; }
   if (complet) page.append(el('span', { class: 'tampon' + (etat.complet ? '' : ' pose') }, TEXTE_TAMPON)); etat.complet = complet;
-  vider(cible).append(docs.length > 1 ? el('div', { class: 'onglets', role: 'group', 'aria-label': 'Documents' }, docs.map((d, k) => el('button', { type: 'button', 'aria-pressed': String(k === i), onclick: () => { etat.documentVu = d.id; etat.anciens = null; feuilleVivante(cible); } }, d.nom))) : '', el('div', { class: 'liasse' }, page));
+  vider(cible).append(etat.avantFeuille ? etat.avantFeuille() : '', docs.length > 1 ? el('div', { class: 'onglets', role: 'group', 'aria-label': 'Documents' }, docs.map((d, k) => el('button', { type: 'button', 'aria-pressed': String(k === i), onclick: () => { etat.documentVu = d.id; etat.anciens = null; feuilleVivante(cible); } }, d.nom))) : '', el('div', { class: 'liasse' }, page));
   if (neuf) { const h = neuf.getBoundingClientRect().top - cible.getBoundingClientRect().top + cible.scrollTop; if (h < cible.scrollTop || h > cible.scrollTop + cible.clientHeight - 80) cible.scrollTop = h - cible.clientHeight / 3; }
   return { id: docs[i].id, textes: new Set([...page.children].map(n => n.textContent)) };
 }
-function majFeuille() { if (etat.parcours === 'preparer' && etat.cote === 'feuille' && coteVisible()) etat.anciens = feuilleVivante($('cote-feuille'), etat.anciens); }
+function majFeuille() { if (aFeuille() && etat.cote === 'feuille' && coteVisible()) etat.anciens = feuilleVivante($('cote-feuille'), etat.anciens); }
 $('voir-feuille').addEventListener('click', () => { const f = vider($('feuille')), z = el('div'); f.setAttribute('aria-label', 'Le document'); f.append(el('div', { class: 'actions' }, el('button', { type: 'button', class: 'second', onclick: () => f.close() }, 'Fermer')), z); feuilleVivante(z); f.showModal(); });
 
 function contenuTexte(ref, fermer) {
@@ -125,19 +131,22 @@ function listeAlertes(alertes) {
 // Où se remplit chaque information manquante : [parcours, étape, champ].
 const OU_REMPLIR = { 'nom de la commune': [0, 'commune'], 'adresse de la mairie': [0, 'adresse'], 'objet de l’achat': [0, 'objet'], 'lieu d’exécution': [1, 'lieu'], 'situation actuelle et raison de l’achat': [1, 'contexte'], 'ce que l’entreprise doit faire ou fournir': [1, 'attendu'], 'délai d’exécution': [1, 'delai'], 'lignes de prix': [1, 'quantites'],
   'SIRET de l’acheteur': [0, 'commune'], 'code européen de l’achat': [0, 'cpv'], 'date limite de réponse': [2, 'dateLimite'], 'heure limite': [2, 'heureLimite'], 'adresse de réponse': [2, 'courriel'], 'service à contacter': [2, 'contact'], 'nom et fonction du signataire': [2, 'signataire'], 'critères de choix': [2, 'criteres'], 'critères et points': [2, 'criteres'], 'points du critère prix': [2, 'criteres'], 'adresse du profil d’acheteur': [2, 'profil'], 'date limite des questions': [2, 'dateQuestions'],
-  'raison du choix de ne pas découper en lots': [2, 'raisonLots'], 'renseignements utiles sur l’entreprise, ou « aucun »': [2, 'capacites'], 'tribunal administratif du lieu d’exécution': [2, 'tribunal'], 'durée du marché': [2, 'duree'], 'indice d’actualisation': [2, 'indice'], 'formule de révision': [2, 'formuleRevision'], 'taux de l’avance, entre 5 et 30 %': [2, 'avance'], 'condition d’exécution sur l’environnement': [2, 'conditionEnv'] };
+  'raison du choix de ne pas découper en lots': [2, 'raisonLots'], 'renseignements utiles sur l’entreprise, ou « aucun »': [2, 'capacites'], 'tribunal administratif du lieu d’exécution': [2, 'tribunal'], 'durée du marché': [2, 'duree'], 'indice d’actualisation': [2, 'indice'], 'formule de révision': [2, 'formuleRevision'], 'taux de l’avance, entre 5 et 30 %': [2, 'avance'], 'condition d’exécution sur l’environnement': [2, 'conditionEnv'], 'chapitre budgétaire': [2, 'chapitre'], 'montant estimé': [0, 'montant'] };
 const CHOIX_REMPLIR = [[/^raisons du rejet/, 'motif'], [/^raisons du choix|^entreprise retenue|^prix retenu/, 'raisons'], [/^vérifications/, 'verifications'], [/^déclaration des liens/, 'liens']];
+// Le champ est peut-être déjà sur l'écran : il passe avant tout le reste.
+const surPlace = libelle => [...$('contenu').querySelectorAll('[data-comble]')].find(n => n.dataset.comble === libelle);
 function lieuDuManque(libelle) {
+  if (surPlace(libelle)) return [etat.parcours, etat.etape, ''];
   if (OU_REMPLIR[libelle]) return ['preparer', ...OU_REMPLIR[libelle]];
   if (/^(points|sous-critères) de/.test(libelle)) return ['preparer', 2, 'criteres'];
   const c = CHOIX_REMPLIR.find(([re]) => re.test(libelle));
   return c ? ['comparer', c[1] === 'liens' ? 0 : 4, c[1]] : null;
 }
 function allerRemplir(libelle) {
-  const l = lieuDuManque(libelle); if (!l) return;
+  const l = lieuDuManque(libelle), ici = surPlace(libelle); if (!l) return;
   if ($('feuille').open) $('feuille').close();
-  if (etat.parcours !== l[0] || etat.etape !== l[1]) allerA(l[0], l[1]);
-  const c = $('contenu').querySelector('[data-cle="' + l[2] + '"]'); if (!c) return;
+  if (!ici && (etat.parcours !== l[0] || etat.etape !== l[1])) allerA(l[0], l[1]);
+  const c = ici || $('contenu').querySelector('[data-cle="' + l[2] + '"]'); if (!c) return;
   for (let n = c; n; n = n.parentElement) { if (n.hidden) n.hidden = false; if (n.tagName === 'DETAILS') n.open = true; }
   c.scrollIntoView({ block: 'center' }); (c.matches('input,select,textarea') ? c : c.querySelector('input,select,textarea,button') || c).focus({ preventScroll: true });
   c.classList.add('repere'); setTimeout(() => c.classList.remove('repere'), 2500);
@@ -174,7 +183,7 @@ const nomDe = doc => AJ.word.nomFichier(doc.nom + (etat.achat.objet ? ' - ' + et
 
 /* RG-04 : les zones vides sont montrées avant tout téléchargement ; il faut le confirmer. */
 function zoneDocuments(docs) {
-  let choisi = 0;
+  let choisi = Math.max(0, docs.findIndex(d => d.id === etat.documentVu));
   const onglets = el('div', { class: 'onglets', role: 'group', 'aria-label': 'Documents' }), vue = el('div'), avis = el('div', { role: 'status' });
   const afficher = i => { choisi = i; vider(onglets).append(...docs.map((d, k) => el('button', { type: 'button', 'aria-pressed': String(k === i), onclick: () => afficher(k) }, d.nom))); vider(vue).append(el('div', { class: 'liasse' }, apercu(docs[i]))); vider(avis); };
   const sortir = (liste, action) => {
@@ -186,6 +195,37 @@ function zoneDocuments(docs) {
   };
   const un = () => sortir([docs[choisi]], () => telecharger(octetsWord(docs[choisi]), nomDe(docs[choisi]), TYPE_WORD));
   const tous = () => sortir(docs, () => telecharger(BIB.zipSync(Object.fromEntries(docs.map(d => [nomDe(d), octetsWord(d)]))), AJ.word.nomFichier('Documents ' + (etat.achat.objet || 'achat')) + '.zip', 'application/zip'));
-  afficher(0);
+  afficher(choisi);
   return el('div', { 'data-tuto': 'documents' }, onglets, el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: un }, 'Télécharger ce document (Word)'), docs.length > 1 ? el('button', { type: 'button', class: 'second', onclick: tous }, 'Tout télécharger') : null, el('button', { type: 'button', class: 'second', onclick: () => window.print() }, 'Imprimer')), avis, vue);
 }
+
+/* Quand le document s'écrit déjà à côté : seulement les boutons, et la liste de ce qui manque. */
+function boutonsDocument() {
+  const avis = el('div', { role: 'status' });
+  const courant = () => { const d = documentsVus(); return d.find(x => x.id === etat.documentVu) || d[0]; };
+  const sortir = action => {
+    const doc = courant(), vides = AJ.trames.manquants([doc]); vider(avis); if (!vides.length) { action(doc); return; }
+    const oui = el('button', { type: 'button', class: 'second', onclick: () => { vider(avis); action(doc); } }, 'Continuer quand même');
+    avis.append(el('div', { class: 'message' }, el('strong', {}, vides.length > 1 ? vides.length + ' zones sont encore vides.' : 'Une zone est encore vide.'), el('ul', {}, vides.map(x => el('li', {}, lieuDuManque(x) ? el('button', { type: 'button', class: 'lien', onclick: () => allerRemplir(x) }, x) : x))), oui)); oui.focus();
+  };
+  return el('div', {}, el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: () => sortir(d => telecharger(octetsWord(d), nomDe(d), TYPE_WORD)) }, 'Télécharger ce document (Word)'), el('button', { type: 'button', class: 'second', onclick: () => sortir(d => copier(d.titre + '\n\n' + AJ.trames.texteDe(d), 'Texte copié.')) }, 'Copier le texte')), avis);
+}
+
+// ——— Les dates, comme les feuillets d'un calendrier (RG-47, RG-50) ———
+const MOIS_COURTS = ['janv.', 'févr.', 'mars', 'avril', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+function feuillet(d) {
+  if (!d) return el('span', { class: 'feuillet inconnu' }, el('i', {}, 'à venir'), el('b', { 'aria-hidden': 'true' }, '?'));
+  const [a, m, j] = d.split('-').map(Number);
+  return el('span', { class: 'feuillet' }, el('i', {}, MOIS_COURTS[m - 1] + ' ' + a), el('b', {}, String(j)), el('small', {}, JOURS[new Date(a, m - 1, j).getDay()]));
+}
+/* x : { date, nom, detail, refs, texte, grave, fin, probleme }. « entre » renvoie ce qui sépare une date de la suivante. */
+function frise(dates, entre) {
+  const j = aujourdhui();
+  return el('ol', { class: 'frise' }, dates.map(x => [el('li', { class: ['date', !x.date ? 'attente' : x.date < j && !x.fin ? 'passee' : '', x.grave ? 'grave' : '', x.fin ? 'arrivee' : ''].filter(Boolean).join(' ') }, feuillet(x.date),
+    el('div', {}, el('strong', {}, x.nom), x.date && x.date < j && !x.fin ? el('span', { class: 'etiquette-date' }, 'date passée') : null, x.probleme ? el('p', { class: 'etat ko' }, x.probleme) : null, x.detail ? el('p', {}, x.detail) : null, (x.refs || []).length ? el('p', { class: 'refs' }, x.refs.map((r, i) => [i ? ' ' : '', refBouton(r)])) : null)), entre ? entre(x) : null]));
+}
+function boutonAgenda(dates, nom) {
+  const l = dates.filter(x => x.date); if (!l.length) return null;
+  return el('button', { type: 'button', class: 'second', onclick: () => telecharger(BIB.strToU8(AJ.dates.agenda(l.map(x => ({ date: x.date, nom: x.nom + (nom ? ' (' + nom + ')' : ''), detail: [x.detail, (x.refs || []).join(', ')].filter(Boolean).join('\n') })), nom || 'Achat juste', aujourdhui())), AJ.word.nomFichier('Dates - ' + (nom || 'achat')) + '.ics', 'text/calendar') }, l.length > 1 ? 'Ajouter ces ' + l.length + ' dates à l’agenda' : 'Ajouter cette date à l’agenda');
+}
+const listeRefs = l => (l || []).map((r, i) => [i ? ' ' : '', refBouton(r)]);

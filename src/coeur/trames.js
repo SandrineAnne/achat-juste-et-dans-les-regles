@@ -12,7 +12,7 @@
   const h = x => ({ t: 'h', x }), p = x => ({ t: 'p', x: String(x).replace(/([^.])\.\.(?=\s|$)/g, '$1.') }), l = x => ({ t: 'l', x: x.filter(Boolean) });
   const tab = (entetes, rangs, largeurs) => ({ t: 'tab', entetes, rangs, largeurs });
   const dateFr = d => (/^\d{4}-\d{2}-\d{2}$/.test(d || '') ? d.split('-').reverse().join('/') : '');
-  const euros = n => Number(n).toLocaleString('fr-FR') + ' €';
+  const euros = n => Number(n).toLocaleString('fr-FR', { minimumFractionDigits: Number(n) % 1 ? 2 : 0, maximumFractionDigits: 2 }) + ' €';
   const code = ref => 'article ' + ref + ' du code de la commande publique';
   const listeOuManque = (x, libelle) => { const t = lignes(x); return t.length ? t : [v('', libelle)]; };
 

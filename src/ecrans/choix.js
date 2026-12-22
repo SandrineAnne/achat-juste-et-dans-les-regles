@@ -180,18 +180,21 @@ function ecranChoix(m) {
   const restants = c.entreprises.flatMap(e => criteresAnnonces().filter(x => !x.prix && !constatDe(e, x.nom).valide).map(x => nomEntreprise(e) + ' : ' + x.nom)), docs = el('div');
   const maj = () => { vider(docs).append(el('h2', {}, 'Les documents'), zoneDocuments(documentsDuChoix())); };
   if (restants.length) m.append(el('div', { class: 'message' }, el('strong', {}, 'Constats non validés'), el('ul', {}, restants.map(x => el('li', {}, x))), 'La note de choix les indiquera comme non validés.'));
+  if (c.choix && etat.suivi.entreprise && etat.suivi.entreprise !== c.choix && !etat.suivi.notification) etat.suivi.entreprise = etat.suivi.montant = '';
   m.append(el('p', { class: 'chapo' }, 'La décision revient à la collectivité. L’outil garde seulement ce qui permettra de l’expliquer.'),
     champ(c, 'choix', 'Entreprise retenue', { choix: [['', 'Choisir…']].concat(c.entreprises.map(e => [nomEntreprise(e), nomEntreprise(e)])), apres: () => afficherEtape(false) }),
     champ(c, 'raisons', 'Pourquoi elle, au regard des critères annoncés', { lignes: 4 }), ...c.entreprises.filter(e => c.choix && nomEntreprise(e) !== c.choix).map(e => el('div', { 'data-cle': c.motifs[e.code] ? null : 'motif' }, champ(c.motifs, e.code, 'Pourquoi pas ' + nomEntreprise(e), { lignes: 2 }))), ...[
     a.signataire ? null : champ(a, 'signataire', 'Signataire'), a.type === 'consultation' && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : null].filter(Boolean),
     el('h2', {}, 'Avant de donner l’accord'), el('p', {}, 'Un devis accepté, même par courriel, engage la collectivité. À vérifier d’abord :'),
     el('div', { 'data-tuto': 'verifications', 'data-cle': 'verifications' }, verificationsDuChoix().map(([t, r]) => el('div', { class: 'verif' }, caseACocher(t, c.verifications.includes(t), x => { c.verifications = x ? c.verifications.concat(t) : c.verifications.filter(y => y !== t); }), refBouton(r)))),
-    el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: () => { maj(); docs.scrollIntoView(); } }, 'Préparer les documents')), docs);
+    el('h2', {}, 'La décision'), blocDecideur(() => afficherEtape(false)), a.decideur && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : '',
+    el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: () => { maj(); docs.scrollIntoView(); } }, 'Préparer les documents'), c.choix ? el('button', { type: 'button', class: 'second', onclick: () => allerA('suivre', 0) }, 'Contrat signé : passer au suivi') : null), docs);
 }
 function documentsDuChoix() {
   const c = comp(), a = etat.achat, entreprises = c.entreprises.map(e => ({ ...e, nom: nomEntreprise(e) })), R = AJ.trace;
   const x = { ...c, entreprises, liens: c.liens === 'lien' ? c.liensNote : c.liens }, bas = AJ.prix.prixAExpliquer(entreprises.map(e => e.prix));
-  return [R.noteDeChoix(a, x, 'interne'), R.noteDeChoix(a, x, 'communicable'), R.courrierAccord(a, x), ...entreprises.filter(e => c.choix && e.nom !== c.choix).map(e => R.courrierRefus(a, x, e)), ...entreprises.filter((e, i) => bas[i]).map(e => R.demandeExplications(a, e)),
+  const v = verificationsDuChoix().map(y => y[0]), Q = AJ.deliberation, decision = { apres: [Q.deliberationApres(a, x)], avant: [], delegation: [Q.decision(a, x)] }[a.decideur] || [];
+  return [Q.pageDecider(a, x, { restantes: v.filter(t => !c.verifications.includes(t)) }), ...decision, R.noteDeChoix(a, x, 'interne'), R.noteDeChoix(a, x, 'communicable'), R.courrierAccord(a, x), ...entreprises.filter(e => c.choix && e.nom !== c.choix).map(e => R.courrierRefus(a, x, e)), ...entreprises.filter((e, i) => bas[i]).map(e => R.demandeExplications(a, e)),
     // RG-33 : seuils de publication de l'article R. 2196-1
     ...(a.total >= 40000 || (a.type === 'devis' && a.total >= 25000) ? [AJ.donnees.donneesEssentielles(a, x)] : [])];
 }

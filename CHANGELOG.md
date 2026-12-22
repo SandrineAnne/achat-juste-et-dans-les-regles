@@ -2,6 +2,22 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.5.0] — 2026-12-22
+### Ajouté
+- **« Que faire si… ? »** : 27 situations courantes, de « Aucune entreprise ne répond » à « Un défaut apparaît après les travaux ». Quoi faire, quoi éviter, le texte officiel, quand demander de l'aide, et une lettre qui s'écrit à côté.
+- **Suivre le contrat signé** : notification, ordre de commencer, modification avec sa limite, réception des travaux ou vérification d'une prestation, date limite de paiement, garanties.
+- **Le calendrier à l'envers** : partir du jour où tout doit être prêt, remonter jusqu'au jour où commencer. Conseil municipal, convocation, urbanisme et vacances compris.
+- **Dates pour l'agenda** : un fichier à ouvrir, et les échéances sont dans l'agenda de l'ordinateur.
+- **La décision** : délibération avant ou après l'achat, décision par délégation, et une page pour le maire ou le président.
+- **Les achats de l'année** : regroupements face aux seuils, contrats qui se terminent, reprise des achats déjà publiés par la collectivité, export pour un tableur.
+- **Être guidé, une question à la fois** : dix questions, un exemple inventé à côté.
+- 84 textes officiels et 7 décisions de justice de plus : 205 textes et 30 décisions.
+### Modifié
+- L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé.
+- Le fichier de travail garde aussi le suivi et le calendrier. Les anciens fichiers se rouvrent.
+- À chaque nouvelle étape, le document revient à droite ; avant, les textes officiels restaient affichés après une lecture.
+- Les montants avec centimes s'écrivent avec deux chiffres.
+
 ## [0.4.1] — 2026-12-22
 ### Corrigé
 - Vacances des élèves : quand les dates embarquées sont épuisées, l’outil le dit. Avant, le repère disparaissait sans un mot. La date de fin est celle de l'académie : la Martinique s'arrête au 1er avril 2027, la métropole au printemps 2028.

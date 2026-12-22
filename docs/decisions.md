@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.4.1
+Version documentée : 0.5.0
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -26,3 +26,9 @@ Version documentée : 0.4.1
 | 22/12/2026 | Surveillance des textes par les fichiers ouverts de la DILA, chaque semaine | Sans compte ni clé ; la DILA retire les fichiers quotidiens à chaque nouvelle base complète, un passage mensuel pourrait en manquer |
 | 22/12/2026 | Listes publiées sans relecture humaine, textes jamais | Une liste se contrôle par programme ; une règle de droit se lit |
 | 22/12/2026 | Présentation propre à l'outil, sans charte de collectivité | Demande de l'autrice : outil public, générique |
+| 22/12/2026 | Délais des CCAG donnés seulement si le contrat y renvoie | Ces cahiers ne valent que par la volonté des parties ; un simple devis n'en relève pas |
+| 22/12/2026 | Articles 18.1.1 et 50.2.1 du CCAG-Travaux absents de la base | Modifiés par l'arrêté du 29 décembre 2022 : la version publiée en 2021 serait fausse. Les autres extraits cités ne sont touchés par aucun des trois arrêtés modificatifs |
+| 22/12/2026 | Aucune durée proposée dans le calendrier, sauf celles d'un texte ou des avis publiés | Aucun texte ne dit combien de temps prend une analyse ou un chantier |
+| 22/12/2026 | Pas de calcul des intérêts de retard | Il demande le taux de la Banque centrale européenne du semestre : le comptable le connaît, l'outil hors ligne non |
+| 22/12/2026 | Une étape sans texte s'affiche « Conseil pratique » | L'agent doit pouvoir distinguer une règle d'un bon réflexe |
+| 22/12/2026 | Achats de l'année dans un fichier à part | Il se garde toute l'année, un achat se referme |
