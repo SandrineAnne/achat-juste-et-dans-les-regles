@@ -69,6 +69,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-40 — La consigne pour une IA demande aussi les contradictions d'une offre et les questions à poser. Une contradiction n'est montrée comme retrouvée que si ses deux passages existent ; aucune question n'est envoyée par l'outil.
 - RG-41 — La consigne pour décrire le besoin ne contient ni montant estimé, ni nom de la collectivité, ni offre ; l'agent la relit avant de la copier.
 - RG-42 — La page n'appelle jamais Internet. Dans la version installée, seul le navigateur récupère la nouvelle version, depuis le site de l'outil ; elle est proposée, puis prise au prochain démarrage ou au clic, jamais pendant un travail en cours.
+- RG-43 — Une liste épuisée se dit : quand le calendrier des vacances embarqué est terminé, l'outil l'écrit avec sa date de fin au lieu de faire disparaître le repère.
 
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
