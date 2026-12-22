@@ -30,7 +30,11 @@ function blocVacances(apres) {
   const dessiner = () => {
     vider(zone); const texte = ' ' + AJ.ref.plier([a.objet, a.lieu, a.contexte, a.attendu].filter(Boolean).join(' ')) + ' ';
     if (a.nature === 'fournitures' || !a.lieuInsee || !LIEU_SCOLAIRE.test(texte)) return;
-    const { academie, liste } = AJ.ref.vacances(a.lieuInsee, a.date && a.date > aujourdhui() ? a.date : aujourdhui()); if (!liste.length) return;
+    const { academie, connuAu, liste } = AJ.ref.vacances(a.lieuInsee, a.date && a.date > aujourdhui() ? a.date : aujourdhui());
+    if (!liste.length) { // RG-43 : une liste épuisée se dit, elle ne disparaît pas sans un mot
+      if (connuAu) zone.append(el('section', { class: 'reperage' }, el('h2', {}, 'Pendant les vacances des élèves ?'), el('p', {}, 'Les dates embarquées pour l’académie ' + (/^[AEIOU]/.test(academie) ? 'd’' : 'de ') + academie + ' s’arrêtent au ' + enLettres(connuAu) + '. Prenez une version plus récente de l’outil, ou demandez les dates à l’établissement.')));
+      return;
+    }
     const phrase = v => 'Exécution pendant les ' + nomVacances(v.nom) + ', entre le ' + enLettres(v.debut) + ' et la reprise des cours le ' + enLettres(v.fin) + '.';
     zone.append(el('section', { class: 'reperage' }, el('h2', {}, 'Pendant les vacances des élèves ?'), el('p', {}, 'Le lieu semble accueillir des élèves. Voici les prochaines vacances de l’académie ' + (/^[AEIOU]/.test(academie) ? 'd’' : 'de ') + academie + '. Un clic l’écrit dans les contraintes.'),
       el('div', { class: 'puces vacances' }, liste.map(v => { const t = phrase(v), mis = (a.contraintes || '').includes(t), s = Math.round((Date.parse(v.debut) - Date.parse(aujourdhui())) / 6048e5), n = Math.round((Date.parse(v.fin) - Date.parse(v.debut)) / 864e5); return el('button', { type: 'button', class: 'puce', 'aria-pressed': String(mis), onclick: () => { a.contraintes = mis ? a.contraintes.split('\n').filter(l => l !== t).join('\n') : [a.contraintes, t].filter(Boolean).join('\n'); etat.enregistre = false; dessiner(); apres(); } }, el('strong', {}, nomVacances(v.nom).replace(/^v/, 'V')), el('span', {}, 'du ' + enLettres(v.debut, true)), el('span', {}, 'au ' + enLettres(v.fin, true) + ', jour de reprise'), el('small', {}, n + ' jours, ' + (s > 1 ? 'dans ' + s + ' semaines' : s >= 0 ? 'très bientôt' : 'en cours'))); })),

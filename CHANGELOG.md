@@ -2,6 +2,11 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.4.1] — 2026-12-22
+### Corrigé
+- Vacances des élèves : quand les dates embarquées sont épuisées, l’outil le dit. Avant, le repère disparaissait sans un mot. La date de fin est celle de l'académie : la Martinique s'arrête au 1er avril 2027, la métropole au printemps 2028.
+- Mise à jour mensuelle des listes : elle se serait arrêtée en avril 2027, quand le calendrier de la Martinique se termine. Une académie en retard ne bloque plus les autres, et la fin du calendrier est jugée sur la date médiane des académies, plus sur la plus lointaine (Mayotte, 2029).
+
 ## [0.4.0] — 2026-12-22
 ### Modifié
 - Achats publiés et avis des autres : les plus ressemblants d'abord, dans toute la France (mots de l'objet, code d'achat, taille de la collectivité). Un bouton donne les plus proches en distance. Chaque ligne dit pourquoi elle ressemble.

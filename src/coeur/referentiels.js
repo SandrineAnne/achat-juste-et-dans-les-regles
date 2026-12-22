@@ -124,8 +124,9 @@
   }
   // ——— RG-37 : vacances des élèves, dans l'académie du lieu ———
   function vacances(insee, depuis, max = 6) {
-    const dep = /^97/.test(insee) ? insee.slice(0, 3) : insee.slice(0, 2), d = T.departements().get(dep); if (!d) return { academie: '', liste: [] };
-    return { academie: d[6], liste: lignes('vacances').filter(l => l[0] === d[6] && l[3] > depuis).slice(0, max).map(l => ({ nom: l[1].replace(/'/g, '’'), debut: l[2], fin: l[3] })) };
+    const dep = /^97/.test(insee) ? insee.slice(0, 3) : insee.slice(0, 2), d = T.departements().get(dep); if (!d) return { academie: '', connuAu: '', liste: [] };
+    const siennes = lignes('vacances').filter(l => l[0] === d[6]); // connuAu : dernière date publiée pour cette académie (elles ne s'arrêtent pas toutes au même jour)
+    return { academie: d[6], connuAu: siennes.reduce((m, l) => l[3] > m ? l[3] : m, ''), liste: siennes.filter(l => l[3] > depuis).slice(0, max).map(l => ({ nom: l[1].replace(/'/g, '’'), debut: l[2], fin: l[3] })) };
   }
 
   // ——— RG-30 : codes européens et index de prix ———

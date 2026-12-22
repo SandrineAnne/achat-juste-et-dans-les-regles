@@ -188,6 +188,11 @@ def monuments(d, no_com, geo):
     print('monuments', len(sortie), 'sans commune actuelle', len(perdus), '| communes avec un site patrimonial remarquable', len(sites))
     if len(sortie) < 45000 or len(perdus) > 200 or len(sites) < 700: arret('liste des monuments incomplète')
     sortie.sort(key=lambda l: (l[0], plier(l[1]), l[4])); return [[str(l[0])] + l[1:] for l in sortie], sorted(sites)
+def calendrier_connu(conges):
+    """Date médiane de fin du calendrier. Les académies ne publient pas toutes aussi loin : le maximum (Mayotte, 2029) cacherait un calendrier presque épuisé ailleurs."""
+    fin = {}
+    for x in conges: fin[x[0]] = max(fin.get(x[0], ''), x[3])
+    return sorted(fin.values())[len(fin) // 2]
 def vacances(d, departements, date):
     """Vacances des élèves par académie, dates de Paris. Le premier jour suit la classe ; le dernier est celui de la reprise."""
     memes = {'La Réunion': 'Réunion', 'Polynésie Française': 'Polynésie'}
@@ -197,8 +202,11 @@ def vacances(d, departements, date):
         if x['location'] not in utiles or x['population'] not in ('-', 'Élèves', 'Élèves du premier degré') or 'acances' not in x['description']: continue
         if not x['end_date'] or x['end_date'][:10] == x['start_date'][:10]: continue
         a, b = jour(x['start_date'], 'Europe/Paris'), jour(x['end_date'], 'Europe/Paris')
-        if b >= date: r.add((x['location'], net(x['description']), a, b))
-    manque = utiles - {x[0] for x in r}
+        r.add((x['location'], net(x['description']), a, b))
+    manque = utiles - {x[0] for x in r}; derniere = {q: max(b for l, _, _, b in r if l == q) for q in utiles - manque}
+    # Calendrier épuisé (la Martinique dès avril 2027) : la dernière période est gardée, pour que l'écran dise où il s'arrête.
+    r = {x for x in r if x[3] >= date or x[3] == derniere[x[0]]}; finis = sorted(q for q, b in derniere.items() if b < date)
+    if finis: print('Vacances : calendrier terminé pour', ', '.join(finis))
     if manque: arret(f'académies sans vacances : {sorted(manque)}')
     if any(not 4 <= (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days <= 80 for _, _, a, b in r): arret('durée de vacances invraisemblable')
     return sorted(map(list, r), key=lambda l: (l[0], l[2])), aca
@@ -318,7 +326,7 @@ def construire(d, date):
     with zipfile.ZipFile('src/referentiels/referentiels.zip', 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         def poser(n, t): i = zipfile.ZipInfo(n, (1980, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; z.writestr(i, t.encode(), compresslevel=9)
         for n, t in {**fichiers, 'marches': m, 'avis': a}.items(): poser(n, '\x1e'.join('\n'.join(l[k] for l in t) for k in range(len(t[0]))) if n in ('marches', 'avis', 'monuments') else '\n'.join('\t'.join(l) for l in t))
-    etat = {'date': date, 'millesime': MILLESIME, 'communes': len(communes), 'groupements': len(groupements), 'fiscalitePropre': sum(1 for g in groupements if g[3] in ('CC', 'CA', 'CU', 'METRO', 'MET69')), 'services': len(utiles), 'cpv': len(cpv), 'index': len(index), 'marches': len(m), 'monuments': len(mh), 'sites': len(sites), 'vacancesAu': max(x[3] for x in conges), 'avis': len(a), 'avisCriteres': sum(1 for x in a if x[7]), 'avisDu': '20' + '-'.join(re.findall('..', min(x[2] for x in a))), 'avisAu': '20' + '-'.join(re.findall('..', max(x[2] for x in a))), 'marchesDu': '20' + '-'.join(re.findall('..', min(x[3] for x in m))), 'marchesAu': '20' + '-'.join(re.findall('..', max(x[3] for x in m)))}
+    etat = {'date': date, 'millesime': MILLESIME, 'communes': len(communes), 'groupements': len(groupements), 'fiscalitePropre': sum(1 for g in groupements if g[3] in ('CC', 'CA', 'CU', 'METRO', 'MET69')), 'services': len(utiles), 'cpv': len(cpv), 'index': len(index), 'marches': len(m), 'monuments': len(mh), 'sites': len(sites), 'vacancesAu': calendrier_connu(conges), 'avis': len(a), 'avisCriteres': sum(1 for x in a if x[7]), 'avisDu': '20' + '-'.join(re.findall('..', min(x[2] for x in a))), 'avisAu': '20' + '-'.join(re.findall('..', max(x[2] for x in a))), 'marchesDu': '20' + '-'.join(re.findall('..', min(x[3] for x in m))), 'marchesAu': '20' + '-'.join(re.findall('..', max(x[3] for x in m)))}
     json.dump(etat, open('src/referentiels/etat.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(etat, os.path.getsize('src/referentiels/referentiels.zip') // 1024, 'Ko'); print('sans mairie dans l’annuaire :', sans_mairie)
     vide = lambda t, k: sum(1 for l in t if not l[k])

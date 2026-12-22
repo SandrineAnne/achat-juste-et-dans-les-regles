@@ -82,7 +82,12 @@ function test_rg36_autorisation_dans_les_documents() {
 function test_rg37_vacances() {
   const v = R.vacances('45082', etat.date), noms = v.liste.map(x => x.nom); assert.equal(v.academie, 'Orléans-Tours'); assert.equal(v.liste.length, 6); assert(noms.includes('Vacances d’Été'));
   for (const x of v.liste) assert(x.debut < x.fin && x.fin > etat.date); if (etat.date < '2027-07-01') assert(v.liste.some(x => x.debut === '2027-07-03' && x.fin === '2027-09-02')); // nodate : calendrier officiel 2026-2027
-  for (const d of R.tables.departements().keys()) assert(R.vacances(d.length === 3 ? d + '01' : d + '001', etat.date).liste.length >= 2, d);
+  for (const d of R.tables.departements().keys()) { const w = R.vacances(d.length === 3 ? d + '01' : d + '001', etat.date); assert(w.academie, d); assert(!w.connuAu || w.liste.every(x => x.fin <= w.connuAu), d); } // une académie sans date à venir ne bloque pas les autres : l'écran le dit (RG-43)
+}
+function test_rg43_calendrier_epuise() { // au-delà de la dernière date connue : l'académie reste, la liste est vide, et l'écran le dit
+  const { connuAu } = R.vacances('45082', etat.date), v = R.vacances('45082', connuAu); assert(connuAu > etat.date); assert.equal(v.liste.length, 0); assert.equal(v.academie, 'Orléans-Tours'); assert.equal(v.connuAu, connuAu);
+  assert.notEqual(R.vacances('97201', etat.date).connuAu, connuAu); // la Martinique s'arrête plus tôt que la métropole assert(R.vacances('45082', etat.date).liste.length > 0);
+  assert(/s’arrêtent au ' \+ enLettres\(connuAu\)/.test(require('fs').readFileSync(require('path').join(__dirname, '../src/ecrans/reperes.js'), 'utf8')));
 }
 function test_rg38_avis_publies() {
   const r = R.avisSemblables({ mots: 'toit école', acheteur: R.acheteur('c45082'), max: 8 }); assert(r.total > 20 && r.avecCriteres > 3 && r.liste.length === 8 && r.delai.milieu >= 10 && r.delai.milieu <= 60);
@@ -90,5 +95,5 @@ function test_rg38_avis_publies() {
   assert.equal(R.avisSemblables({ mots: 'zzzzz' }).total, 0); const brut = lireZip('avis'), col = brut.split('\u001e'); assert.equal(col.length, 9); assert.equal(col[0].split('\n').length, etat.avis);
   assert(!/[\w.+-]+@[\w-]+\.\w+/.test(brut), 'aucune adresse électronique'); assert(!/(?<!\d)0[1-9](?:[ .]?\d{2}){4}(?!\d)/.test(col[8]), 'aucun téléphone'); for (const c of col[7].split('\n')) if (c) assert.equal(c.split('|').reduce((s, x) => s + Number(x.split('~')[1]), 0), 100, c);
 }
-module.exports = { test_rg31_ressemblance_avant_distance, test_rg35_monuments_et_sites, test_rg36_autorisation_dans_les_documents, test_rg37_vacances, test_rg38_avis_publies, test_rg27_toutes_les_communes_et_tous_les_groupements, test_rg27_choisir_remplit_sans_inventer, test_rg27_tribunal_selon_le_code, test_rg27_recherche, test_rg28_competence_confiee, test_rg29_documents_accordes_a_l_acheteur, test_rg30_codes_et_index, test_rg31_achats_comparables, test_rg32_achats_du_meme_acheteur, test_rg33_donnees_essentielles, test_rg34_siret, test_rg07_communes_d_un_code_postal };
+module.exports = { test_rg31_ressemblance_avant_distance, test_rg35_monuments_et_sites, test_rg36_autorisation_dans_les_documents, test_rg37_vacances, test_rg43_calendrier_epuise, test_rg38_avis_publies, test_rg27_toutes_les_communes_et_tous_les_groupements, test_rg27_choisir_remplit_sans_inventer, test_rg27_tribunal_selon_le_code, test_rg27_recherche, test_rg28_competence_confiee, test_rg29_documents_accordes_a_l_acheteur, test_rg30_codes_et_index, test_rg31_achats_comparables, test_rg32_achats_du_meme_acheteur, test_rg33_donnees_essentielles, test_rg34_siret, test_rg07_communes_d_un_code_postal };
 if (require.main === module) { let ko = 0; for (const [n, f] of Object.entries(module.exports)) { try { f(); console.log('ok   ' + n); } catch (e) { ko++; console.log('ÉCHEC ' + n + ' : ' + String(e.message).slice(0, 700)); } } process.exit(ko ? 1 : 0); }
