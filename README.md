@@ -1,0 +1,193 @@
+[![Achat juste, et dans les règles. Une demande de devis se remplit toute seule pendant qu'on décrit l'achat ; ce qui manque reste en jaune.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
+
+# Achat juste, et dans les règles
+
+**Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre, écrit les documents, puis aide à comparer les offres et à garder la trace du choix.
+
+Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoyé, rien n'est gardé.**
+
+### [➜ Ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
+
+> ### Première visite sur GitHub ?
+> Ce site est fait pour les informaticiens. Il n'y a rien à y comprendre, et rien à casser.
+>
+> **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
+
+**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
+
+> **Prototype à essayer.** Les modèles n'ont pas encore été relus par un juriste. Pour une vraie consultation, les faire relire avant envoi.
+
+---
+
+## Trois gestes pour commencer
+
+![1. Choisir la collectivité : adresse, SIRET et tribunal arrivent seuls. 2. Décrire l'achat et son montant : l'outil dit quelle démarche suivre. 3. Télécharger les documents en Word, prêts à relire.](images/2-trois-gestes.webp)
+
+L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndicats de France. Ensuite, quatre questions suffisent pour connaître la démarche.
+
+**Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, courriers aux entreprises, données à publier.
+
+---
+
+## Devis ou consultation ?
+
+![Sous ces montants, des devis suffisent. Travaux jusqu'au 31 décembre 2026 : 100 000 euros. Travaux dès le 1er janvier 2027 : 140 000 euros. Fournitures et services : 60 000 euros. Hors taxes, pour l'achat entier.](images/3-sous-ces-montants.webp)
+
+| | Ce que cela veut dire |
+|---|---|
+| **Des devis** | Aucune publicité obligatoire. En demander plusieurs montre que l'argent public est bien utilisé |
+| **Une consultation** | Une publicité adaptée au montant, des critères annoncés à l'avance, les mêmes règles pour toutes les entreprises |
+
+**Le piège à éviter :** découper un achat pour rester sous le montant. L'outil demande les achats liés, les additionne et prévient.
+
+Chaque règle s'ouvre avec son texte officiel, en entier, et un lien vers Légifrance.
+
+---
+
+## Combien les autres ont-ils payé ?
+
+![Carte de France : 568 achats publiés parlent de toit et d'école. Les cinq plus ressemblants, vus depuis Châteauneuf-sur-Loire, sont à La Chapelle-d'Armentières, Bondues, Auneau-Bleury-Saint-Symphorien, Homécourt et Charbonnières-les-Bains.](images/4-achats-ressemblants.webp)
+
+**122 132 vrais achats** publiés par des communes et des groupements depuis janvier 2025.
+
+- **Les plus ressemblants d'abord, partout en France** : mots de l'objet, code d'achat, taille de la collectivité.
+- **Ou les plus proches**, d'un clic : pratique pour appeler une mairie voisine.
+- Le montant estimé ne sert jamais à trier. Sinon, l'outil ne montrerait que des prix qui donnent raison à l'estimation.
+
+**À lire avec prudence :** les quantités ne sont pas publiées. Un petit toit et un grand toit portent le même nom.
+
+---
+
+## Quel poids donner au prix ?
+
+![Histogramme : dans 3 034 avis, le prix pèse le plus souvent 40 points sur 100. Viennent ensuite 60 points, puis 50 et 30.](images/5-poids-du-prix.webp)
+
+L'outil ne donne pas de chiffre type. Il montre de vrais avis semblables, avec leurs critères et le délai laissé aux entreprises. Un exemple n'est pas un modèle : les critères se rattachent à chaque achat.
+
+---
+
+## Avant le chantier
+
+![Deux écrans de l'outil. À gauche, les monuments protégés de Beaulieu-sur-Loire et la règle à respecter. À droite, les prochaines vacances scolaires, dont celles d'été, du 3 juillet au 2 septembre 2027.](images/6-avant-le-chantier.webp)
+
+- **Un monument protégé tout près ?** L'outil montre la liste, la règle et le service à appeler.
+- **Une école ?** Les vacances de l'académie s'écrivent dans les contraintes d'un clic.
+- **Une compétence confiée à l'intercommunalité ?** Il prévient avant d'aller plus loin.
+
+---
+
+## Comparer les offres reçues
+
+![Écran de comparaison : trois offres inventées en colonnes. Pour chacune, un constat, le passage recopié de l'offre, le document et la page.](images/7-comparer.webp)
+
+1. **Déposer toutes les offres d'un coup** : un fichier ZIP par entreprise, ou un document par entreprise.
+2. **Chercher un mot** dans toutes les offres, et reprendre le bon passage.
+3. **Valider** : un constat sans passage réel est refusé.
+4. **Choisir et écrire pourquoi.** L'outil prépare la note et les courriers.
+
+Il ne note pas, ne classe pas et n'écarte personne. Une pièce scannée, qu'il ne sait pas lire, est signalée.
+
+---
+
+## Et l'IA ?
+
+L'outil n'en contient pas et n'en appelle aucune. Deux aides sont possibles, **facultatives** :
+
+| Quand | Ce que l'outil prépare | À savoir |
+|---|---|---|
+| **Avant l'achat** | Une consigne à copier dans une IA, pour décrire le besoin | Ni montant, ni offre |
+| **Pour lire les offres** | Un dossier où les noms et les prix sont masqués, avec la consigne | Relecture obligatoire, accord de la collectivité nécessaire |
+
+![À gauche, l'offre reçue : l'Atelier du Toit Fictif est une entreprise de trois personnes dirigée par M. Luc Modele. À droite, ce qui peut sortir : le nom, la taille et la personne sont remplacés par des codes.](images/8-masquer.webp)
+
+L'IA relève aussi les contradictions d'une offre et les questions à poser. L'outil vérifie que chaque passage cité existe vraiment. Rien n'est validé tout seul.
+
+**Une offre reste secrète, même masquée.** Demander d'abord l'accord du délégué à la protection des données.
+
+---
+
+## Trois règles à retenir
+
+![Une zone jaune : l'information manque. Un article cité : ouvrir, lire, vérifier. Un choix : la collectivité décide, jamais l'outil.](images/9-trois-regles.webp)
+
+---
+
+## L'installer
+
+**Le plus simple : rien.** [L'outil s'ouvre dans le navigateur](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/).
+
+| | Comment faire | Mise à jour |
+|---|---|---|
+| **Avec une icône** | Ouvrir l'outil avec Edge ou Chrome, puis « Installer sur cet ordinateur » en bas de page | Toute seule, au démarrage suivant |
+| **En fichier** | [Télécharger le fichier](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/versions.html), puis double-cliquer dessus | À remplacer à la main |
+
+Les deux fonctionnent **sans Internet**.
+
+**Reprendre un achat plus tard ?** Cliquer sur « Enregistrer le travail » : un petit fichier arrive dans les téléchargements. Il se rouvre depuis l'accueil.
+
+---
+
+## Questions fréquentes
+
+<details><summary><b>Où vont les offres importées ?</b></summary>
+
+Nulle part. Elles restent dans la page, sur l'ordinateur, et disparaissent à sa fermeture. Une règle de sécurité du navigateur empêche la page d'appeler Internet.
+</details>
+
+<details><summary><b>Est-ce que cela remplace un juriste ?</b></summary>
+
+Non. L'outil aide à démarrer et à ne rien oublier. Les procédures formalisées et la maîtrise d'œuvre n'y sont pas : il le dit et s'arrête.
+</details>
+
+<details><summary><b>Que se passe-t-il si la loi change ?</b></summary>
+
+Chaque montant a une date limite. L'outil prévient trois mois avant, puis refuse de répondre une fois la date passée. Chaque semaine, un robot est chargé de comparer les textes à ceux publiés par l'État. Un changement est signalé, puis relu par une personne : il n'est jamais publié tout seul.
+</details>
+
+<details><summary><b>Une adresse ou un achat semble faux</b></summary>
+
+L'outil recopie des sources publiques, qui contiennent parfois des erreurs. [Le signaler ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose), sans aucun nom de personne ni extrait d'offre.
+</details>
+
+<details><summary><b>Peut-on le reprendre pour son territoire ?</b></summary>
+
+Oui. La licence le permet : copier, adapter, redistribuer, en gardant la même licence et la mention de l'origine.
+</details>
+
+---
+
+## D'où viennent les données
+
+Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 22 décembre 2026.
+
+| Données | Producteur |
+|---|---|
+| 34 875 communes, SIRET, index de prix | Insee |
+| Adresses, tribunaux, comptables, préfectures ; 22 499 avis | Direction de l'information légale et administrative |
+| 9 263 groupements et leurs compétences | Ministère de l'Intérieur |
+| 122 132 achats publiés | Ministère de l'Économie |
+| 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
+| Vacances scolaires | Ministère de l'Éducation nationale |
+| 9 454 codes d'achat | Union européenne |
+| 121 textes officiels, 23 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
+
+**Rien n'est inventé.** Une information absente reste à compléter. Un texte absent de la base ne peut pas être cité : un essai automatique le refuse. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
+
+---
+
+<details><summary><b>Pour les informaticiens</b></summary>
+
+- **Une page HTML, sans serveur ni dépendance à l'exécution.** Règle de sécurité : `connect-src 'none'`. La version en ligne ajoute un seul fichier, `sw.js`, qui garde la page hors ligne et prend la suivante.
+- **Fabriquer la page** : `python3 build/assembler.py`, puis `python3 build/publier.py` pour le site.
+- **Essais** : `for t in tests/test_*.js; do node "$t"; done; python3 tests/test_surveillance.py`
+- **Automatismes** (`.github/workflows/`) : publication à chaque changement, listes reprises et contrôlées chaque mois, textes officiels comparés chaque semaine.
+- **Pour comprendre** : [les règles de l'outil](SPEC.md) · [les décisions techniques](docs/decisions.md) · [les mises à jour](docs/mise-a-jour.md) · [les composants](docs/composants.md) · [les nouveautés](CHANGELOG.md)
+- **Accessibilité : non conforme.** Aucun audit n'a encore été fait. L'outil est conçu pour le clavier et les lecteurs d'écran ; un blocage se [signale ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose).
+
+</details>
+
+## Licence
+
+[EUPL 1.2](LICENSE), la licence libre de l'Union européenne. Les bibliothèques, polices et données gardent la leur : [détail](LICENCES-TIERS.md).
+
+Fabriqué avec l'aide de Claude (Anthropic).

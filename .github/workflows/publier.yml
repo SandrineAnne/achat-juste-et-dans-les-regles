@@ -1,0 +1,37 @@
+# Vérifie l'outil, puis publie le site. Se lance à chaque changement de la branche principale, ou à la main.
+name: Publier le site
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', '*.md']
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      version: { description: Version du dépôt à publier, type: string, default: '' }
+permissions:
+  contents: read
+concurrency: { group: publication, cancel-in-progress: false }
+jobs:
+  fabriquer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: "${{ inputs.version || github.sha }}", persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22 }
+      - name: Essais
+        run: for t in tests/test_*.js; do node "$t"; done; python3 tests/test_surveillance.py
+      - name: Assembler
+        run: python3 build/assembler.py && python3 build/publier.py
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with: { path: site }
+  mettre-en-ligne:
+    needs: fabriquer
+    runs-on: ubuntu-24.04
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.mise.outputs.page_url }}" }
+    steps:
+      - id: mise
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,15 @@
+name: Signaler une erreur
+description: Une règle, une adresse, un document ou un écran semble faux
+body:
+  - type: markdown
+    attributes: { value: "**Ce message sera public.** Aucun nom de personne, aucun extrait d'offre réelle." }
+  - type: textarea
+    id: quoi
+    attributes: { label: "Qu'est-ce qui ne va pas ?", placeholder: "À l'étape « Le besoin », pour la commune de…" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: "Version écrite en bas de l'outil", placeholder: "v0.4.0, listes du 22/12/2026" }
+  - type: input
+    id: source
+    attributes: { label: "Lien vers le bon texte ou la bonne donnée, si connu" }

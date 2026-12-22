@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+page/
+site/
+!src/site/
+# Offres réelles, dossiers masqués : jamais dans ce dépôt
+/donnees-reelles/
+*.env

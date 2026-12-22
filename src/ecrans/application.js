@@ -1,0 +1,128 @@
+/* Achat juste — navigation, accueil, exemple inventé, effacement (RG-13). */
+'use strict';
+const PARCOURS = {
+  preparer: [['L’achat', ecranAchat], ['Le besoin', ecranBesoin], ['Les règles du jeu', ecranRegles], ['Les documents', ecranDocuments]],
+  comparer: [['Importer', ecranImport], ['Les pièces', ecranPieces], ['Masquer (facultatif)', ecranMasquage], ['Comparer', ecranComparaison], ['Choisir', ecranChoix]],
+};
+
+/* Ce qui reste à remplir, étape par étape : la même liste que celle montrée avant un téléchargement. */
+function resteParEtape() {
+  const d = AJ.seuils.demarche(etat.achat); if (etat.parcours !== 'preparer' || d.erreur || d.type === 'formalisee') return null;
+  const r = [0, 0, 0];
+  for (const x of AJ.trames.manquants(AJ.trames.documentsPour({ ...etat.achat, type: d.type, total: d.total }, d.type))) { const l = lieuDuManque(x); if (l && l[0] === 'preparer') r[l[1]]++; }
+  return r;
+}
+function majReste() {
+  const r = resteParEtape();
+  $('etapes').querySelectorAll('button').forEach((b, i) => { const n = b.querySelector('.reste'); n.textContent = r && i < 3 ? (r[i] ? r[i] + ' à remplir' : 'Complet') : ''; n.className = 'reste' + (r && i < 3 && r[i] ? ' vide' : ''); b.classList.toggle('fait', Boolean(r && i < 3 && !r[i])); });
+  pencher(r ? r[0] + r[1] + r[2] : etat.parcours === 'preparer' ? 12 : 0);
+}
+/* La balance penche tant qu'il reste des zones à remplir ; elle se pose à l'équilibre quand tout y est. */
+function pencher(reste) { const angle = -Math.min(12, reste) * 1.35; $('fleau').style.transform = 'rotate(' + angle + 'deg)'; for (const p of $('fleau').querySelectorAll('.plateau')) p.style.transform = 'rotate(' + -angle + 'deg)'; }
+const travailEnCours = () => Boolean((etat.achat.objet && !etat.enregistre) || (etat.comp.entreprises || []).length);
+window.addEventListener('beforeunload', ev => { if (travailEnCours() && !etat.exemple) ev.preventDefault(); });
+$('contenu').addEventListener('change', () => { etat.enregistre = false; majReste(); });
+$('contenu').addEventListener('input', differer(() => { majReste(); majFeuille(); }, 160));
+matchMedia('(max-width:74rem)').addEventListener('change', () => { etat.anciens = null; majFeuille(); });
+
+function allerA(parcours, etape) { etat.parcours = parcours; etat.etape = etape; afficherEtape(true); }
+function afficherEtape(focus) {
+  const m = vider($('contenu')), plan = $('plan'), etapes = vider($('etapes')), liste = PARCOURS[etat.parcours];
+  for (const b of $('parcours').querySelectorAll('button')) { if (b.dataset.parcours === etat.parcours) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  plan.className = 'plan' + (liste ? (etat.parcours === 'comparer' && etat.etape >= 2 && etat.etape <= 3) ? ' large' : '' : ' accueil');
+  etat.anciens = null; if (!liste) { pencher(0); $('voir-feuille').hidden = true; ecranAccueil(m); }
+  else {
+    etapes.append(el('ol', {}, liste.map(([nom], i) => el('li', {}, el('button', { type: 'button', 'aria-current': i === etat.etape ? 'step' : null, onclick: () => allerA(etat.parcours, i) }, el('span', { class: 'num', 'aria-hidden': 'true' }, String(i + 1)), el('span', {}, nom), el('span', { class: 'reste' }))))));
+    liste[etat.etape][1](m); majReste(); basculer(etat.cote || 'feuille');
+    m.append(el('div', { class: 'actions suite pas-imprimer' }, etat.etape > 0 ? el('button', { type: 'button', class: 'second', onclick: () => allerA(etat.parcours, etat.etape - 1) }, 'Étape précédente') : null, etat.etape < liste.length - 1 ? el('button', { type: 'button', class: 'bouton', id: 'suivant', onclick: () => allerA(etat.parcours, etat.etape + 1) }, 'Continuer : ' + liste[etat.etape + 1][0].toLowerCase()) : null));
+  }
+  document.title = (m.querySelector('h1') ? m.querySelector('h1').textContent + ' | ' : '') + 'Achat juste';
+  $('cote').hidden = false; if (focus) { $('annonce').textContent = ''; window.scrollTo(0, 0); $('contenu').focus({ preventScroll: true }); }
+}
+function ecranAccueil(m) {
+  const travail = el('input', { type: 'file', id: 'f-ouvrir', accept: '.json', class: 'cache', onchange: ev => { ouvrirTravail(ev.target.files[0]); ev.target.value = ''; } });
+  // Repères invisibles : la visite guidée ouvre elle-même l'écran où se trouve le vrai élément.
+  for (const r of ['montant', 'attendu', 'depot', 'texte']) m.append(el('span', { 'data-tuto': r, class: 'cache', 'aria-hidden': 'true' }));
+  const choisi = acheteurChoisi(), revenir = () => afficherEtape(false);
+  const vitrine = el('div', { class: 'vitrine', 'aria-hidden': 'true', inert: true }, el('div', { class: 'liasse' }, apercu(AJ.trames.documentsPour({ ...etat.achat, total: 0, criteres: null, quantites: null }, 'devis')[0])));
+  m.append(el('section', { class: 'hero' }, el('div', {}, el('div', {}, el('h1', {}, choisi ? 'Bienvenue. Quel achat aujourd’hui ?' : 'Achetez au juste prix, dans les règles'),
+      choisi ? carteAcheteur(revenir) : [el('p', { class: 'chapo' }, 'Indiquer la collectivité suffit : l’outil connaît déjà son adresse, son tribunal et ce que d’autres ont payé pour des achats semblables, partout en France.'), rechercheAcheteur(() => { afficherEtape(false); $('contenu').querySelector('.entree .bouton').focus(); }, { libelle: 'Commune, intercommunalité ou syndicat' })],
+      el('div', { class: 'liens' }, el('button', { type: 'button', class: 'lien', id: 'exemple', 'data-tuto': 'exemple', onclick: chargerExemple }, 'Essayer avec un exemple inventé'), el('label', { for: 'f-ouvrir', class: 'lien', tabindex: '0', onkeydown: ev => { if (ev.key === 'Enter') travail.click(); } }, 'Rouvrir un travail enregistré'), travail)), vitrine)),
+    el('section', { class: 'bloc' }, el('div', {}, el('div', { class: 'entrees' }, [['Préparer un achat', 'Quatre questions pour connaître la démarche. Les documents s’écrivent en direct, prêts à envoyer en Word.', 'preparer'], ['Comparer les offres', 'Déposez toutes les offres d’un coup. L’outil retrouve ce que dit chacune et rédige la note de choix et les courriers.', 'comparer']].map(([t, d, p]) => el('section', { class: 'entree' }, el('strong', {}, t), el('span', {}, d), el('button', { type: 'button', class: 'bouton', onclick: () => allerA(p, 0) }, t)))))),
+    blocRegle(),
+    el('section', { class: 'bloc' }, el('div', {}, el('h2', {}, 'Trois engagements'), el('ul', { class: 'engagements' }, [['Rien n’est inventé', 'Ce qui manque apparaît en jaune. Chaque règle s’affiche avec son texte officiel.'], ['Rien ne sort', 'Tout reste sur l’ordinateur. L’outil n’envoie rien et ne garde rien.'], ['L’humain décide', 'L’outil ne note pas, ne classe pas et n’écarte aucune entreprise.']].map(([t, d]) => el('li', {}, el('strong', {}, t), d))),
+      el('h3', {}, 'Ce qu’il ne fait pas'), el('p', {}, 'Il ne traite ni les procédures formalisées ni la maîtrise d’œuvre. Il ne lit pas les documents scannés : il vous les signale. Il ne couvre pas les collectivités d’outre-mer qui ont leurs propres règles d’achat, comme la Nouvelle-Calédonie ou la Polynésie française.'),
+      el('h3', {}, 'Ce qu’il connaît'), el('p', {}, nombre(ETAT_REF.communes) + ' communes, ' + nombre(ETAT_REF.groupements) + ' intercommunalités et syndicats, ' + nombre(ETAT_REF.cpv) + ' codes d’achat européens, ' + nombre(ETAT_REF.marches) + ' achats et ' + nombre(ETAT_REF.avis) + ' avis publiés, ' + nombre(ETAT_REF.monuments) + ' monuments protégés et le calendrier des vacances. '), el('button', { type: 'button', class: 'lien', onclick: ouvrirSources }, 'Voir les sources, les ' + AJ.textes.TEXTES.length + ' textes et les ' + AJ.textes.JURISPRUDENCE.length + ' décisions de justice'))));
+}
+/* La règle à manipuler : on déplace le montant, la réponse change tout de suite. */
+function blocRegle() {
+  const c = { nature: 'travaux', montant: 35000, date: aujourdhui() }, regle = regleGraduee({ glisser: true }), reponse = el('p', { class: 'reponse', role: 'status' }), e = AJ.trames.euros;
+  const depuis = t => { const m = 10 ** (ECHELLE[0] + (ECHELLE[1] - ECHELLE[0]) * t / 1000), p = 10 ** (Math.floor(Math.log10(m)) - 1); return Math.round(m / p) * p; };
+  const curseur = el('input', { type: 'range', min: '0', max: '1000', 'aria-label': 'Montant hors taxes de l’achat', oninput: () => { c.montant = depuis(Number(curseur.value)); maj(); } }); curseur.value = String(Math.round(placer(c.montant) * 10));
+  const maj = () => {
+    regle.maj(c); curseur.setAttribute('aria-valuetext', e(c.montant)); const d = AJ.seuils.demarche(c); vider(reponse); if (d.erreur) return;
+    reponse.append('À ' + e(c.montant) + ' hors taxes, ', el('strong', {}, { devis: 'des devis suffisent', consultation: 'il faut consulter les entreprises', formalisee: 'faites-vous accompagner' }[d.type]), '. ', refBouton(d.type === 'formalisee' ? d.sourceFormalise : d.seuil.source));
+    const suivant = AJ.seuils.SEUILS_DISPENSE.find(s => !s.cas && s.du > c.date && s.nature === (c.nature === 'travaux' ? 'travaux' : 'fournitures')); vider(bientot); if (suivant) bientot.append('À partir du ' + AJ.trames.dateFr(suivant.du) + ', des devis suffiront sous ' + e(suivant.montant) + '. ', refBouton(suivant.source));
+  }, bientot = el('p', { class: 'meta' });
+  regle.append(curseur); const n = el('section', { class: 'bloc papier' }, el('div', {}, el('h2', {}, 'Faut-il des devis ou une consultation ?'), el('p', {}, 'Faites glisser le montant.'), boutonsRadio(c, 'nature', 'Nature de l’achat', [['travaux', 'Travaux'], ['services', 'Fournitures ou services']], () => maj()), regle, reponse, bientot));
+  maj(); return n;
+}
+// Les seuils du jour, tirés de la même table que la démarche.
+function tableauSeuils() {
+  const j = aujourdhui(), e = AJ.trames.euros, S = AJ.seuils.SEUILS_DISPENSE.filter(s => s.au >= j).sort((a, b) => b.nature.localeCompare(a.nature) || (a.cas ? 1 : 0) - (b.cas ? 1 : 0) || a.du.localeCompare(b.du));
+  if (!S.length) return null;
+  const nom = s => (s.cas ? 'Pompes à chaleur et réseau de chaleur' : s.nature === 'travaux' ? 'Travaux' : 'Fournitures et services');
+  const quand = s => (s.du > j ? 'À partir du ' + AJ.trames.dateFr(s.du) : S.some(x => x.nature === s.nature && x.du > s.au) ? 'Jusqu’au ' + AJ.trames.dateFr(s.au) : 'En ce moment');
+  return el('section', {}, el('h2', {}, 'Sous ces montants, des devis suffisent'), el('div', { class: 'tableau seuils' }, el('table', {}, el('thead', {}, el('tr', {}, ['Achat', 'Montant hors taxes', 'Quand', 'Texte officiel'].map(x => el('th', { scope: 'col' }, x)))), el('tbody', {}, S.map(s => el('tr', {}, el('th', { scope: 'row' }, nom(s)), el('td', {}, el('strong', {}, e(s.montant))), el('td', {}, quand(s)), el('td', {}, refBouton(s.source))))))));
+}
+// Chaque jeu de données, son auteur, sa date et sa licence.
+function sourcesDonnees() {
+  const L = [['Communes et anciennes communes', 'Insee, code officiel géographique ' + ETAT_REF.millesime, 'https://www.insee.fr/fr/information/8740218'], ['Adresses, téléphones, comptables, tribunaux, préfectures', 'Premier ministre (DILA), annuaire du service public', 'https://www.data.gouv.fr/datasets/53699fe4a3a729239d206227'], ['Intercommunalités, syndicats et compétences', 'Ministère de l’Intérieur (DGCL), base nationale sur l’intercommunalité', 'https://www.banatic.interieur.gouv.fr/'], ['Numéros SIRET', 'Insee, base Sirene', 'https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret'], ['Codes européens des achats', 'Office des publications de l’Union européenne, règlement (CE) n° 213/2008', 'https://eur-lex.europa.eu/eli/reg/2008/213/oj'], ['Index de prix des travaux', 'Insee, index bâtiment et travaux publics', 'https://www.insee.fr/fr/statistiques/series/102866374'], ['Achats publiés, du ' + AJ.trames.dateFr(ETAT_REF.marchesDu) + ' au ' + AJ.trames.dateFr(ETAT_REF.marchesAu), 'Ministère de l’Économie, données essentielles de la commande publique', 'https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-fichiers-consolides'], ['Avis publiés, du ' + AJ.trames.dateFr(ETAT_REF.avisDu) + ' au ' + AJ.trames.dateFr(ETAT_REF.avisAu), 'Direction de l’information légale et administrative, Bulletin officiel des annonces des marchés publics', 'https://www.boamp.fr/'], ['Monuments historiques', 'Ministère de la Culture, liste des immeubles protégés', 'https://www.data.gouv.fr/datasets/immeubles-proteges-au-titre-des-monuments-historiques-2'], ['Sites patrimoniaux remarquables', 'Ministère de la Culture', 'https://www.data.gouv.fr/datasets/628da9ff836d8bf454c7fd48'], ['Vacances des élèves', 'Ministère de l’Éducation nationale, calendrier scolaire', 'https://data.education.gouv.fr/explore/dataset/fr-en-calendrier-scolaire/']];
+  return el('section', {}, el('h2', {}, 'Données embarquées'), el('p', {}, 'Fichiers publics pris le ' + dateRef() + ' et enfermés dans l’outil. Ils ne changent qu’avec une nouvelle version.'), el('ul', { class: 'liste-simple' }, L.map(([t, d, u]) => el('li', {}, el('strong', {}, t), el('br'), el('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, d)))));
+}
+function ouvrirSources() {
+  $('plan').className = 'plan'; $('cote').hidden = true;
+  const T = AJ.textes, m = vider($('contenu')), codes = [...new Set(T.TEXTES.map(t => t.code))];
+  m.append(el('h1', { tabindex: '-1' }, 'Les textes derrière l’outil'), el('p', { class: 'chapo' }, 'Lus le ' + AJ.trames.dateFr(T.VERIFIE_LE) + ' dans les données officielles de Légifrance, par Libre justice. Une version plus récente peut exister : le lien ouvre toujours la source.'),
+    sourcesDonnees(), tableauSeuils(), el('h2', {}, 'Décisions de justice'), el('p', {}, 'Les résumés sont propres à l’outil. Un juriste doit encore les relire.'), el('div', { class: 'tableau' }, el('table', {}, el('thead', {}, el('tr', {}, ['Sujet', 'Décision', 'Ce qu’elle dit'].map(x => el('th', { scope: 'col' }, x)))), el('tbody', {}, T.JURISPRUDENCE.map(j => el('tr', {}, el('th', { scope: 'row' }, j.sujet), el('td', {}, el('a', { href: j.lien, target: '_blank', rel: 'noopener noreferrer' }, j.decision)), el('td', {}, j.dit)))))),
+    ...codes.flatMap(c => [el('h2', {}, c), el('ul', { class: 'liste-simple' }, T.TEXTES.filter(t => t.code === c).map(t => el('li', {}, el('details', {}, el('summary', {}, t.ref), el('p', { class: 'page' }, t.texte), t.nota ? el('p', { class: 'meta' }, t.nota) : null, el('a', { href: t.lien, target: '_blank', rel: 'noopener noreferrer' }, 'Ouvrir sur Légifrance')))))]), el('button', { type: 'button', class: 'second', onclick: () => { $('cote').hidden = false; afficherEtape(true); } }, 'Revenir'));
+  window.scrollTo(0, 0); m.querySelector('h1').focus();
+}
+
+// ——— Exemple entièrement inventé : il passe par la vraie chaîne d'import ———
+async function chargerExemple() {
+  const x = JSON.parse($('donnees-exemple').textContent), octets = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  const a = lireTravail(JSON.stringify(x.travail));
+  a.date = aujourdhui(); const limite = new Date(); limite.setDate(limite.getDate() + 30); a.dateLimite = limite.toISOString().slice(0, 10);
+  etat.achat = a; etat.exemple = true; etat.comp = nouvelleComparaison(); etat.comp.liens = 'Aucun lien déclaré par la personne qui analyse les offres.';
+  actualiserDemarche(); annoncer('Chargement de l’exemple…');
+  const r = await importerFichiers(x.offres.map(o => new File([octets(o.zip)], o.nom)), annoncer);
+  ajouterEntreprises(r.recus); allerA('preparer', 0);
+  annoncer('Exemple chargé : un achat et trois offres, entièrement inventés.');
+}
+function toutEffacer() { etat.exemple = false; etat.achat = {}; etat.comp = {}; etat.parcours = ''; etat.etape = 0; etat.refs = []; vider($('texte')); afficherEtape(true); annoncer('Tout est effacé. Rien n’a été gardé.'); }
+
+function verifierLaBase() {
+  const b = AJ.seuils.etatDeLaBase(aujourdhui());
+  if (b.etat === 'a-jour') return;
+  $('alerte-base').append(el('p', { class: 'message' }, b.etat === 'perimee' ? 'Les seuils n’ont plus été vérifiés depuis le ' + AJ.trames.dateFr(b.limite) + '. L’outil ne propose plus de démarche : prenez la dernière version.' : 'Les seuils sont vérifiés jusqu’au ' + AJ.trames.dateFr(b.limite) + '. Pensez à prendre la prochaine version de l’outil.'));
+}
+$('version').textContent = 'v' + VERSION_OUTIL + ', listes du ' + dateRef();
+$('signaler').append(lienPublic(PUBLICATION.depot + '/issues/new/choose', 'Signaler un problème ou raconter un essai'), ' (page publique, sans nom ni extrait d’offre)');
+/* RG-42 : le fichier téléchargé ne se met pas à jour seul. Il dit son âge et mène à la page des versions, au clic. */
+if (!$('installation').dataset.site) {
+  $('installation').append(lienPublic(PUBLICATION.site + 'versions.html', 'Vérifier s’il existe une version plus récente'), ' (ouvre Internet)');
+  const mois = Math.floor((Date.parse(aujourdhui()) - Date.parse(ETAT_REF.date)) / 2628e6);
+  if (mois >= 4) $('alerte-base').append(el('p', { class: 'info' }, 'Les listes de ce fichier ont ' + mois + ' mois. ', lienPublic(PUBLICATION.site + 'versions.html', 'Voir s’il existe une version plus récente'), ' (ouvre Internet).'));
+} else $('installation').append(lienPublic(PUBLICATION.site + 'versions.html', 'Nouveautés et fichier à télécharger'), '. ');
+$('accueil-lien').addEventListener('click', () => { etat.parcours = ''; afficherEtape(true); });
+for (const b of $('parcours').querySelectorAll('button')) b.addEventListener('click', () => allerA(b.dataset.parcours, 0));
+/* Effacer demande une confirmation dans la page, sans fenêtre du navigateur. */
+$('effacer').addEventListener('click', () => {
+  const b = $('effacer'); if (b.dataset.pret) { delete b.dataset.pret; b.textContent = 'Tout effacer'; toutEffacer(); return; }
+  b.dataset.pret = '1'; b.textContent = 'Confirmer : tout effacer'; setTimeout(() => { if (b.dataset.pret) { delete b.dataset.pret; b.textContent = 'Tout effacer'; } }, 6000);
+});
+verifierLaBase();
+afficherEtape(false);
+// Les listes se préparent quand le navigateur est libre : la première recherche est alors immédiate.
+(window.requestIdleCallback || (f => setTimeout(f, 400)))(() => { AJ.ref.chercherAcheteur('preparation'); setTimeout(() => AJ.ref.preparerMarches(), 300); });

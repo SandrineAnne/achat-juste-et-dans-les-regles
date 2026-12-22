@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achat juste : préparer un achat et comparer les offres</title>
+<link rel="stylesheet" href="prise-en-main.css">
+<!-- STYLE -->
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="bandeau">
+  <p class="marque"><button type="button" id="accueil-lien" title="Revenir à l’accueil"><svg class="balance" viewBox="0 0 40 34" aria-hidden="true" fill="none" stroke="#1f2268" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4v26M12 31h16"/><g class="fleau" id="fleau"><path d="M5 8h30"/><g class="plateau"><path d="M5 8 1 19h8z"/><path d="M1 19a4 4 0 0 0 8 0z" fill="#ffe270"/></g><g class="plateau"><path d="M35 8l-4 11h8z"/><path d="M31 19a4 4 0 0 0 8 0z" fill="#1f2268"/></g></g></svg>Achat juste</button></p>
+  <nav class="parcours" aria-label="Parcours" id="parcours" data-tuto="parcours">
+    <button type="button" data-parcours="preparer">Préparer un achat</button>
+    <button type="button" data-parcours="comparer">Comparer les offres</button>
+  </nav>
+  <div class="outils" id="outils"><button type="button" id="effacer" class="discret" data-tuto="effacer">Tout effacer</button></div>
+</header>
+<div id="alerte-base" role="status"></div>
+<nav class="etapes" id="etapes" aria-label="Étapes" data-tuto="etapes"></nav>
+<div class="plan" id="plan">
+  <main id="contenu" tabindex="-1"><h1>Achat juste</h1><noscript><p>JavaScript doit être activé dans le navigateur pour utiliser cet outil.</p></noscript></main>
+  <aside class="cote" id="cote" aria-label="Le document et les textes officiels">
+    <div class="bascule" id="bascule" role="group" aria-label="Afficher"></div>
+    <div class="defile" id="cote-feuille"></div>
+    <div class="defile loi" id="texte" data-tuto="texte"></div>
+  </aside>
+</div>
+<button type="button" class="bouton" id="voir-feuille">Voir le document</button>
+<dialog id="feuille" aria-label="Texte officiel"></dialog>
+<div id="annonce" class="annonce" role="status" aria-live="polite"></div>
+<footer>
+  <p data-tuto="version">Achat juste <span id="version"></span>. Tout reste sur l’ordinateur : l’outil n’envoie rien et ne garde rien.</p>
+  <p id="installation"></p>
+  <p>Aide à la rédaction et à la lecture. Il ne remplace ni un juriste ni la décision des élus.</p>
+  <p id="signaler"></p>
+  <details><summary>Accessibilité : non conforme</summary><p>Aucun audit d’accessibilité n’a encore été fait. L’outil est conçu pour être utilisé au clavier et avec un lecteur d’écran. Un blocage se signale avec le lien « Signaler un problème ».</p></details>
+</footer>
+<script src="prise-en-main.js"></script>
+<!-- SCRIPTS -->
+</body>
+</html>

@@ -1,0 +1,64 @@
+# Mettre à jour les textes officiels
+
+Version documentée : 0.4.0
+
+Trois choses vieillissent : les textes, les listes et l'outil lui-même.
+
+| Quoi | Qui s'en charge | Publié seul ? |
+|---|---|---|
+| Listes (communes, adresses, achats, avis, monuments, vacances) | GitHub, le 6 du mois (`listes.yml`), avec contrôles | Oui, si tous les contrôles passent |
+| Textes officiels | GitHub, chaque lundi (`textes.yml`) : signalement et proposition | Non, jamais |
+| L'outil installé sur les postes | Le navigateur, à l'ouverture | Oui, au démarrage suivant |
+| Le fichier téléchargé | La personne qui l'utilise | Non : lien « Vérifier s'il existe une version plus récente » |
+
+Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 jours avant, puis refuse de proposer une démarche.
+
+## Quand un signalement « Textes officiels à relire » arrive
+1. Lire chaque texte cité sur Légifrance, et les textes récents du Journal officiel : une loi peut créer un seuil sans modifier l'article du code.
+2. Dire si une règle change. Si oui : SPEC, puis `seuils.js`, `familles.js` ou `trames.js`, puis un test.
+3. Faire valider par un juriste ou un acheteur nommé.
+4. Accepter la proposition préparée (lien en bas du signalement) : le site est refait tout seul.
+
+La surveillance cherche les articles par leur numéro officiel et les nouveaux textes par leur titre : elle peut en oublier. La relecture complète ci-dessous reste utile une fois par an, en décembre.
+
+## Relecture complète, à la main
+1. Relire à la source (Libre justice ou Légifrance) chaque texte de `src/coeur/textes.js`. Un article réécrit change d'identifiant LEGIARTI.
+2. Chercher au Journal officiel les lois, décrets, arrêtés et avis récents sur la commande publique. C'est indispensable : une loi peut créer un seuil sans modifier l'article du code (c'est le cas en 2026).
+3. Enregistrer les réponses dans un dossier, puis lancer `python3 -I build/extraire_sources.py <dossier> <AAAA-MM-JJ>`. Le script s'arrête si un texte ou une décision ne correspond pas à la source.
+4. Comparer l'ancienne et la nouvelle base : `python3 build/comparer_sources.py <ancien textes.js> <nouveau textes.js>`.
+5. **Faire valider les changements par un juriste ou un acheteur nommé.** Rien n'entre dans l'outil sans cet accord.
+6. Adapter `seuils.js` ou les trames, ajouter un test, changer le numéro de version, publier à la même adresse.
+
+## Les listes embarquées (communes, adresses, codes, achats publiés)
+GitHub s'en charge chaque mois. À faire à la main en janvier, quand l'Insee publie la nouvelle liste des communes : tant que `MILLESIME` n'est pas changé, le contrôle échoue et les anciennes listes restent en ligne.
+1. `python3 build/referentiels.py telecharger <dossier>` : environ 6 Go, tout vient des sites officiels.
+2. En janvier : changer `MILLESIME` dans `build/referentiels.py` et l'adresse des fichiers de l'Insee.
+3. `python3 build/referentiels.py construire <dossier> <AAAA-MM-JJ>` : environ quatre minutes. Le programme s'arrête si la liste des communes ne correspond pas au code officiel géographique, si un SIRET est faux ou si un code européen manque.
+4. Lancer `python3 build/controler_listes.py <ancien etat.json> src/referentiels/etat.json` puis `node tests/test_referentiels.js`, et déposer la nouvelle version.
+
+| Données | Producteur | Fichier pris le 22/12/2026 |
+|---|---|---|
+| Communes, anciennes communes, articles des noms | Insee, code officiel géographique | millésime 2026, 34 875 communes |
+| Population, codes postaux, centre des communes | geo.api.gouv.fr (Insee, La Poste, IGN) | jour même |
+| Mairies, préfectures, tribunaux, comptables, UDAP | DILA, annuaire du service public | `all_latest.tar.bz2` du 22/12/2026, https://lecomarquage.service-public.gouv.fr/donnees_locales_v4/all_latest.tar.bz2 |
+| Groupements, membres, compétences | DGCL, base nationale sur l'intercommunalité | export France du 22/12/2026 |
+| SIRET des sièges, CCAS | Insee, base Sirene | fichiers du 01/12/2026 |
+| Codes européens et clés | Office des publications de l'Union européenne | règlement (CE) n° 213/2008 et liste eForms |
+| Index BT, TP et divers | Insee, banque de données macroéconomiques | jour même |
+| Achats publiés 2025 et 2026 | Ministère de l'Économie | fichiers du 14/12/2026 |
+| Avis de procédure adaptée, quinze derniers mois | DILA, BOAMP | jour même, https://boamp-datadila.opendatasoft.com |
+| Immeubles protégés, sites patrimoniaux remarquables | Ministère de la Culture | fichiers des 17/12/2026 et 21/12/2026 |
+| Vacances scolaires, académie de chaque département | Ministère de l'Éducation nationale | jour même |
+| Fusions et changements de code des communes | Insee | millésime 2026 |
+
+Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de 148 groupements ; l'outil les demande. 25 immeubles protégés n'ont pas pu être rattachés à une commune actuelle (notice sans code ou territoire hors périmètre). Seuls 3 087 avis sur 22 499 donnent le poids de leurs critères sous une forme sûre. L'annuaire cite tous les tribunaux d'une même cour d'appel : c'est l'article R. 221-3 du code de justice administrative qui désigne le tribunal, par département.
+
+## Dates déjà connues
+| Date | Ce qui change |
+|---|---|
+| 01/01/2027 | Nouvelle liste des communes (fusions) : l'outil garde celle du 1er janvier 2026 jusqu'à la version suivante |
+| 31/12/2026 | Fin du seuil temporaire pour les pompes à chaleur (décret n° 2026-792) |
+| 01/01/2027 | Travaux : 140 000 € HT (loi n° 2026-403, art. 13) ; nouvel avis sur les seuils |
+| 31/12/2027 | Date limite de vérification de tous les seuils de l'outil |
+
+Validation des changements : personne à désigner.

@@ -1,0 +1,105 @@
+# SPEC — Achat juste — v0.4
+Statut : prototype à faire essayer par des communes volontaires
+Source : échanges avec l'émettrice du besoin et réactions publiques à un post LinkedIn sur les outils gratuits
+
+En cinq lignes : une commune sans acheteur décrit son achat ; l'outil dit quelle démarche suivre, texte officiel à l'appui, et rédige les documents. Quand les offres arrivent, elle les importe en lot, retrouve les passages utiles critère par critère, choisit et garde une trace. Tout reste sur le poste. L'outil ne note, ne classe et n'écarte personne.
+
+## 1. Le besoin en une phrase
+Acheter dans les règles et savoir l'expliquer, sans service des marchés.
+
+## 2. Utilisateurs, volumétrie et situation actuelle
+- Profils : secrétaires de mairie, élus, agents techniques ; peu d'aisance informatique
+- Ouverture : public (outil libre, version générique sans logo)
+- Pourquoi un outil : les logiciels du marché visent les services achats ; les trames gratuites ne disent pas laquelle choisir
+- Rustine : non
+- Documents produits : demande de devis, lettre de consultation, contrat, description du besoin, tableau de prix, cadre de réponse, note de choix, courriers (mention de traçabilité en pied de page)
+- Appels vers l'extérieur : aucun ; des liens vers des sites publics s'ouvrent seulement au clic ; version installée : RG-42
+- Volume : 2 à 20 offres, jusqu'à 400 fichiers et 400 Mo décompressés par archive
+- Situation actuelle chiffrée et gain visé : non mesurés, à relever avec les communes volontaires
+
+## 3. Parcours principal
+1. L'achat : acheteur, objet, montant entier, date → démarche et obligations
+2. Le besoin, puis les règles du jeu (critères, environnement, contrat)
+3. Les documents en Word ; ce qui manque est en jaune
+4. Import des offres en lot, après déclaration des liens ; contrôle des pièces
+5. Facultatif : masquage relu, dossier pour une IA autorisée
+6. Comparaison critère par critère, chaque constat avec son passage
+7. Choix, note, courriers
+
+## 4. Règles de gestion
+- RG-01 — La démarche dépend de la nature, du montant et de la date ; chaque obligation renvoie à son texte.
+- RG-02 — Chaque seuil a une période ; hors période, l'outil refuse de répondre.
+- RG-03 — Une demande de devis ne mentionne jamais de procédure adaptée ni de règlement de consultation.
+- RG-04 — Une information absente est marquée « À compléter » et listée avant tout téléchargement.
+- RG-05 — Une consultation contient au moins une condition et un critère sur l'environnement.
+- RG-06 — Chaque entreprise reçoit un code (A, B, C…) dans l'ordre de dépôt.
+- RG-07 — Noms, numéros, adresses, téléphones, courriels, sites et coordonnées bancaires sont masqués ; les chantiers cités sont signalés, l'agent décide.
+- RG-08 — Aucun dossier masqué ne sort si un document n'est pas relu ou si un nom ou un prix reste visible.
+- RG-09 — Les prix ne sortent jamais dans le dossier masqué.
+- RG-10 — L'outil ne donne ni note globale, ni classement, ni élimination.
+- RG-11 — Un constat proposé par une IA est « à vérifier » tant que son passage n'est pas retrouvé et validé.
+- RG-12 — Un document scanné ou illisible est signalé, jamais ignoré.
+- RG-13 — Aucun appel Internet ; « Tout effacer » vide l'outil.
+- RG-14 — Le montant retenu est celui de l'achat entier.
+- RG-15 — Une marque sans « ou équivalent », ou une fiche de fabricant, est signalée.
+- RG-16 — Une condition d'implantation locale est signalée.
+- RG-17 — Seuls les critères annoncés apparaissent dans la comparaison.
+- RG-18 — La note de prix suit la formule annoncée : (prix le plus bas ÷ prix) × points.
+- RG-19 — Un prix inférieur d'au moins 30 % à la médiane des autres déclenche une demande d'explications, jamais une mise à l'écart.
+- RG-20 — Les pièces exigées et les informations utiles sont distinguées.
+- RG-21 — Des durées contradictoires entre documents sont signalées.
+- RG-22 — Les vérifications avant accord (délégation, crédits, écrit, attestations, recours) sont rappelées et tracées.
+- RG-23 — Les liens avec les entreprises sont déclarés avant l'import.
+- RG-24 — Un constat ne se valide qu'avec un passage réellement présent dans l'offre.
+- RG-25 — La note communicable ne contient ni prix unitaires ni détail technique.
+- RG-26 — Le courrier de rejet donne les raisons, l'entreprise retenue et le tribunal.
+- RG-27 — L'acheteur se choisit dans la liste officielle ; ce que la source ne donne pas reste à compléter. Une saisie de l'agent n'est jamais remplacée.
+- RG-28 — Une compétence confiée à un groupement est signalée, avec sa source ; l'outil ne conclut pas.
+- RG-29 — Les documents nomment l'acheteur selon sa nature ; les textes de l'agent ne changent pas.
+- RG-30 — Les codes européens et les index de prix viennent des listes officielles ; l'agent choisit.
+- RG-31 — Les achats comparables sont montrés tels que publiés, avec date, distance et réserves ; accords-cadres exclus. Ils sont cherchés dans toute la France et triés d'abord par ressemblance (mots de l'objet, code d'achat, taille de la collectivité), ou par distance au choix. Le montant ne compte pas dans la ressemblance : l'estimation de l'agent se confirmerait elle-même.
+- RG-32 — Les achats de la même famille publiés par l'acheteur depuis un an sont rappelés, sans être additionnés d'office.
+- RG-33 — La fiche de données à publier suit la liste et les valeurs de l'arrêté du 22 décembre 2022 modifié.
+- RG-34 — Un SIRET n'est repris d'une offre que si sa clé de contrôle est juste et s'il n'est pas celui de l'acheteur.
+- RG-35 — Pour des travaux, les monuments protégés de la commune et l'existence d'un site patrimonial remarquable sont montrés, avec leur source ; l'agent dit si le lieu est concerné, l'outil ne conclut pas.
+- RG-36 — Si l'agent répond oui, les documents rappellent l'autorisation préalable et la vérification est ajoutée avant l'accord.
+- RG-37 — Pour un lieu qui accueille des élèves, les vacances de l'académie sont proposées telles que publiées ; rien n'est écrit sans un clic.
+- RG-38 — Les avis publiés au BOAMP sont montrés avec leurs critères et leurs délais. Un poids de critère n'est repris que s'il est écrit clairement et si le total fait 100. Aucun contact n'est embarqué. Même tri que RG-31.
+- RG-39 — La forme juridique, le capital, l'effectif, l'année de création et les numéros de certificat ou d'assurance sont masqués ; un nom isolé en signature est signalé, l'agent décide. L'équipe prévue pour le chantier reste lisible.
+- RG-40 — La consigne pour une IA demande aussi les contradictions d'une offre et les questions à poser. Une contradiction n'est montrée comme retrouvée que si ses deux passages existent ; aucune question n'est envoyée par l'outil.
+- RG-41 — La consigne pour décrire le besoin ne contient ni montant estimé, ni nom de la collectivité, ni offre ; l'agent la relit avant de la copier.
+- RG-42 — La page n'appelle jamais Internet. Dans la version installée, seul le navigateur récupère la nouvelle version, depuis le site de l'outil ; elle est proposée, puis prise au prochain démarrage ou au clic, jamais pendant un travail en cours.
+
+## 5. Données et logiciels en jeu
+- Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
+- Données embarquées : fichiers publics (Insee, DILA, DGCL, Union européenne, ministères de l'Économie, de la Culture et de l'Éducation nationale), voir `docs/mise-a-jour.md`
+- Sorties : Word (.docx), .json, .md
+- Stockage : aucun (seule la première ouverture de l'aide est notée dans le navigateur)
+- Sensibilité : offres couvertes par le secret des affaires ; noms d'interlocuteurs
+- Logiciels en jeu : aucun
+
+## 6. Format retenu et pourquoi
+A — un seul fichier HTML : rien à installer, les offres ne quittent pas le poste.
+- Navigateurs cibles : Edge, Chrome et Firefox récents (seul Chromium essayé en v0.1)
+- Aide intégrée : tutoriel + assistant « Une question ? » — utilisateurs nombreux et occasionnels
+- Barèmes : seuils de la commande publique, valables jusqu'au 31/12/2027, mis à jour selon `docs/mise-a-jour.md`
+
+## 7. Points de vigilance
+L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l'agent : l'accord du délégué à la protection des données et de la collectivité est nécessaire avant.
+
+## 8. Critères d'acceptation
+- CA-01 (RG-02) — Une toiture à 120 000 € HT donne « consultation » le 31/12/2026 et « devis » le 01/01/2027.
+- CA-02 (RG-08) — Le dossier masqué est refusé tant qu'un document n'est pas relu.
+- CA-03 (RG-24) — Un passage inventé ne peut pas être validé.
+- CA-05 (RG-27) — « Châteauneuf-sur-Loire » choisi, l'adresse, le SIRET et le tribunal d'Orléans sont remplis.
+- CA-06 (RG-35) — Travaux à Beaulieu-sur-Loire : le site patrimonial remarquable et l'église Saint-Étienne sont signalés.
+- CA-07 (RG-37) — École à Châteauneuf-sur-Loire : les vacances d'été 2027 vont du 3 juillet au 2 septembre.
+- CA-08 (RG-40) — Une contradiction dont un passage est inventé n'est pas présentée comme retrouvée.
+- CA-04 (RG-04) — Une zone vide est annoncée avant le téléchargement.
+
+## 9. Hors périmètre
+Procédures formalisées, maîtrise d'œuvre, dispense pour petits lots, collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, suivi des factures, lecture optique des scans, notation automatique.
+
+## 10. À faire préciser
+- Qui relit les trames et valide les mises à jour (juriste ou acheteur) ?
+- Quelles communes volontaires pour l'essai ?

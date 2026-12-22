@@ -1,0 +1,28 @@
+# Décisions techniques — Achat juste
+
+Version documentée : 0.4.0
+
+| Date | Décision | Raison |
+|---|---|---|
+| 22/12/2026 | Un seul outil, deux parcours | Demande de l'autrice ; les critères annoncés passent directement à la comparaison |
+| 22/12/2026 | Format A, un seul fichier hors ligne | Offres couvertes par le secret des affaires ; rien à installer |
+| 22/12/2026 | Textes officiels embarqués et recopiés par programme | Exigence « ne rien inventer » : une référence absente de la base fait échouer le test `test_sources.js` |
+| 22/12/2026 | Les contrats renvoient au CCAG au lieu de fixer une pénalité | Aucune valeur inventée ; dérogation écrite seulement si la commune en fixe une |
+| 22/12/2026 | Aucun indice, formule de révision ou délai de recours proposé | Pas de source générale valable pour tous les achats |
+| 22/12/2026 | Aucun montant proposé sans le mot « total » | Dans un tableau PDF, « 420 » et « 118,00 » peuvent se lire « 420 118,00 » |
+| 22/12/2026 | Listes officielles enfermées dans le fichier (7,4 Mo) au lieu d'un appel à un service en ligne | L'outil doit rester 100 % local ; le fichier passe de 2,2 à 9,6 Mo |
+| 22/12/2026 | Tribunal désigné par l'article R. 221-3, non par l'annuaire | L'annuaire cite tous les tribunaux de la cour d'appel et oublie celui de quatre départements |
+| 22/12/2026 | SIRET pris dans Sirene (siège), non dans l'annuaire | 257 communes ont dans l'annuaire un autre établissement que le siège |
+| 22/12/2026 | Accords-cadres et bons de commande exclus des achats comparables | Leur montant publié est un maximum estimé, pas un prix |
+| 22/12/2026 | Aucun nom d'entreprise titulaire dans les achats comparables | Informer sur les prix sans orienter vers une entreprise |
+| 22/12/2026 | « La personne publique » pour les syndicats et les CCAS | Terme juridiquement exact pour tous, accordé au féminin comme « la commune » |
+| 22/12/2026 | Achats comparables triés par ressemblance du besoin, non par distance | Demande de l'autrice : un achat semblable à 400 km éclaire mieux qu'un achat différent à 20 km. Poids choisis par l'outil : mots 60 %, code 25 %, taille 15 % |
+| 22/12/2026 | Montant écarté de la ressemblance | Trier par prix voisin ferait confirmer l'estimation par elle-même |
+| 22/12/2026 | Version installable servie par GitHub Pages, sans changer `connect-src 'none'` | La page ne peut toujours appeler personne ; seul le fichier `sw.js` télécharge la version suivante, depuis le même site |
+| 22/12/2026 | La nouvelle version attend le démarrage suivant | Un rechargement forcé ferait perdre un travail en cours |
+| 22/12/2026 | Poids des critères repris seulement si le total fait 100 et si aucun nom de critère ne contient de chiffre | Un sous-critère mal découpé donnerait un exemple faux |
+| 22/12/2026 | Aucun contact repris des avis | Les avis du BOAMP contiennent des noms, téléphones et courriels d'agents |
+| 22/12/2026 | Communes « à l'étude » écartées des sites patrimoniaux remarquables | Sans numéro dans la liste du ministère, la protection n'existe pas encore |
+| 22/12/2026 | Surveillance des textes par les fichiers ouverts de la DILA, chaque semaine | Sans compte ni clé ; la DILA retire les fichiers quotidiens à chaque nouvelle base complète, un passage mensuel pourrait en manquer |
+| 22/12/2026 | Listes publiées sans relecture humaine, textes jamais | Une liste se contrôle par programme ; une règle de droit se lit |
+| 22/12/2026 | Présentation propre à l'outil, sans charte de collectivité | Demande de l'autrice : outil public, générique |

@@ -1,0 +1,68 @@
+/* Achat juste — relecture automatique de ce que la commune écrit (RG-03, RG-04, RG-15, RG-16, RG-21).
+   Ces contrôles alertent, ils ne corrigent rien à la place de l'agent. */
+(function (racine) {
+  'use strict';
+  const MARQUES = ['velux', 'tyvek', 'karcher', 'kärcher', 'placo', 'sika', 'weber', 'grohe', 'legrand', 'schneider', 'dell', 'hp', 'lenovo', 'microsoft', 'apple', 'samsung', 'renault', 'peugeot', 'citroën', 'kubota', 'john deere', 'stihl', 'husqvarna', 'kompan', 'proludic', 'philips', 'bosch', 'makita', 'hilti', 'tarkett', 'gerflor', 'daikin', 'atlantic', 'viessmann'];
+  const extrait = (texte, i, n) => texte.slice(Math.max(0, i - 25), Math.min(texte.length, i + n + 35)).replace(/\s+/g, ' ').trim();
+  const echappe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  // RG-15 : marque, modèle ou fiche de fabricant recopiée.
+  function alertesMarque(texte) {
+    const t = String(texte || ''), alertes = [];
+    const motifs = [
+      new RegExp('(?<![\\p{L}\\d])(' + MARQUES.map(echappe).join('|') + ')(?![\\p{L}\\d])', 'giu'),
+      /[\p{L}\d]+\s?[®™]/gu,
+      /(?<![\p{L}])(de marque|la marque|mod[èe]le|r[ée]f(?:[ée]rence)?\.?(?: catalogue)?)\s*:?\s+(?!ou\b)[A-Z0-9][\p{L}\d-]+/gu,
+    ];
+    for (const re of motifs) for (const m of t.matchAll(re)) {
+      const suite = t.slice(m.index, m.index + m[0].length + 60);
+      const equivalent = /ou\s+(?:produit\s+|mod[èe]le\s+)?(?:[ée]quivalent|similaire)/i.test(suite);
+      if (!equivalent) alertes.push({ code: 'marque', passage: extrait(t, m.index, m[0].length) });
+    }
+    for (const phrase of t.split(/[\n.;]+(?=\s|$)/)) {
+      const mesures = phrase.match(/\d+(?:[.,]\d+)?\s?(?:mm|cm|kg|g\/m²|n\/mm²|mpa|w|kw|db|v|°c)(?![\p{L}])/giu) || [];
+      if (mesures.length >= 4) alertes.push({ code: 'fiche', passage: phrase.trim().slice(0, 110) });
+    }
+    return alertes;
+  }
+
+  // RG-16 : l'implantation locale ne peut pas être une condition.
+  function alertesLocal(texte) {
+    const t = String(texte || ''), re = /(entreprises?|artisans?|fournisseurs?|prestataires?|candidats?|soci[ée]t[ée]s?)[^.\n]{0,60}?(locales?|locaux|de la commune|du canton|du d[ée]partement|implant[ée]e?s? (?:[àa]|dans|sur)|situ[ée]e?s? [àa] moins)/giu;
+    return [...t.matchAll(re)].map(m => ({ code: 'local', passage: extrait(t, m.index, m[0].length) }));
+  }
+
+  // RG-03 : une demande de devis ne renvoie jamais à une procédure qu'elle n'a pas à suivre.
+  const MOTS_INTERDITS_DEVIS = /proc[ée]dure adapt[ée]e|\bmapa\b|r[èe]glement de (?:la )?consultation|appel d.offres|R\. ?2123-/giu;
+  const alertesProcedure = texte => [...String(texte || '').matchAll(MOTS_INTERDITS_DEVIS)].map(m => ({ code: 'procedure', passage: m[0] }));
+
+  // RG-21 : durées et délais qui se contredisent d'une pièce à l'autre.
+  const SUJETS = [
+    ['durée du marché', /dur[ée]e (?:totale )?(?:du march[ée]|du contrat|de l.accord)/giu],
+    ['délai d’exécution', /d[ée]lais? (?:maximum |maximal )?(?:d.ex[ée]cution|de r[ée]alisation|des travaux|de livraison)|dur[ée]e d.ex[ée]cution/giu],
+    ['délai de paiement', /d[ée]lai (?:global |maximum )?de paiement|r[èe]glement [àa]/giu],
+    ['validité des offres', /validit[ée] (?:des |de l.)?(?:offres?|devis)/giu],
+  ];
+  const JOURS = { jour: 1, semaine: 7, mois: 30, an: 365, année: 365 };
+  function duree(texte) {
+    const m = /(\d{1,3})(?:\s*\([^)]*\))?\s*(jour|semaine|mois|an|année)s?/iu.exec(texte);
+    return m ? { texte: m[1] + ' ' + m[2].toLowerCase() + (Number(m[1]) > 1 && m[2].toLowerCase() !== 'mois' ? 's' : ''), jours: Number(m[1]) * JOURS[m[2].toLowerCase()] } : null;
+  }
+  function contradictions(pieces) {
+    const resultat = [];
+    for (const [sujet, re] of SUJETS) {
+      const trouves = [];
+      for (const p of pieces) for (const m of String(p.texte).matchAll(re)) {
+        const d = duree(p.texte.slice(m.index, m.index + 110));
+        if (d) trouves.push({ piece: p.nom, ...d });
+      }
+      const valeurs = [...new Set(trouves.map(t => t.jours))];
+      if (valeurs.length > 1) resultat.push({ sujet, trouves: trouves.filter((t, i) => trouves.findIndex(u => u.piece === t.piece && u.jours === t.jours) === i) });
+    }
+    return resultat;
+  }
+
+  const api = { alertesMarque, alertesLocal, alertesProcedure, contradictions, duree };
+  racine.AJ = Object.assign(racine.AJ || {}, { controles: api });
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,46 @@
+# Chaque mois : reprend les listes officielles, les contrôle, puis publie. Un contrôle qui échoue laisse les anciennes en ligne et ouvre un signalement.
+name: Actualiser les listes
+on:
+  schedule: [{ cron: '23 2 6 * *' }]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: listes, cancel-in-progress: false }
+jobs:
+  listes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions: { contents: write, issues: write }
+    outputs: { version: "${{ steps.enregistrer.outputs.version }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: '3.13' }
+      - run: pip install duckdb==2.0.1
+      - name: Prendre les fichiers officiels (environ 6 Go)
+        run: df -h . "$RUNNER_TEMP" && python3 build/referentiels.py telecharger "$RUNNER_TEMP/ref"
+      - name: Construire et contrôler
+        run: |
+          cp src/referentiels/etat.json "$RUNNER_TEMP/avant.json"
+          python3 build/referentiels.py construire "$RUNNER_TEMP/ref" "$(date +%F)"
+          python3 build/controler_listes.py "$RUNNER_TEMP/avant.json" src/referentiels/etat.json
+          for t in tests/test_*.js; do node "$t"; done
+          python3 build/assembler.py && python3 build/publier.py
+      - name: Enregistrer dans le dépôt
+        id: enregistrer
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/referentiels
+          git commit -m "Listes officielles du $(date +%d/%m/%Y)"
+          git push
+          echo "version=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Signaler un échec
+        if: failure()
+        env: { GH_TOKEN: "${{ github.token }}", ADRESSE: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+        run: gh issue create --title "Listes officielles du $(date +%d/%m/%Y) non publiées" --body "Un contrôle a échoué. Les listes précédentes restent en ligne. Détail - $ADRESSE. En janvier, c'est normal - le millésime est à changer (docs/mise-a-jour.md)."
+  publier:
+    needs: listes
+    permissions: { contents: read, pages: write, id-token: write }
+    uses: ./.github/workflows/publier.yml
+    with: { version: "${{ needs.listes.outputs.version }}" }

@@ -1,0 +1,49 @@
+# Chaque semaine : compare les textes officiels aux fichiers ouverts de la DILA. Prépare une proposition à relire. Ne publie jamais.
+name: Surveiller les textes officiels
+on:
+  schedule: [{ cron: '41 3 * * 1' }]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: textes, cancel-in-progress: false }
+jobs:
+  textes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions: { contents: write, issues: write }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: '3.13' }
+      - name: Comparer
+        id: comparer
+        run: |
+          code=0; python3 build/surveiller_textes.py "$RUNNER_TEMP/rapport.md" --proposer || code=$?
+          if [ "$code" != 0 ] && [ "$code" != 3 ]; then exit "$code"; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Déposer la proposition à part
+        id: proposition
+        if: steps.comparer.outputs.code == '3'
+        run: |
+          if git diff --quiet src/coeur/textes.js; then exit 0; fi
+          branche="textes-$(date +%F)"; depart=$(git rev-parse HEAD); cp docs/sources/surveillance.json "$RUNNER_TEMP/suivi.json"
+          git checkout -q -b "$branche"; git add src/coeur/textes.js; git commit -qm "Textes officiels à relire"; git push -q --force origin "$branche"
+          git checkout -q --force "$depart"; mkdir -p docs/sources; cp "$RUNNER_TEMP/suivi.json" docs/sources/surveillance.json
+          echo "branche=$branche" >> "$GITHUB_OUTPUT"
+      - name: Ouvrir un signalement
+        if: steps.comparer.outputs.code == '3'
+        env: { GH_TOKEN: "${{ github.token }}", BRANCHE: "${{ steps.proposition.outputs.branche }}", DEPOT: "${{ github.server_url }}/${{ github.repository }}" }
+        run: |
+          if [ -n "$BRANCHE" ]; then printf '\nNouveaux textes préparés, à relire puis à accepter ou non : %s/compare/main...%s?expand=1\n' "$DEPOT" "$BRANCHE" >> "$RUNNER_TEMP/rapport.md"; fi
+          head -c 60000 "$RUNNER_TEMP/rapport.md" > "$RUNNER_TEMP/court.md"
+          gh issue create --title "Textes officiels à relire, $(date +%d/%m/%Y)" --body-file "$RUNNER_TEMP/court.md"
+      - name: Noter la date de surveillance
+        run: |
+          git add docs/sources/surveillance.json
+          git diff --cached --quiet || { git commit -qm "Textes surveillés jusqu'au $(date +%d/%m/%Y)"; git push origin HEAD:main; }
+      - name: Signaler un échec
+        if: failure()
+        env: { GH_TOKEN: "${{ github.token }}", ADRESSE: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+        run: gh issue create --title "Surveillance des textes en échec, $(date +%d/%m/%Y)" --body "Les textes n'ont pas pu être comparés cette semaine. Détail - $ADRESSE"

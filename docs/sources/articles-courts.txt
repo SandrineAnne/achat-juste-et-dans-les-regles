@@ -1,0 +1,135 @@
+@@ CCP|L3|LEGIARTI000037703236|2019-04-01
+Les acheteurs et les autorités concédantes respectent le principe d'égalité de traitement des candidats à l'attribution d'un contrat de la commande publique. Ils mettent en œuvre les principes de liberté d'accès et de transparence des procédures, dans les conditions définies dans le présent code.
+Ces principes permettent d'assurer l'efficacité de la commande publique et la bonne utilisation des deniers publics.
+@@ CCP|R2111-7|LEGIARTI000037731023|2019-04-01
+Les spécifications techniques ne peuvent pas faire mention d'un mode ou procédé de fabrication particulier ou d'une provenance ou origine déterminée, ni faire référence à une marque, à un brevet ou à un type lorsqu'une telle mention ou référence est susceptible de favoriser ou d'éliminer certains opérateurs économiques ou certains produits.
+Toutefois, une telle mention ou référence est possible si elle est justifiée par l'objet du marché ou, à titre exceptionnel, dans le cas où une description suffisamment précise et intelligible de l'objet du marché n'est pas possible sans elle et à la condition qu'elle soit accompagnée des termes " ou équivalent ".
+@@ CCP|R2112-1|LEGIARTI000037730995|2019-04-01
+Le seuil à compter duquel les marchés sont conclus par écrit est fixé à 25 000 euros hors taxes.
+@@ CCP|R2112-2|LEGIARTI000037730993|2019-04-01
+Les clauses du marché peuvent être déterminées par référence à des documents généraux tels que :
+1° Les cahiers des clauses administratives générales, qui fixent les stipulations de nature administrative applicables à une catégorie de marchés ;
+2° Les cahiers des clauses techniques générales, qui fixent les stipulations de nature technique applicables à toutes les prestations d'une même nature.
+Les cahiers des clauses administratives générales et les cahiers des clauses techniques générales sont approuvés par arrêté du ministre chargé de l'économie et des ministres intéressés.
+@@ CCP|L2113-10|LEGIARTI000037703512|2019-04-01
+Les marchés sont passés en lots séparés, sauf si leur objet ne permet pas l'identification de prestations distinctes.
+L'acheteur détermine le nombre, la taille et l'objet des lots.
+Il peut limiter le nombre de lots pour lesquels un même opérateur économique peut présenter une offre ou le nombre de lots qui peuvent être attribués à un même opérateur économique.
+@@ CCP|R2121-1|LEGIARTI000037730909|2019-04-01
+L'acheteur procède au calcul de la valeur estimée du besoin sur la base du montant total hors taxes du ou des marchés envisagés.
+Il tient compte des options, des reconductions ainsi que de l'ensemble des lots et, le cas échéant, des primes prévues au profit des candidats ou soumissionnaires.
+@@ CCP|R2121-3|LEGIARTI000037730905|2019-04-01
+La valeur du besoin à prendre en compte est celle estimée au moment de l'envoi de l'avis d'appel à la concurrence ou, en l'absence d'un tel avis, au moment où l'acheteur lance la consultation.
+@@ CCP|R2121-4|LEGIARTI000037730903|2019-04-01
+L'acheteur ne peut se soustraire à l'application du présent livre en scindant ses achats ou en utilisant des modalités de calcul de la valeur estimée du besoin autres que celles qui y sont prévues.
+@@ CCP|R2121-5|LEGIARTI000037730899|2019-04-01
+Pour les marchés de travaux, la valeur estimée du besoin est déterminée, quels que soient le nombre d'opérateurs économiques auquel il est fait appel et le nombre de marchés à passer, en prenant en compte la valeur totale des travaux se rapportant à une opération ainsi que la valeur totale estimée des fournitures et des services mis à la disposition du titulaire par l'acheteur lorsqu'ils sont nécessaires à l'exécution des travaux.
+Il y a opération de travaux lorsque l'acheteur prend la décision de mettre en œuvre, dans une période de temps et un périmètre limité, un ensemble de travaux caractérisé par son unité fonctionnelle, technique ou économique.
+@@ CCP|R2121-6|LEGIARTI000037730897|2019-04-01
+Pour les marchés de fourniture ou de services, la valeur estimée du besoin est déterminée, quels que soient le nombre d'opérateurs économiques auquel il est fait appel et le nombre de marchés à passer, en prenant en compte la valeur totale des fournitures ou des services qui peuvent être considérés comme homogènes soit en raison de leurs caractéristiques propres, soit parce qu'ils constituent une unité fonctionnelle.
+@@ CCP|R2121-7|LEGIARTI000037730895|2019-04-01
+Pour les marchés de fournitures ou de services qui répondent à un besoin régulier, la valeur estimée du besoin est déterminée sur la base :
+1° Soit du montant hors taxes des prestations exécutées au cours des douze mois précédents ou de l'exercice budgétaire précédent, en tenant compte des évolutions du besoin susceptibles d'intervenir au cours des douze mois qui suivent la conclusion du marché ;
+2° Soit de la valeur estimée des prestations qui seront exécutées au cours des douze mois ou de l'exercice budgétaire qui suit la conclusion du marché.
+@@ CCP|R2122-9|LEGIARTI000037730867|2019-04-01
+Les acheteurs mentionnés aux 1° et 2° de l'article 3 de la loi n° 81-766 du 10 août 1981 relative au prix du livre peuvent passer sans publicité ni mise en concurrence préalables un marché de fournitures de livres non scolaires pour leurs besoins propres ou pour l'enrichissement des collections des bibliothèques accueillant du public et répondant à un besoin dont la valeur estimée est inférieure à 90 000 euros hors taxes.
+Lorsqu'il fait usage de cette faculté, l'acheteur se conforme aux obligations mentionnées à l'article R. 2122-8 et tient compte de l'impératif de maintien sur le territoire d'un réseau dense de détaillants qui garantit la diversité de la création éditoriale et l'accès du plus grand nombre à cette création.
+@@ CCP|R2123-4|LEGIARTI000037730847|2019-04-01
+Lorsqu'il recourt à une procédure adaptée, l'acheteur en détermine les modalités en fonction de la nature et des caractéristiques du besoin à satisfaire, du nombre ou de la localisation des opérateurs économiques susceptibles d'y répondre ainsi que des circonstances de l'achat.
+@@ CCP|R2123-5|LEGIARTI000037730845|2019-04-01
+Lorsque l'acheteur prévoit une négociation, il peut attribuer le marché sur la base des offres initiales sans négociation, à condition d'avoir indiqué qu'il se réserve cette possibilité dans les documents de la consultation.
+@@ CCP|R2132-7|LEGIARTI000037730723|2019-04-01
+Sous réserve des dispositions des articles R. 2132-11 à R. 2132-13, les communications et les échanges d'informations lors de la passation d'un marché en application du présent livre ont lieu par voie électronique.
+Un moyen de communication électronique est un équipement électronique de traitement, y compris la compression numérique, et de stockage de données diffusées, acheminées et reçues par fils, par radio, par moyens optiques ou par d'autres moyens électromagnétiques.
+@@ CCP|L2141-10|LEGIARTI000037703611|2019-04-01
+L'acheteur peut exclure de la procédure de passation du marché les personnes qui, par leur candidature, créent une situation de conflit d'intérêts, lorsqu'il ne peut y être remédié par d'autres moyens.
+Constitue une telle situation toute situation dans laquelle une personne qui participe au déroulement de la procédure de passation du marché ou est susceptible d'en influencer l'issue a, directement ou indirectement, un intérêt financier, économique ou tout autre intérêt personnel qui pourrait compromettre son impartialité ou son indépendance dans le cadre de la procédure de passation du marché.
+@@ CCP|R2143-3|LEGIARTI000037730619|2019-04-01
+Le candidat produit à l'appui de sa candidature :
+1° Une déclaration sur l'honneur pour justifier qu'il n'entre dans aucun des cas mentionnés aux articles L. 2141-1 à L. 2141-5 et L. 2141-7 à L. 2141-11 notamment qu'il satisfait aux obligations concernant l'emploi des travailleurs handicapés définies aux articles L. 5212-1 à L. 5212-11 du code du travail ;
+2° Les renseignements demandés par l'acheteur aux fins de vérification de l'aptitude à exercer l'activité professionnelle, de la capacité économique et financière et des capacités techniques et professionnelles du candidat.
+@@ CCP|R2144-2|LEGIARTI000037730571|2019-04-01
+L'acheteur qui constate que des pièces ou informations dont la présentation était réclamée au titre de la candidature sont absentes ou incomplètes peut demander à tous les candidats concernés de compléter leur dossier de candidature dans un délai approprié et identique pour tous.
+Les dispositions du premier alinéa s'appliquent dans le cas où l'acheteur constate qu'une candidature a été présentée en méconnaissance de l'article R. 2132-7.
+@@ CCP|R2144-4|LEGIARTI000037730567|2019-04-01
+L'acheteur ne peut exiger que du seul candidat auquel il est envisagé d'attribuer le marché qu'il justifie ne pas relever d'un motif d'exclusion de la procédure de passation du marché.
+@@ CCP|R2151-1|LEGIARTI000037730545|2019-04-01
+L'acheteur fixe les délais de réception des offres en tenant compte de la complexité du marché et du temps nécessaire aux opérateurs économiques pour préparer leur offre.
+@@ CCP|L2152-1|LEGIARTI000037703647|2019-04-01
+L'acheteur écarte les offres irrégulières, inacceptables ou inappropriées.
+@@ CCP|L2152-2|LEGIARTI000037703649|2019-04-01
+Une offre irrégulière est une offre qui ne respecte pas les exigences formulées dans les documents de la consultation, en particulier parce qu'elle est incomplète, ou qui méconnaît la législation applicable notamment en matière sociale et environnementale.
+@@ CCP|L2152-5|LEGIARTI000037703657|2019-04-01
+Une offre anormalement basse est une offre dont le prix est manifestement sous-évalué et de nature à compromettre la bonne exécution du marché.
+@@ CCP|R2152-1|LEGIARTI000037730503|2019-04-01
+Dans les procédures adaptées sans négociation et les procédures d'appel d'offres, les offres irrégulières, inappropriées ou inacceptables sont éliminées.
+Dans les autres procédures, les offres inappropriées sont éliminées. Les offres irrégulières ou inacceptables peuvent devenir régulières ou acceptables au cours de la négociation ou du dialogue, à condition qu'elles ne soient pas anormalement basses. Lorsque la négociation ou le dialogue a pris fin, les offres qui demeurent irrégulières ou inacceptables sont éliminées.
+@@ CCP|R2152-2|LEGIARTI000037730501|2019-04-01
+Dans toutes les procédures, l'acheteur peut autoriser tous les soumissionnaires concernés à régulariser les offres irrégulières dans un délai approprié, à condition qu'elles ne soient pas anormalement basses.
+La régularisation des offres irrégulières ne peut avoir pour effet d'en modifier des caractéristiques substantielles.
+@@ CCP|R2152-3|LEGIARTI000037730497|2019-04-01
+L'acheteur exige que le soumissionnaire justifie le prix ou les coûts proposés dans son offre lorsque celle-ci semble anormalement basse eu égard aux travaux, fournitures ou services, y compris pour la part du marché qu'il envisage de sous-traiter.
+Peuvent être prises en considération des justifications tenant notamment aux aspects suivants :
+1° Le mode de fabrication des produits, les modalités de la prestation des services, le procédé de construction ;
+2° Les solutions techniques adoptées ou les conditions exceptionnellement favorables dont dispose le soumissionnaire pour fournir les produits ou les services ou pour exécuter les travaux ;
+3° L'originalité de l'offre ;
+4° La règlementation applicable en matière environnementale, sociale et du travail en vigueur sur le lieu d'exécution des prestations ;
+5° L'obtention éventuelle d'une aide d'Etat par le soumissionnaire.
+@@ CCP|R2152-6|LEGIARTI000037730487|2019-04-01
+Les offres régulières, acceptables et appropriées, et qui n'ont pas été rejetées en application des articles R. 2152-3 à R. 2152-5 et R. 2153-3, sont classées par ordre décroissant en appliquant les critères d'attribution.
+@@ CCP|R2152-11|LEGIARTI000037730473|2019-04-01
+Les critères d'attribution ainsi que les modalités de leur mise en œuvre sont indiqués dans les documents de la consultation.
+@@ CCP|R2181-1|LEGIARTI000037730011|2019-04-01
+L'acheteur notifie sans délai à chaque candidat ou soumissionnaire concerné sa décision de rejeter sa candidature ou son offre.
+@@ CCP|R2181-2|LEGIARTI000037730007|2019-04-01
+Tout candidat ou soumissionnaire dont la candidature ou l'offre a été rejetée peut obtenir les motifs de ce rejet dans un délai de quinze jours à compter de la réception de sa demande à l'acheteur.
+Lorsque l'offre de ce soumissionnaire n'était ni inappropriée, ni irrégulière, ni inacceptable, l'acheteur lui communique en outre les caractéristiques et avantages de l'offre retenue ainsi que le nom de l'attributaire du marché.
+@@ CCP|R2182-4|LEGIARTI000037729981|2019-04-01
+L'acheteur notifie le marché au titulaire.
+Le marché prend effet à la date de réception de la notification.
+@@ CCP|L2191-7|LEGIARTI000037703763|2019-04-01
+Les marchés peuvent prévoir, à la charge du titulaire, une retenue de garantie, une garantie à première demande ou une caution personnelle et solidaire, dans les conditions et sous réserve des exceptions prévues par décret en Conseil d'Etat.
+@@ CCP|R2191-3|LEGIARTI000037729899|2019-04-01
+L'acheteur accorde une avance au titulaire d'un marché lorsque le montant initial du marché est supérieur à 50 000 euros hors taxes et dans la mesure où le délai d'exécution est supérieur à deux mois.
+@@ CCP|R2192-10|LEGIARTI000037729711|2019-04-01
+Le délai de paiement prévu à l'article L. 2192-10 est fixé à trente jours pour les pouvoirs adjudicateurs, y compris lorsqu'ils agissent en tant qu'entité adjudicatrice.
+@@ CCP|D2192-35|LEGIARTI000037729645|2019-04-01
+Le montant de l'indemnité forfaitaire pour frais de recouvrement est fixé à 40 euros.
+@@ CCP|L2193-4|LEGIARTI000037703807|2019-04-01
+L'opérateur économique peut recourir à la sous-traitance lors de la passation du marché et tout au long de son exécution à condition de l'avoir déclarée à l'acheteur et d'avoir obtenu l'acceptation du sous-traitant et l'agrément de ses conditions de paiement.
+@@ CCP|L2195-3|LEGIARTI000037703851|2019-04-01
+Lorsque le marché est un contrat administratif, l'acheteur peut le résilier :
+1° En cas de faute d'une gravité suffisante du cocontractant ;
+2° Pour un motif d'intérêt général, conformément aux dispositions du 5° de l'article L. 6.
+@@ CT|R8222-1|LEGIARTI000030422273|2015-05-01
+Les vérifications à la charge de la personne qui conclut un contrat, prévues à l'article L. 8222-1, sont obligatoires pour toute opération d'un montant au moins égal à 5 000 euros hors taxes.
+@@ CJA|L551-4|LEGIARTI000020602109|2009-05-09
+Le contrat ne peut être signé à compter de la saisine du tribunal administratif et jusqu'à la notification au pouvoir adjudicateur de la décision juridictionnelle.
+@@ CGCT|L2122-21-1|LEGIARTI000031039401|2015-08-09
+Lorsqu'il n'est pas fait application du 4° de l'article L. 2122-22, la délibération du conseil municipal chargeant le maire de souscrire un marché ou un accord-cadre déterminé peut être prise avant l'engagement de la procédure de passation de ce marché ou de cet accord-cadre. Elle comporte alors obligatoirement la définition de l'étendue du besoin à satisfaire et le montant prévisionnel du marché ou de l'accord-cadre.
+@@ CCP|R2112-6|LEGIARTI000037730979|2019-04-01
+Les prix des prestations faisant l'objet d'un marché sont :
+1° Soit des prix unitaires appliqués aux quantités réellement livrées ou exécutées ;
+2° Soit des prix forfaitaires appliqués à tout ou partie du marché, quelles que soient les quantités livrées ou exécutées.
+@@ CCP|R2112-9|LEGIARTI000037730969|2019-04-01
+Un prix ferme est un prix invariable pendant la durée du marché.
+Un marché est conclu à prix ferme, lorsque cette forme de prix n'est pas de nature à exposer les parties à des aléas majeurs du fait de l'évolution raisonnablement prévisible des conditions économiques pendant la période d'exécution des prestations.
+Le prix ferme est actualisable dans les conditions définies au présent paragraphe. Le prix ainsi actualisé reste ferme pendant toute la période d'exécution des prestations et constitue le prix de règlement.
+@@ CCP|R2112-10|LEGIARTI000037730967|2019-04-01
+Lorsqu'un marché est conclu à prix ferme pour des fournitures ou services autres que courants ou pour des travaux, ses clauses doivent prévoir les modalités d'actualisation de son prix.
+Lorsqu'un marché est conclu à prix ferme pour des fournitures ou services courants, ses clauses peuvent prévoir que son prix pourra être actualisé.
+Sont réputés être des fournitures ou services courants ceux pour lesquels l'acheteur n'impose pas des spécifications techniques propres au marché.
+@@ CCP|R2112-11|LEGIARTI000037730965|2019-04-01
+Lorsqu'un marché est conclu à prix ferme en application de l'article R. 2112-10, ses clauses précisent :
+1° Que ce prix sera actualisé si un délai supérieur à trois mois s'écoule entre la date à laquelle le soumissionnaire a fixé son prix dans l'offre et la date de début d'exécution des prestations ;
+2° Que l'actualisation se fera aux conditions économiques correspondant à une date antérieure de trois mois à la date de début d'exécution des prestations.
+@@ CCP|R2112-14|LEGIARTI000037730955|2019-04-01
+Les marchés d'une durée d'exécution supérieure à trois mois qui nécessitent pour leur réalisation le recours à une part importante de fournitures, notamment de matières premières, dont le prix est directement affecté par les fluctuations de cours mondiaux comportent une clause de révision de prix incluant au moins une référence aux indices officiels de fixation de ces cours, conformément aux dispositions de l'article R. 2112-13.
+Toutefois, les marchés de fourniture de gaz ou d'électricité peuvent être conclus à prix ferme conformément aux usages de la profession.
+@@ CCP|R2111-1|LEGIARTI000037731045|2019-04-01
+Afin de préparer la passation d'un marché, l'acheteur peut effectuer des consultations ou réaliser des études de marché, solliciter des avis ou informer les opérateurs économiques de son projet et de ses exigences.
+Les résultats des études et échanges préalables peuvent être utilisés par l'acheteur, à condition que leur utilisation n'ait pas pour effet de fausser la concurrence ou de méconnaître les principes mentionnés à l'article L. 3.
+@@ CPatr|L632-1|LEGIARTI000032858258|2016-07-09
+Dans le périmètre d'un site patrimonial remarquable, sont soumis à une autorisation préalable les travaux susceptibles de modifier l'état des parties extérieures des immeubles bâtis, y compris du second œuvre, ou des immeubles non bâtis.
+Sont également soumis à une autorisation préalable les travaux susceptibles de modifier l'état des éléments d'architecture et de décoration, immeubles par nature ou effets mobiliers attachés à perpétuelle demeure, au sens des articles 524 et 525 du code civil, lorsque ces éléments, situés à l'extérieur ou à l'intérieur d'un immeuble, sont protégés par le plan de sauvegarde et de mise en valeur. Pendant la phase de mise à l'étude du plan de sauvegarde et de mise en valeur, sont soumis à une autorisation préalable les travaux susceptibles de modifier l'état des parties intérieures du bâti.
+L'autorisation peut être refusée ou assortie de prescriptions lorsque les travaux sont susceptibles de porter atteinte à la conservation ou à la mise en valeur du site patrimonial remarquable.

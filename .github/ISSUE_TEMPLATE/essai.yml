@@ -1,0 +1,12 @@
+name: Raconter un essai
+description: Ce qui a aidé, ce qui a bloqué
+body:
+  - type: markdown
+    attributes: { value: "**Ce message sera public.** Aucun nom de personne, aucun extrait d'offre réelle." }
+  - type: textarea
+    id: achat
+    attributes: { label: "Quel genre d'achat ?" }
+  - type: textarea
+    id: retour
+    attributes: { label: "Ce qui a aidé, ce qui a bloqué" }
+    validations: { required: true }
