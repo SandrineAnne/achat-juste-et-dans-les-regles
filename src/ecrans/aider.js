@@ -13,8 +13,10 @@ function ecranSituations(m) {
     el('p', { class: 'info' }, 'La situation cherchée n’y est pas ? Mieux vaut un appel à un juriste ou à un service des marchés qu’une réponse approchante.'));
   textesDeLEtape(['L. 3', 'L. 6']);
 }
+/* Les passages officiels, à la demande : l'écran reste court, la preuve reste à un clic (RG-58). */
+const passageDe = c => el('blockquote', { class: 'citation-officielle' }, '« ' + c.trim().replace(/[ ;,:]+$/, '') + '\u00a0»');
 function etapesDe(l, classe) {
-  return el(classe === 'faire' ? 'ol' : 'ul', { class: 'etapes-action ' + classe }, l.map(x => el('li', {}, el('span', {}, x.t), x.r.length ? el('span', { class: 'refs' }, listeRefs(x.r)) : el('span', { class: 'conseil' }, 'Conseil pratique'))));
+  return el(classe === 'faire' ? 'ol' : 'ul', { class: 'etapes-action ' + classe }, l.map(x => el('li', {}, el('span', {}, x.t), x.r.length ? [el('span', { class: 'refs' }, listeRefs(x.r, x.p)), etat.passages ? x.r.map(r => passageDe(x.p[r])) : null] : el('span', { class: 'conseil' }, 'Conseil pratique'))));
 }
 function ecranSituation(m, s) {
   const a = etat.achat, v = suivi(), revoir = () => afficherEtape(false); if (!a.type) actualiserDemarche(); if (!v.demarche && a.type) v.demarche = a.type === 'devis' ? 'devis' : 'consultation'; a.type = v.demarche || a.type;
@@ -23,6 +25,7 @@ function ecranSituation(m, s) {
   if (cas.depend.length) mettre(m, el('section', { class: 'preciser' }, el('h2', {}, 'Pour une réponse exacte'),
     cas.depend.includes('demarche') ? boutonsRadio(v, 'demarche', 'Comment l’achat a-t-il été lancé ?', [['devis', 'Demande de devis'], ['consultation', 'Consultation']], revoir) : null,
     cas.depend.includes('nature') ? boutonsRadio(a, 'nature', 'Quel achat ?', [['travaux', 'Travaux'], ['fournitures', 'Fournitures'], ['services', 'Services']], revoir) : null, cas.depend.includes('cahier') ? questionCahier() : null));
+  mettre(m, caseACocher('Montrer sous chaque étape le passage officiel qui la fonde', etat.passages, x => { etat.passages = x; revoir(); }, { 'data-cle': 'passages' }));
   mettre(m, el('section', { 'data-tuto': 'afaire' }, el('h2', {}, 'À faire'), cas.attente.length ? el('p', { class: 'info' }, 'Répondre ci-dessus fait apparaître les étapes propres à ce cas.') : null, etapesDe(cas.faire, 'faire')));
   if (cas.eviter.length) mettre(m, el('h2', {}, 'À éviter'), etapesDe(cas.eviter, 'eviter'));
   if (s.aide) mettre(m, el('div', { class: 'message' }, el('strong', {}, 'Quand demander de l’aide'), el('p', {}, s.aide)));

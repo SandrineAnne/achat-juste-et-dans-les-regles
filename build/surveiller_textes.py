@@ -73,14 +73,20 @@ for i, t in articles.items():
 
 fr = lambda d: '/'.join(reversed(d.split('-'))); L = [f'# Textes officiels : surveillance du {fr(aujourd)}', '', f'{len(articles)} articles comparés aux fichiers ouverts de la DILA, du {fr(depuis)} au {fr(aujourd)} ({len(legi)} fichiers LEGI, {len(jorf)} fichiers du Journal officiel).', '']
 if trou1 or trou2: L += ['**Attention : des fichiers quotidiens de cette période ont déjà été retirés par la DILA. Les textes doivent être relus à la main sur Légifrance.**', '']
+def concernees(ref):
+    """Les phrases de l'outil qui s'appuient sur ce texte : ce sont elles qu'il faut relire (RG-62)."""
+    outil = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'affirmations.js')
+    try: r = subprocess.run(['node', outil, ref], capture_output=True, text=True, timeout=120)
+    except (OSError, subprocess.TimeoutExpired): return ['- Phrases concernées : liste indisponible, chercher la référence dans `docs/relecture/`.']
+    l = [x for x in r.stdout.split('\n') if x]; return [f'- Phrases de l’outil à relire : {len(l)}'] + ['  - ' + x for x in l[:60]] if not r.returncode else ['- Phrases concernées : liste indisponible.']
 def bloc(titre, liste):
     if not liste: return
     L.extend([f'## {titre}', ''])
-    for t, d, e, k, neuf, _ in liste: L.extend([f"### {t['ref']}, {t['code']}", '', f"- À compter du {fr(d) if d else 'date inconnue'}, état « {e.lower() or 'inconnu'} ».", f"- Texte embarqué : {t['lien']}"] + ([f'- Nouvelle rédaction : https://www.legifrance.gouv.fr/codes/article_lc/{k}/{d}', '', '<details><summary>Ancien et nouveau texte</summary>', '', '**Ancien**', '', *('> ' + l for l in t['texte'].split('\n')), '', '**Nouveau**', '', *('> ' + l for l in neuf.split('\n')), '', '</details>'] if k else ['- Aucune nouvelle rédaction trouvée : article peut-être abrogé.']) + [''])
+    for t, d, e, k, neuf, _ in liste: L.extend([f"### {t['ref']}, {t['code']}", '', f"- À compter du {fr(d) if d else 'date inconnue'}, état « {e.lower() or 'inconnu'} ».", f"- Texte embarqué : {t['lien']}", *concernees(t['ref'])] + ([f'- Nouvelle rédaction : https://www.legifrance.gouv.fr/codes/article_lc/{k}/{d}', '', '<details><summary>Ancien et nouveau texte</summary>', '', '**Ancien**', '', *('> ' + l for l in t['texte'].split('\n')), '', '**Nouveau**', '', *('> ' + l for l in neuf.split('\n')), '', '</details>'] if k else ['- Aucune nouvelle rédaction trouvée : article peut-être abrogé.']) + [''])
 bloc('Articles changés', changes); bloc('Articles qui vont changer', avenir)
 if voisins: L += ['## Cahiers et arrêtés cités : articles modifiés dans le même texte', ''] + [f"- {', '.join(blocs[b])} : " + '; '.join(f'article {n} au {fr(d)} ({e.lower()})' for n, d, e in sorted(v)) for b, v in voisins.items()] + ['']
 if recents: L += ['## Journal officiel : textes récents à lire', '', 'Une loi peut créer un seuil sans modifier l’article du code. Ces textes sont trouvés par leur titre : la liste peut en oublier.', ''] + [f'- {fr(d)} : [{t}](https://www.legifrance.gouv.fr/jorf/id/{i})' for i, (d, t) in sorted(recents.items(), key=lambda z: z[1])] + ['']
-L += ['## Avant de publier', '', '- [ ] Relire chaque texte sur Légifrance.', '- [ ] Dire si une règle, un seuil ou un modèle doit changer (`src/coeur/seuils.js`, `familles.js`, `trames.js`).', '- [ ] Ajouter un test pour chaque règle changée.', '- [ ] Faire valider par un juriste ou un acheteur nommé.', '']
+L += ['## Avant de publier', '', '- [ ] Relire chaque texte sur Légifrance.', '- [ ] Dire si une règle, un seuil ou un modèle doit changer (`src/coeur/seuils.js`, `familles.js`, `trames.js`).', '- [ ] Relire les phrases concernées, corriger les passages recopiés, puis noter la relecture (`node build/relire.js`).', '- [ ] Ajouter un test pour chaque règle changée.', '- [ ] Faire valider par un juriste ou un acheteur nommé.', '']
 a_lire = bool(changes or avenir or voisins or recents or trou1 or trou2)
 if not a_lire: L = L[:4] + ['Rien à signaler.', '']
 open(args[0], 'w', encoding='utf8').write('\n'.join(L)); print('\n'.join(L)[:3000])

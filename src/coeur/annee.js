@@ -2,7 +2,7 @@
 (function (racine) {
   'use strict';
   const nodeReq = typeof require === 'function' && typeof module !== 'undefined';
-  const D = nodeReq ? require('./dates.js') : racine.AJ.dates, S = nodeReq ? require('./seuils.js') : racine.AJ.seuils;
+  const D = nodeReq ? require('./dates.js') : racine.AJ.dates, S = nodeReq ? require('./seuils.js') : racine.AJ.seuils, G = nodeReq ? require('./regles.js') : racine.AJ.regles;
   const NATURES = ['travaux', 'fournitures', 'services'], CLES = ['objet', 'nature', 'groupe', 'montant', 'date', 'entreprise', 'fin', 'avance', 'concurrence'];
   const plie = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const arrondi = n => Math.round(n * 100) / 100;
@@ -32,7 +32,7 @@
     return achats.filter(x => x.fin && x.fin >= D.plusMois(aujourdhui, -1)).map(x => { const preparer = x.avance ? D.plusMois(x.fin, -x.avance) : ''; return { ...x, preparer, jours: D.ecart(aujourdhui, x.fin), etat: x.fin < aujourdhui ? 'fini' : preparer && preparer <= aujourdhui ? 'maintenant' : 'plus-tard' }; }).sort((a, b) => a.fin.localeCompare(b.fin));
   }
   // R. 2196-1 : dès 40 000 €, ou dès 25 000 € pour un achat fait sans mise en concurrence.
-  const aPublier = (achats, annee) => achats.filter(x => x.date.startsWith(String(annee)) && x.montant >= (x.concurrence === 'oui' ? 40000 : 25000));
+  const aPublier = (achats, annee) => achats.filter(x => x.date.startsWith(String(annee)) && x.montant >= G.n(x.concurrence === 'oui' ? 'donnees' : 'donneesSansConcurrence'));
 
   // RG-55 : une cellule qui commence par un signe de calcul serait exécutée par un tableur.
   const cellule = x => { let t = String(x == null ? '' : x).replace(/\r?\n/g, ' '); if (/^[=+\-@\t\r]/.test(t)) t = "'" + t; return /[;"]/.test(t) ? '"' + t.replace(/"/g, '""') + '"' : t; };

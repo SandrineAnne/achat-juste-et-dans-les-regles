@@ -4,20 +4,21 @@ Un article ou une décision absents des réponses brutes ne peuvent pas entrer d
 - articles longs : pris tels quels dans la réponse ;
 - articles courts (docs/sources/articles-courts.txt) : comparés mot à mot au code publié en 2018 au Journal officiel,
   ou à la vérification de citation (100 % de correspondance avec l'article en vigueur) ;
-- décisions (docs/sources/jurisprudence.txt) : numéro, date et adresse comparés à la décision enregistrée.
+- décisions (docs/sources/jurisprudence.txt) : numéro, date et adresse comparés à la décision enregistrée ;
+- passages de décisions (docs/sources/extraits-decisions.txt) : retrouvés mot à mot dans la décision enregistrée.
 Usage : python3 -I build/extraire_sources.py <dossier des réponses JSON> <AAAA-MM-JJ de lecture>"""
 import glob, json, os, re, sys
 
 NOMS = {'CCP': 'Code de la commande publique', 'CGCT': 'Code général des collectivités territoriales', 'CT': 'Code du travail',
-        'CJA': 'Code de justice administrative', 'CRPA': 'Code des relations entre le public et l’administration', 'CPatr': 'Code du patrimoine', 'CC': 'Code civil', 'CU': 'Code de l’urbanisme', 'C.com': 'Code de commerce'}
-LOIS = {'LOI n°2026-403': 'Loi n° 2026-403', 'LOI n°75-1334': 'Loi n° 75-1334'}  # lois non codifiées, citées par leur numéro
+        'CJA': 'Code de justice administrative', 'CRPA': 'Code des relations entre le public et l’administration', 'CPatr': 'Code du patrimoine', 'CC': 'Code civil', 'CU': 'Code de l’urbanisme', 'CCH': 'Code de la construction et de l’habitation', 'C.com': 'Code de commerce'}
+LOIS = {'LOI n°2021-1109': 'Loi n° 2021-1109', 'LOI n°2026-403': 'Loi n° 2026-403', 'LOI n°75-1334': 'Loi n° 75-1334'}  # lois non codifiées, citées par leur numéro
 MOIS = {m: i + 1 for i, m in enumerate('janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split())}
 JOURNAL = ('JORFTEXT000055182842', 'JORFTEXT000053346567', 'JORFTEXT000054695696', 'JORFTEXT000046850496')
-CCAG = {'JORFTEXT000043310421': ('CCAG-Travaux', [('1.2', '1.2. Ces marchés', '\n\n'), ('4.1', '4.1. Ordre de priorité', '\nCommentaires'), ('8.1.3', '8.1.3. Attestations', '\n8.2.'), ('19.2', '19.2. Pénalités de retard et retenues', '\n19.2.5'),
-        ('12.3.2', '12.3.2. Le titulaire notifie', '\n12.3.3.'), ('13.4', '13.4. L\'ordre de service', '\n13.6.'), ('18.2', '18.2. Prolongation des délais d\'exécution', '\nCommentaires'), ('28.1', '28.1. Période de préparation', '\n28.2.'), ('41.1', '41.1. Le titulaire avise', '\n41.1.1.'), ('41.2', '41.2. Les opérations préalables', '\n41.3.'), ('41.3', '41.3. Au vu du procès-verbal', '\n41.4.'), ('41.6', '41.6. Lorsque la réception', '\n41.8.'), ('41.8', '41.8. Toute prise de possession', '\n\nArticle 42'), ('44.1', '44.1. Délai de garantie', '\nCommentaires'), ('50.1.2', '50.1.2. Sauvegarde', '\n50.1. 3.'), ('50.3.2', '50.3.2. Sauf dans les cas', '\n50.3.3.'), ('52.1', '52.1. A l\'exception', '\n52.3.')]),
-        'JORFTEXT000043310341': ('CCAG-Fournitures et services', [('1.2', '1.2. Ces marchés', '\n\n'), ('4.1', '4.1. Ordre de priorité', '\n4.2.'), ('9', '9.1. Le titulaire', '\nArticle 10'), ('10.1.1', '10.1.1. Les prix', '\n10.1.2'), ('14.1', '14.1. Pénalités pour retard', '\n14.2.'), ('33', '33.1. Les prestations', '\n33.3'),
+CCAG = {'JORFTEXT000043310421': ('CCAG-Travaux', [('1.1', '1.1. Les stipulations du présent', '\n1.2.'), ('1.2', '1.2. Ces marchés', '\n\n'), ('3.1.1', '3.1.1. La notification', '\n3.1.2.'), ('4.1', '4.1. Ordre de priorité', '\nCommentaires'), ('8.1.3', '8.1.3. Attestations', '\n8.2.'), ('19.2', '19.2. Pénalités de retard et retenues', '\n19.2.5'),
+        ('12.4.2', '12.4.2. Le maître d\'ouvrage valide', '\n12.4.3.'), ('12.4.3', '12.4.3. Dans un délai de trente jours', '\n12.4.4.'), ('12.4.4', '12.4.4. Si le maître d\'ouvrage ne notifie pas', '\nLe représentant du pouvoir adjudicateur notifie'), ('41.1.2', '41.1.2. Dans le cas où', '\nCommentaires'), ('12.3.2', '12.3.2. Le titulaire notifie', '\n12.3.3.'), ('13.4', '13.4. L\'ordre de service', '\n13.6.'), ('18.2', '18.2. Prolongation des délais d\'exécution', '\nCommentaires'), ('28.1', '28.1. Période de préparation', '\n28.2.'), ('41.1', '41.1. Le titulaire avise', '\n41.1.1.'), ('41.2', '41.2. Les opérations préalables', '\n41.3.'), ('41.3', '41.3. Au vu du procès-verbal', '\n41.4.'), ('41.6', '41.6. Lorsque la réception', '\n41.8.'), ('41.8', '41.8. Toute prise de possession', '\n\nArticle 42'), ('44.2', '44.2. Prolongation du délai de garantie', '\n\n'), ('44.1', '44.1. Délai de garantie', '\nCommentaires'), ('50.1.2', '50.1.2. Sauvegarde', '\n50.1. 3.'), ('50.3.2', '50.3.2. Sauf dans les cas', '\n50.3.3.'), ('52.1', '52.1. A l\'exception', '\n52.3.')]),
+        'JORFTEXT000043310341': ('CCAG-Fournitures et services', [('1.1', '1.1. Les stipulations du présent', '\n1.2.'), ('1.2', '1.2. Ces marchés', '\n\n'), ('3.1.1', '3.1.1. La notification', '\n3.1.2.'), ('4.1', '4.1. Ordre de priorité', '\n4.2.'), ('9', '9.1. Le titulaire', '\nArticle 10'), ('10.1.1', '10.1.1. Les prix', '\n10.1.2'), ('14.1', '14.1. Pénalités pour retard', '\n14.2.'), ('33', '33.1. Les prestations', '\n33.3'),
         ('13.3', '13.3. Prolongation du délai', '\n\nArticle 14'), ('23.2', '23.2. Lorsque le marché', '\n23.4.'), ('28.2', '28.2. Les opérations de vérification autres', '\n28.3.'), ('30.1', '30.1. Admission', '\n30.2.'), ('30.2', '30.2. Ajournement', '\n30.3.'), ('30.3', '30.3. Réfaction', '\n30.5.'), ('39.2', '39.2. Sauvegarde', '\n39.3.'), ('41.2', '41.2. Sauf dans les cas', '\n41.3.'), ('45.1', '45.1. L\'acheteur peut', '\n45.2.')]),
-        'JORFTEXT000043310613': ('CCAG-Prestations intellectuelles', [('1.2', '1.2. Ces marchés', '\n\n'), ('4.1', '4.1. Ordre de priorité', '\n4.2.'), ('14.1', '14.1. Pénalités pour retard', '\n14.2.')])}
+        'JORFTEXT000043310613': ('CCAG-Prestations intellectuelles', [('1.1', '1.1. Les stipulations du présent', '\n1.2.'), ('1.2', '1.2. Ces marchés', '\n\n'), ('4.1', '4.1. Ordre de priorité', '\n4.2.'), ('14.1', '14.1. Pénalités pour retard', '\n14.2.')])}
 CODE_PUBLIE = ('JORFTEXT000037696277', 'JORFTEXT000037695219')
 
 def nu(s): return re.sub(r'[\W_]+', ' ', s.replace('œ', 'oe').lower()).strip()
@@ -37,7 +38,8 @@ def lire(dossier):
         elif d.get('id') in CODE_PUBLIE: r['publie'] += d['texte']
         elif d.get('id') in CCAG and d.get('pagination'): r['ccag'].setdefault(d['id'], {})[d['pagination']['offset']] = d['texte']
         elif d.get('id') in JOURNAL: r['jo'][d['id']] = d
-        elif 'ecli' in d and d.get('id'): r['decisions'][d['id']] = d
+        elif 'ecli' in d and d.get('id'): r['decisions'][d['id']] = {**d, 'full_text': d.get('full_text') or d.get('texte') or ''}
+        elif d.get('source_id') == 'ce_avis': r['decisions'][d['doc_id']] = {**d, 'numero': d['numero_officiel'], 'full_text': max((x for x in d.values() if isinstance(x, str)), key=len)}
         elif d.get('textes_d_origine'):
             r['citations'] += [(nu(d['passage']), t['id']) for t in d['textes_d_origine'] if t['correspondance'] == 100]
     r['publie'] = nu(r['publie'])
@@ -67,15 +69,21 @@ def textes(r):
     return sorted(sortie, key=lambda x: (x['code'] != NOMS['CCP'], x['code'], x['ref']))
 
 def jurisprudence(r):
-    sortie = []
+    sortie, espaces, passages = [], (lambda x: re.sub(r'\s+', ' ', x)), {}
+    for bloc in open('docs/sources/extraits-decisions.txt', encoding='utf8').read().split('@@ ')[1:]:
+        ident, *lignes = bloc.strip().split('\n'); passages[ident] = lignes
     for ligne in open('docs/sources/jurisprudence.txt', encoding='utf8'):
         sujet, nom, lien, dit, regle = ligne.rstrip('\n').split('|')
-        ident = lien.rsplit('/', 1)[1]; d = r['decisions'].get(ident)
+        ident = lien.rsplit('/', 1)[1].rsplit('%7C', 1)[-1]; d = r['decisions'].get(ident)
         if not d: arret(f'{nom} : décision jamais lue')
         j, m, a = re.search(r', (\d+)\w* (\w+) (\d{4}), n° ', nom).groups()
         date = f'{a}-{MOIS[m]:02d}-{int(j):02d}'; num = nom.split('n° ')[1]
         if date != (d.get('date') or d.get('date_lecture'))[:10] or num not in str(d.get('numero') or d.get('numero_dossier')): arret(f'{nom} : date ou numéro différents de la source')
-        sortie.append({'sujet': sujet, 'decision': nom, 'lien': lien, 'dit': dit, 'regle': regle})
+        extraits = passages.pop(ident, None) or arret(f'{nom} : aucun passage recopié')
+        for x in extraits:
+            if x not in espaces(d['full_text']): arret(f'{nom} : passage introuvable dans la décision : {x[:80]}')
+        sortie.append({'sujet': sujet, 'decision': nom, 'lien': lien, 'dit': dit, 'regle': regle, 'extraits': extraits})
+    if passages: arret('passages sans décision : ' + ', '.join(passages))
     return sortie
 
 r = lire(sys.argv[1]); t = textes(r); j = jurisprudence(r)

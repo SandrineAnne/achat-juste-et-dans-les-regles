@@ -191,7 +191,7 @@ td input,td select{min-width:5rem}
 blockquote{margin:.7rem 0;padding:.1rem 0 .1rem 1rem;border-left:4px solid var(--jaune);line-height:1.55;white-space:pre-line;overflow-wrap:anywhere}
 .extrait{white-space:pre-line;line-height:1.7;overflow-wrap:anywhere}
 .recherche{display:flex;gap:.5rem}.recherche input{flex:1;min-width:0}
-.verif{display:flex;flex-wrap:wrap;gap:0 .8rem;align-items:baseline}
+.verif{display:flex;flex-wrap:wrap;gap:0 .8rem;align-items:baseline;margin-bottom:.45rem}.verif>.ref{margin-left:1.95rem}
 
 .annonce{position:fixed;left:50%;bottom:1.5rem;transform:translateX(-50%);background:var(--texte);color:#fff;border-radius:6px;padding:.8rem 1.3rem;max-width:90vw;z-index:40}.annonce:empty{display:none}
 #alerte-base .message{max-width:none;margin:0;text-align:center}
@@ -278,3 +278,9 @@ p.aide{margin:-.8rem 0 1.4rem}.groupe .jauge{max-width:none}.annee-vues #ajout-a
 .cote .exemple{margin-top:.5rem}
 @media (max-width:52rem){.jauge .limite{transform:translateX(-100%);border-left:0;border-right:3px solid var(--texte);padding-right:.4rem}}
 .annee-vues .titre-ligne:first-child{margin-bottom:.8rem}.groupe .titre-ligne:first-child{margin-bottom:0}
+
+/* Le passage officiel qui fonde une phrase */
+mark{background:#ffe98a;color:inherit;padding:.05em 0}
+.case+p.aide{margin:.3rem 0 1.4rem}
+.citation-officielle{margin:.5rem 0 0;padding:.5rem .9rem;border-left:4px solid var(--trait);font-family:var(--loi);font-size:1rem;line-height:1.55;color:var(--texte);max-width:none}
+.loi blockquote,#feuille blockquote{margin:0 0 1rem;padding-left:.9rem;border-left:4px solid var(--trait)}

@@ -26,11 +26,18 @@
   }
   const lettre = (id, nom, a, destinataire, corps) => ({ id, nom, titre: nom, blocs: [tab([], [['De', v(a.commune, 'nom de la commune') + ', ' + v(a.adresse, 'adresse de la mairie')], ['À', destinataire], ['Objet', v(a.objet, 'objet de l’achat')], ['Date', '…………………']], [18, 82]), p('Madame, Monsieur,'), ...corps, p('Cordialement,'), p(v(a.signataire, 'nom et fonction du signataire'))] });
 
+  /* L'entreprise pressentie donne ses preuves AVANT la signature : après, on ne peut plus l'écarter pour solliciter la suivante (R. 2144-7, D. 8222-5). */
+  function courrierPressenti(a, comp) {
+    const c = a.type === 'consultation';
+    return lettre('entreprise-pressentie', 'Demande de preuves avant signature', a, v(comp.choix, 'entreprise retenue'), [p('Nous envisageons de vous confier « ' + v(a.objet, 'objet de l’achat') + ' ». Avant tout accord, merci de nous envoyer, au plus tard le ' + v(T.dateFr(comp.preuvesAvant), 'date limite pour envoyer les preuves') + ' :'),
+      l(['L’attestation de vos déclarations et paiements sociaux, datée de moins de six mois (article D. 8222-5 du code du travail)', 'La preuve de votre immatriculation', c ? 'Le certificat montrant que vos impôts sont à jour (articles L. 2141-2 et R. 2143-7 du code de la commande publique)' : '', 'Votre attestation d’assurance de responsabilité', a.nature === 'travaux' ? 'Votre attestation d’assurance décennale, si les travaux l’exigent' : '']),
+      p('Cette lettre ne vaut pas commande : rien ne commence avant notre accord écrit.' + (c ? ' Sans ces preuves dans le délai indiqué, votre candidature devrait être écartée et l’entreprise suivante sollicitée (article R. 2144-7 du même code).' : ''))]);
+  }
   function courrierAccord(a, comp) {
     const e = comp.entreprises.find(x => x.nom === comp.choix) || {};
     return lettre('courrier-accord', 'Courrier d’accord', a, v(comp.choix, 'entreprise retenue'), [p('Votre proposition est retenue pour « ' + v(a.objet, 'objet de l’achat') + ' », au prix de ' + (e.prix != null ? P.afficher(e.prix) + ' HT' : v('', 'prix retenu')) + '. Nous vous remercions pour le travail fourni.'),
-      p(a.type === 'consultation' ? 'Vous trouverez ci-joint le contrat signé. Le marché prend effet à la date à laquelle vous recevez cette notification (article R. 2182-4 du code de la commande publique).' : 'Ce courrier vaut commande.'),
-      p('Avant de commencer, merci de nous remettre vos attestations sociales, votre immatriculation et votre attestation d’assurance.')]);
+      p(a.type === 'consultation' || a.contratDevis === 'oui' ? 'Vous trouverez ci-joint le contrat signé. Le marché prend effet à la date à laquelle vous recevez cette notification (article R. 2182-4 du code de la commande publique).' : 'Ce courrier vaut commande, aux conditions écrites dans notre demande de devis. Elles l’emportent sur vos conditions générales, y compris celles qui figurent sur votre devis.'),
+      p('Nous sommes heureux de travailler avec vous.')]);
   }
   // RG-26 : motifs et tribunal. Le nom de l'attributaire et les avantages de son offre figurent d'emblée.
   function courrierRefus(a, comp, e) {
@@ -46,7 +53,7 @@
   // RG-40 : faire préciser, sans faire changer. Une seule lettre par entreprise.
   const demandePrecisions = (a, e, questions) => lettre('precisions-' + e.code, 'Demande de précisions ' + e.nom, a, e.nom, [p('Nous étudions votre proposition pour « ' + v(a.objet, 'objet de l’achat') + ' ». Pour bien la comprendre, merci de répondre aux questions suivantes avant le ' + v('', 'date de réponse') + ' :'), l(questions), p('Votre réponse précise votre offre. Elle ne change ni son contenu ni son prix.')]);
 
-  const S = T.selonAcheteur, api = { noteDeChoix: S(noteDeChoix), courrierAccord: S(courrierAccord), courrierRefus: S(courrierRefus), demandeExplications: S(demandeExplications), demandePrecisions: S(demandePrecisions), valide, lettre };
+  const S = T.selonAcheteur, api = { noteDeChoix: S(noteDeChoix), courrierPressenti: S(courrierPressenti), courrierAccord: S(courrierAccord), courrierRefus: S(courrierRefus), demandeExplications: S(demandeExplications), demandePrecisions: S(demandePrecisions), valide, lettre };
   racine.AJ = Object.assign(racine.AJ || {}, { trace: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

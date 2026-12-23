@@ -1,7 +1,7 @@
 /* Achat juste — base juridique recopiée par programme (build/extraire_sources.py). NE PAS MODIFIER À LA MAIN. */
 (function (racine) {
   'use strict';
-  const VERIFIE_LE = '2026-12-22'; // nodate : date de lecture des textes
+  const VERIFIE_LE = '2026-12-23'; // nodate : date de lecture des textes
   const TEXTES = [
  {
   "ref": "D. 2192-35",
@@ -31,6 +31,15 @@
   "nota": "Conformément au IV de l'article 35 de la loi n° 2021-1104 du 22 août 2021, ces dispositions entrent en vigueur à une date fixée par décret, et au plus tard cinq ans après la promulgation de la présente loi.\nElles s'appliquent aux marchés pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de leur entrée en vigueur."
  },
  {
+  "ref": "L. 2112-5",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037703476",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703476/2019-04-01",
+  "texte": "La durée du marché est définie en tenant compte de la nature des prestations et de la nécessité d'une remise en concurrence périodique, dans des conditions prévues par décret en Conseil d'Etat, sous réserve des dispositions du présent livre relatives à la durée maximale de certains marchés.",
+  "nota": ""
+ },
+ {
   "ref": "L. 2113-10",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037703512",
@@ -46,6 +55,33 @@
   "depuis": "2023-10-25",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048246714/2023-10-25",
   "texte": "L'acheteur peut décider de ne pas allotir un marché dans l'un des cas suivants :\n1° Il n'est pas en mesure d'assurer par lui-même les missions d'organisation, de pilotage et de coordination ;\n2° La dévolution en lots séparés est de nature à restreindre la concurrence ou risque de rendre techniquement difficile ou financièrement plus coûteuse l'exécution des prestations ;\n3° Pour les entités adjudicatrices, lorsque la dévolution en lots séparés risque de conduire à une procédure infructueuse.\nLorsqu'un acheteur décide de ne pas allotir le marché, il motive son choix en énonçant les considérations de droit et de fait qui constituent le fondement de sa décision.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 2113-4",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037703494",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703494/2019-04-01",
+  "texte": "L'acheteur qui recourt à une centrale d'achat pour la réalisation de travaux ou l'acquisition de fournitures ou de services est considéré comme ayant respecté ses obligations de publicité et de mise en concurrence pour les seules opérations de passation et d'exécution qu'il lui a confiées.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 2113-6",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037703500",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703500/2019-04-01",
+  "texte": "Des groupements de commandes peuvent être constitués entre des acheteurs afin de passer conjointement un ou plusieurs marchés.\nUn groupement de commandes peut également être constitué, aux mêmes fins, entre un ou plusieurs acheteurs et une ou plusieurs personnes morales de droit privé qui ne sont pas des acheteurs, à condition que chacun des membres du groupement applique, pour les achats réalisés dans le cadre du groupement, les règles prévues par la présente partie.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 2125-1",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000048246719",
+  "depuis": "2023-10-25",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048246719/2023-10-25",
+  "texte": "L'acheteur peut, dans le respect des règles applicables aux procédures définies au présent titre, recourir à des techniques d'achat pour procéder à la présélection d'opérateurs économiques susceptibles de répondre à son besoin ou permettre la présentation des offres ou leur sélection, selon des modalités particulières.\nLes techniques d'achat sont les suivantes :\n1° L'accord-cadre, qui permet de présélectionner un ou plusieurs opérateurs économiques en vue de conclure un contrat établissant tout ou partie des règles relatives aux commandes à passer au cours d'une période donnée. La durée des accords-cadres ne peut dépasser quatre ans pour les pouvoirs adjudicateurs et huit ans pour les entités adjudicatrices, sauf dans des cas exceptionnels dûment justifiés, notamment par leur l'objet ou par le fait que leur exécution nécessite des investissements amortissables sur une durée supérieure ou par un risque important de restriction de concurrence ou de procédure infructueuse dans le cadre de la procédure de passation d'un accord-cadre engagée par une entité adjudicatrice ;\n2° Le concours, grâce auquel l'acheteur choisit, après mise en concurrence et avis d'un jury, un plan ou un projet ;\n3° Le système de qualification, réservé aux entités adjudicatrices, destiné à présélectionner tout au long de sa durée de validité des candidats aptes à réaliser des prestations déterminées ;\n4° Le système d'acquisition dynamique, qui permet de présélectionner un ou plusieurs opérateurs économiques, pour des achats d'usage courant, selon un processus ouvert et entièrement électronique ;\n5° Le catalogue électronique, qui permet la présentation d'offres ou d'un de leurs éléments de manière électronique et sous forme structurée ;\n6° Les enchères électroniques, qui ont pour but de sélectionner par voie électronique, pour un marché de fournitures d'un montant égal ou supérieur aux seuils de la procédure formalisée, des offres en permettant aux candidats de réviser leurs prix à la baisse ou de modifier la valeur de certains autres éléments quantifiables de leurs offres.",
   "nota": ""
  },
  {
@@ -73,6 +109,15 @@
   "depuis": "2019-04-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703611/2019-04-01",
   "texte": "L'acheteur peut exclure de la procédure de passation du marché les personnes qui, par leur candidature, créent une situation de conflit d'intérêts, lorsqu'il ne peut y être remédié par d'autres moyens.\nConstitue une telle situation toute situation dans laquelle une personne qui participe au déroulement de la procédure de passation du marché ou est susceptible d'en influencer l'issue a, directement ou indirectement, un intérêt financier, économique ou tout autre intérêt personnel qui pourrait compromettre son impartialité ou son indépendance dans le cadre de la procédure de passation du marché.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 2141-2",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037703593",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703593/2019-04-01",
+  "texte": "Sont exclues de la procédure de passation des marchés les personnes qui n'ont pas souscrit les déclarations leur incombant en matière fiscale ou sociale ou n'ont pas acquitté les impôts, taxes, contributions ou cotisations sociales exigibles. La liste de ces impôts, taxes, contributions ou cotisations sociales est fixée par un arrêté du ministre chargé de l'économie annexé au présent code.\nCette exclusion n'est pas applicable aux personnes qui, avant la date à laquelle l'acheteur se prononce sur la recevabilité de leur candidature, ont, en l'absence de toute mesure d'exécution du comptable ou de l'organisme chargé du recouvrement, acquitté lesdits impôts, taxes, contributions et cotisations ou constitué des garanties jugées suffisantes par le comptable ou l'organisme chargé du recouvrement, ou, à défaut, ont conclu et respectent un accord contraignant avec les organismes chargés du recouvrement en vue de payer les impôts, taxes, contributions ou cotisations, ainsi que les éventuels intérêts échus, pénalités ou amendes.",
   "nota": ""
  },
  {
@@ -139,6 +184,15 @@
   "nota": "Conformément au IV de l'article 35 de la loi n° 2021-1104 du 22 août 2021, ces dispositions entrent en vigueur à une date fixée par décret, et au plus tard cinq ans après la promulgation de la présente loi.\nElles s'appliquent aux marchés pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de leur entrée en vigueur."
  },
  {
+  "ref": "L. 2191-4",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037703753",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703753/2019-04-01",
+  "texte": "Les marchés passés par les acheteurs mentionnés à l'article L. 2191-1 donnent lieu à des versements à titre d'acomptes dans les conditions prévues par voie réglementaire, dès lors que les prestations ont commencé à être exécutées.\nLe montant d'un acompte ne peut excéder la valeur des prestations auxquelles il se rapporte.",
+  "nota": ""
+ },
+ {
   "ref": "L. 2191-7",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037703763",
@@ -163,6 +217,15 @@
   "depuis": "2019-04-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703787/2019-04-01",
   "texte": "Dès le lendemain de l'expiration du délai de paiement ou de l'échéance prévue par le marché, le retard de paiement fait courir, de plein droit et sans autre formalité, des intérêts moratoires dont le taux est fixé par voie réglementaire.\nIl ouvre droit, dans les conditions prévues à la présente sous-section, à des intérêts moratoires, à une indemnité forfaitaire et, le cas échéant, à une indemnisation complémentaire versés au créancier par le pouvoir adjudicateur.\nLe retard de paiement donne lieu, de plein droit et sans autre formalité, au versement d'une indemnité forfaitaire pour frais de recouvrement, dont le montant est fixé par voie réglementaire.\nLorsque les frais de recouvrement exposés sont supérieurs au montant de l'indemnité forfaitaire prévue à l'alinéa précédent, le créancier peut demander une indemnisation complémentaire, sur justification.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 2192-14",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037703789",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703789/2019-04-01",
+  "texte": "Toute renonciation au paiement des intérêts moratoires est réputée non écrite.",
   "nota": ""
  },
  {
@@ -292,6 +355,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2112-13",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037955789",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037955789/2019-04-01",
+  "texte": "Un prix révisable est un prix qui peut être modifié, dans des conditions fixées au présent article, pour tenir compte des variations économiques.\nUn marché est conclu à prix révisable dans le cas où les parties sont exposées à des aléas majeurs du fait de l'évolution raisonnablement prévisible des conditions économiques pendant la période d'exécution des prestations. Tel est notamment le cas des marchés ayant pour objet l'achat de matières premières agricoles et alimentaires.\nLorsque le prix est révisable, les clauses du marché fixent la date d'établissement du prix initial, les modalités de calcul de la révision ainsi que la périodicité de sa mise en œuvre. Les modalités de calcul de la révision du prix sont fixées :\n1° Soit en fonction d'une référence à partir de laquelle on procède à l'ajustement du prix de la prestation ;\n2° Soit par application d'une formule représentative de l'évolution du coût de la prestation. Dans ce cas, la formule de révision ne prend en compte que les différents éléments du coût de la prestation et peut inclure un terme fixe ;\n3° Soit en combinant les modalités mentionnées aux 1° et 2°.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2112-14",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037730955",
@@ -307,6 +379,15 @@
   "depuis": "2019-04-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730993/2019-04-01",
   "texte": "Les clauses du marché peuvent être déterminées par référence à des documents généraux tels que :\n1° Les cahiers des clauses administratives générales, qui fixent les stipulations de nature administrative applicables à une catégorie de marchés ;\n2° Les cahiers des clauses techniques générales, qui fixent les stipulations de nature technique applicables à toutes les prestations d'une même nature.\nLes cahiers des clauses administratives générales et les cahiers des clauses techniques générales sont approuvés par arrêté du ministre chargé de l'économie et des ministres intéressés.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2112-4",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730987",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730987/2019-04-01",
+  "texte": "Un marché peut prévoir une ou plusieurs reconductions à condition que ses caractéristiques restent inchangées et que la mise en concurrence ait été réalisée en prenant en compte sa durée totale.\nSauf stipulation contraire, la reconduction prévue dans le marché est tacite et le titulaire ne peut s'y opposer.",
   "nota": ""
  },
  {
@@ -454,6 +535,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2132-11",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000046833353",
+  "depuis": "2022-12-30",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046833353/2022-12-30",
+  "texte": "Les candidats ou soumissionnaires peuvent adresser à l'acheteur une copie de sauvegarde des documents transmis par voie électronique dans des conditions fixées par un arrêté du ministre chargé de l'économie annexé au présent code. Cette copie ne peut être prise en considération que si elle est parvenue à l'acheteur dans le délai prescrit pour le dépôt, selon le cas, des candidatures ou des offres.",
+  "nota": "Conformément à l'article 8 du décret n° 2022-1683 du 28 décembre 2022, ces dispositions s'appliquent aux marchés publics et aux contrats de concession pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter du 1er janvier 2023."
+ },
+ {
   "ref": "R. 2132-12",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037730713",
@@ -487,6 +577,15 @@
   "depuis": "2019-04-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730619/2019-04-01",
   "texte": "Le candidat produit à l'appui de sa candidature :\n1° Une déclaration sur l'honneur pour justifier qu'il n'entre dans aucun des cas mentionnés aux articles L. 2141-1 à L. 2141-5 et L. 2141-7 à L. 2141-11 notamment qu'il satisfait aux obligations concernant l'emploi des travailleurs handicapés définies aux articles L. 5212-1 à L. 5212-11 du code du travail ;\n2° Les renseignements demandés par l'acheteur aux fins de vérification de l'aptitude à exercer l'activité professionnelle, de la capacité économique et financière et des capacités techniques et professionnelles du candidat.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2143-7",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730605",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730605/2019-04-01",
+  "texte": "L'acheteur accepte comme preuve suffisante attestant que le candidat ne se trouve pas dans un cas d'exclusion mentionné à l'article L. 2141-2, les certificats délivrés par les administrations et organismes compétents. La liste des impôts, taxes, contributions ou cotisations sociales devant donner lieu à délivrance d'un certificat ainsi que la liste des administrations et organismes compétents figurent dans un arrêté du ministre chargé de l'économie annexé au présent code.\nLe candidat établi à l'étranger produit un certificat établi par les administrations et organismes de son pays d'origine ou d'établissement.",
   "nota": ""
  },
  {
@@ -544,6 +643,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2151-8",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730527",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730527/2019-04-01",
+  "texte": "Les acheteurs peuvent autoriser la présentation de variantes dans les conditions suivantes :\n1° Pour les marchés passés selon une procédure formalisée :\na) Lorsque le marché est passé par un pouvoir adjudicateur, les variantes sont interdites sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt ;\nb) Lorsque le marché est passé par une entité adjudicatrice, les variantes sont autorisées sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt ;\n2° Pour les marchés passés selon une procédure adaptée, les variantes sont autorisées sauf mention contraire dans les documents de la consultation.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2152-1",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037730503",
@@ -598,6 +706,24 @@
   "nota": "Conformément au troisième alinéa de l’article 11 du décret n° 2022-767 du 2 mai 2022, ces dispositions entrent en vigueur le 21 août 2026 et s'appliquent aux marchés et aux contrats de concession pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de cette date."
  },
  {
+  "ref": "R. 2162-13",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730335",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730335/2019-04-01",
+  "texte": "Les bons de commande sont des documents écrits adressés aux titulaires de l'accord-cadre qui précisent celles des prestations, décrites dans l'accord-cadre, dont l'exécution est demandée et en déterminent la quantité.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2162-4",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000043970202",
+  "depuis": "2021-08-26",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043970202/2021-08-26",
+  "texte": "Les accords-cadres peuvent être conclus :\n1° Soit avec un minimum et un maximum en valeur ou en quantité ;\n2° Soit avec seulement un maximum en valeur ou en quantité.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2181-1",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037730011",
@@ -650,6 +776,15 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053218162/2026-01-01",
   "texte": "Le remboursement de l'avance s'impute sur les sommes dues au titulaire, selon un rythme et des modalités fixées par les clauses du marché par précompte sur les sommes dues à titre d'acomptes, de règlement partiel définitif ou de solde.\nDans le silence du marché, le remboursement de l'avance est échelonné en tenant compte du montant de l'avance accordée et des sommes restant dues au titulaire. Ce remboursement s'impute par précompte sur les sommes dues au titulaire et débute :\n1° Pour les avances inférieures ou égales à 30 % du montant toutes taxes comprises du marché, quand le montant des prestations exécutées par le titulaire atteint 65 % du montant toutes taxes comprises de sa part du marché ;\n2° Pour les avances supérieures à 30 % du montant toutes taxes comprises du marché, à la première demande de paiement.",
   "nota": "Conformément à l'article 4 du décret n° 2025-1383 du 29 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1 er janvier 2026. Les dispositions du présent code dans leur rédaction résultant du décret précité s'appliquent aux marchés publics et aux contrats de concession pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de la date d'entrée en vigueur dudit décret"
+ },
+ {
+  "ref": "R. 2191-22",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729847",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729847/2019-04-01",
+  "texte": "La périodicité du versement des acomptes est fixée au maximum à trois mois.\nLorsque le titulaire du marché est une petite ou moyenne entreprise ou un artisan au sens de l'article R. 2151-13, une société coopérative de production, un groupement de producteurs agricoles, une société coopérative d'artisans, une société coopérative d'artistes ou une entreprise adaptée, ce délai est ramené à un mois pour les marchés de travaux, et, sur demande du titulaire du marché, pour les marchés de fournitures et de services.",
+  "nota": ""
  },
  {
   "ref": "R. 2191-3",
@@ -733,6 +868,33 @@
   "nota": ""
  },
  {
+  "ref": "R. 2192-16",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000050930236",
+  "depuis": "2025-01-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050930236/2025-01-01",
+  "texte": "Pour le paiement du solde des marchés de travaux ou de maîtrise d'œuvre, le délai de paiement court à compter de la date de réception par le maître de l'ouvrage du décompte général et définitif établi dans les conditions fixées par le cahier des clauses administratives générales applicables aux marchés de travaux et aux marchés de maîtrise d'œuvre.",
+  "nota": "Conformément au premier alinéa de l'article 7 du décret n° 2024-1251 du 30 décembre 2024, ces dispositions s'appliquent aux marchés publics et aux contrats de concession pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter du lendemain de la date de sa publication au Journal officiel de la République française.\nConformément au second alinéa de l'article 7 précité, les dispositions du premier alinéa du même article sont applicables aux marchés publics [et aux contrats de concession] conclus par l'Etat et ses établissements publics dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises."
+ },
+ {
+  "ref": "R. 2192-17",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729691",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729691/2019-04-01",
+  "texte": "Lorsque le marché prévoit une procédure de vérification de la conformité des prestations, il peut prévoir que le délai de paiement court à compter de la date à laquelle cette conformité est constatée, si cette date est postérieure à la date de réception de la demande de paiement.\nLa durée de la procédure de vérification ne peut excéder trente jours. Toutefois, une durée plus longue peut être prévue par le marché, à condition que cela ne constitue pas un abus manifeste à l'égard du créancier, notamment au regard de l'usage ou des bonnes pratiques. A défaut de décision expresse dans ce délai, les prestations sont réputées conformes.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2192-18",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729687",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729687/2019-04-01",
+  "texte": "Si le pouvoir adjudicateur recourt à un maître d'œuvre ou à tout autre prestataire dont l'intervention conditionne le paiement des sommes dues, l'intervention du maître d'œuvre ou du prestataire ne modifie pas le délai de paiement qui s'impose au pouvoir adjudicateur.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2192-27",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037729663",
@@ -778,6 +940,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2192-36",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729643",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729643/2019-04-01",
+  "texte": "Les intérêts moratoires et l'indemnité forfaitaire pour frais de recouvrement sont payés dans un délai de quarante-cinq jours suivant la mise en paiement du principal.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2193-1",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000038327396",
@@ -793,6 +964,15 @@
   "depuis": "2019-04-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729603/2019-04-01",
   "texte": "Le seuil prévu à l'article L. 2193-10 à partir duquel un sous-traitant qui a été accepté et dont les conditions de paiement ont été agréées est payé directement par l'acheteur est fixé à 600 euros toutes taxes comprises.\nEn ce qui concerne les marchés de services, de travaux ou de fournitures nécessitant des travaux de pose ou d'installation ou comportant des prestations de service, passés par les services de la défense, notamment des marchés de réalisation de prototypes, de fabrication, d'assemblage, d'essais, de réparations ou de maintien en condition et de prestations intellectuelles, ce seuil est fixé à 10 % du montant total du marché.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2193-12",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729599",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729599/2019-04-01",
+  "texte": "Le titulaire dispose d'un délai de quinze jours à compter de la date de réception ou du récépissé mentionnés à l'article R. 2193-11 pour donner son accord ou notifier un refus, d'une part, au sous-traitant et, d'autre part, à l'acheteur.",
   "nota": ""
  },
  {
@@ -841,6 +1021,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2194-4",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729557",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729557/2019-04-01",
+  "texte": "Pour le calcul du montant de la modification mentionnée à l'article R. 2194-2, l'acheteur tient compte de la mise en œuvre de la clause de variation des prix.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2194-5",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037729553",
@@ -884,6 +1073,15 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739606/2024-01-01",
   "texte": "L'acheteur publie sur le portail national de données ouvertes les données essentielles des marchés répondant à un besoin dont la valeur est égale ou supérieure à 40 000 euros hors taxes dans les deux mois suivant la notification du marché ou sa modification.\nCes données essentielles portent sur :\n1° La procédure de passation du marché ;\n2° Le contenu du contrat ;\n3° L'exécution du marché et, le cas échéant, sa modification.\nUn arrêté du ministre chargé de l'économie qui figure en annexe au présent code fixe la liste de ces données essentielles ainsi que les modalités de leur publication.\nLes dispositions du présent article sont également applicables aux marchés conclus en application de l'article R. 2122-8 dont la valeur est égale ou supérieure à 25 000 euros hors taxes. Toutefois, pour ces mêmes marchés, l'acheteur peut satisfaire à cette obligation d'information en publiant au cours du premier trimestre de chaque année, sur le support de son choix, la liste de ces marchés conclus l'année précédente. Cette liste mentionne l'objet, le montant hors taxes et la date de conclusion du marché ainsi que le nom de l'attributaire et son code postal s'il est établi en France, ou le pays de son principal établissement, s'il n'est pas établi en France.",
   "nota": "Conformément au deuxième alinéa de l’article 11 du décret n° 2022-767 du 2 mai 2022, ces dispositions entrent en vigueur à une date fixée par un arrêté du ministre chargé de l'économie et au plus tard le 1er janvier 2024 et s'appliquent aux marchés et aux contrats de concession pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de cette date."
+ },
+ {
+  "ref": "CCAG-Fournitures et services, art. 1.1",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310341#1.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "texte": "1.1. Les stipulations du présent cahier des clauses administratives générales (CCAG) s'appliquent aux marchés qui s'y réfèrent expressément.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
   "ref": "CCAG-Fournitures et services, art. 1.2",
@@ -937,6 +1135,15 @@
   "depuis": "2021-04-01",
   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
   "texte": "28.2. Les opérations de vérification autres que celles qui sont mentionnées au 1 ci-dessus sont exécutées par l'acheteur, dans les conditions prévues à l'article 29.\nLe délai qui lui est imparti pour y procéder et notifier sa décision est de quinze jours. Passé ce délai, la décision d'admission des fournitures ou des services est réputée acquise.\nPour les vérifications effectuées dans les locaux de l'acheteur ou dans tout autre lieu désigné par lui, le point de départ du délai est la date de la livraison ou de mise en service, le cas échéant, en ce lieu.\nPour les vérifications qui, aux termes du marché, sont effectuées dans les locaux du titulaire ou dans tout autre lieu désigné par lui, le point de départ du délai est la date à laquelle le titulaire signale que, sous réserve des stipulations du 3 ci-dessous, la totalité des fournitures ou des services est prête à être vérifiée.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
+  "ref": "CCAG-Fournitures et services, art. 3.1.1",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310341#3.1.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "texte": "3.1.1. La notification des décisions, observations, ou informations qui font courir un délai est faite par tout moyen matériel ou dématérialisé permettant de déterminer de façon certaine la date et, le cas échéant, l'heure de sa réception.\nCette notification peut être faite par le biais du profil d'acheteur ou à l'adresse postale ou électronique des parties mentionnée dans les documents particuliers du marché ou, à défaut, à leur siège social, sauf si ces documents leur font obligation de domicile en un autre lieu.\nEn cas de groupement, la notification se fait au mandataire pour l'ensemble du groupement.",
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
@@ -1021,6 +1228,15 @@
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
+  "ref": "CCAG-Prestations intellectuelles, art. 1.1",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310613#1.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310613",
+  "texte": "1.1. Les stipulations du présent cahier des clauses administratives générales (CCAG) s'appliquent aux marchés qui s'y réfèrent expressément.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
   "ref": "CCAG-Prestations intellectuelles, art. 1.2",
   "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
   "id": "JORFTEXT000043310613#1.2",
@@ -1048,6 +1264,15 @@
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
+  "ref": "CCAG-Travaux, art. 1.1",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#1.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "1.1. Les stipulations du présent cahier des clauses administratives générales (CCAG) s'appliquent aux marchés qui s'y réfèrent expressément.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
   "ref": "CCAG-Travaux, art. 1.2",
   "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
   "id": "JORFTEXT000043310421#1.2",
@@ -1063,6 +1288,33 @@
   "depuis": "2021-04-01",
   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
   "texte": "12.3.2. Le titulaire notifie son projet de décompte final, simultanément au maître d'œuvre et au maître d'ouvrage, dans un délai de trente jours à compter de la date de notification de la décision de réception des travaux telle qu'elle est prévue à l'article 41.3 ou, en l'absence d'une telle notification, à la fin de l'un des délais de trente jours fixés aux articles 41.1.3 et 41.3.\nToutefois, s'il est fait application des stipulations de l'article 41.5, la date du procès-verbal constatant l'exécution des travaux visés à cet article est substituée à la date de notification de la décision de réception des travaux comme point de départ des délais ci-dessus.\nS'il est fait application des stipulations de l'article 41.6, la date de notification de la décision de réception des travaux est la date retenue comme point de départ des délais ci-dessus.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
+  "ref": "CCAG-Travaux, art. 12.4.2",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#12.4.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "12.4.2. Le maître d'ouvrage valide, le cas échéant rectifie, et signe le projet de décompte général. Celui-ci devient alors le décompte général.\nSi des réserves émises à la réception des travaux ne sont pas levées ou si le maître d'ouvrage a connaissance d'un litige ou d'une réclamation susceptible de concerner le titulaire au moment de la signature du décompte général, celui-ci est assorti d'une mention indiquant expressément l'objet des réserves, du litige ou de la réclamation. Cette mention n'est pas nécessairement chiffrée et est sans incidence sur les éléments composant le décompte général. A défaut, lorsque le décompte général sera devenu définitif, le maître d'ouvrage ne pourra réclamer au titulaire les sommes nécessaires à la levée des réserves ni appeler ce dernier à le garantir des condamnations qui pourraient être prononcées à son encontre dans le cadre d'une procédure contentieuse au titre des litiges ou réclamations dont il avait connaissance au moment de l'établissement du décompte.\nLe maître d'ouvrage notifie au titulaire le décompte général à la plus tardive des deux dates ci-après :\n\n- trente jours à compter de la réception par le maître d'œuvre de la demande de paiement finale transmise par le titulaire ;\n- trente jours à compter de la réception par le maître d'ouvrage de la demande de paiement finale transmise par le titulaire.\n\nSi, lors de l'établissement du décompte général, les valeurs finales des indices ou index ne sont pas connues, le maître d'ouvrage mentionne la dernière valeur connue et notifie au titulaire la révision de prix afférente au solde dans les dix jours qui suivent leur publication. La date de cette notification constitue le point de départ du délai de paiement des sommes restant dues après révision définitive des prix.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
+  "ref": "CCAG-Travaux, art. 12.4.3",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#12.4.3",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "12.4.3. Dans un délai de trente jours à compter de la date à laquelle ce décompte général lui a été notifié, le titulaire envoie au maître d'ouvrage, avec copie au maître d'œuvre, ce décompte revêtu de sa signature, avec ou sans réserves, ou fait connaître les motifs pour lesquels il refuse de le signer.\nSi la signature du décompte général est donnée sans réserve par le titulaire, il devient le décompte général et définitif du marché. La date de sa notification au maître d'ouvrage constitue le départ du délai de paiement.\nCe décompte lie définitivement les parties, sauf en ce qui concerne la mention prévue à l'article 12.4.2, les montants des révisions de prix et des intérêts moratoires afférents au solde.\nEn cas de contestation sur le montant des sommes dues, le représentant du pouvoir adjudicateur règle, dans un délai de trente jours à compter de la date de réception de la notification du décompte général assorti des réserves émises par le titulaire ou de la date de réception des motifs pour lesquels le titulaire refuse de signer, les sommes admises dans le décompte final. Après résolution du désaccord, il procède, le cas échéant, au paiement d'un complément, majoré, s'il y a lieu, des intérêts moratoires.\nCe désaccord est réglé dans les conditions mentionnées à l'article 55 du présent CCAG\nSi les réserves sont partielles, le titulaire est lié par son acceptation implicite des éléments du décompte général sur lesquels ses réserves ne portent pas.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
+  "ref": "CCAG-Travaux, art. 12.4.4",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#12.4.4",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "12.4.4. Si le maître d'ouvrage ne notifie pas au titulaire le décompte général dans les délais stipulés à l'article 12.4.2, le titulaire notifie au maître d'ouvrage, avec copie au maître d'œuvre, un projet de décompte général signé, composé :\n- du projet de décompte final tel que transmis en application de l'article 12.3.1 ;\n\n- du projet d'état du solde hors révision de prix définitive, établi à partir du projet de décompte final et du dernier projet de décompte mensuel, faisant ressortir les éléments définis à l'article 12.2.1 pour les acomptes mensuels ;\n- du projet de récapitulation des acomptes mensuels et du solde hors révision de prix définitive.\n\nDans un délai de dix jours à compter de la réception de ces documents, le maître d'ouvrage notifie le décompte général au titulaire. Le décompte général et définitif est alors établi dans les conditions fixées à l'article 12.4.3.\nSi, dans ce délai de dix jours, le maître d'ouvrage n'a pas notifié au titulaire le décompte général, le projet de décompte général transmis par le titulaire devient le décompte général et définitif. Le délai de paiement du solde, hors révisions de prix définitives, court à compter du lendemain de l'expiration de ce délai.\nCe décompte lie définitivement les parties, sauf en ce qui concerne les montants des révisions de prix et des intérêts moratoires afférents au solde. Le cas échéant, les révisions de prix sont calculées dans les conditions prévues à l'article 12.4.2.",
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
@@ -1102,6 +1354,15 @@
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
+  "ref": "CCAG-Travaux, art. 3.1.1",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#3.1.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "3.1.1. La notification des décisions, observations, ou informations qui font courir un délai est faite par tout moyen matériel ou dématérialisé permettant de déterminer de façon certaine la date et, le cas échéant, l'heure de sa réception.\nCette notification peut être faite par le biais du profil d'acheteur ou à l'adresse postale ou électronique des parties mentionnée dans les documents particuliers du marché ou, à défaut, à leur siège social, sauf si ces documents leur font obligation de domicile en un autre lieu.\nEn cas de groupement, la notification se fait au mandataire pour l'ensemble du groupement.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
   "ref": "CCAG-Travaux, art. 4.1",
   "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
   "id": "JORFTEXT000043310421#4.1",
@@ -1117,6 +1378,15 @@
   "depuis": "2021-04-01",
   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
   "texte": "41.1. Le titulaire avise, à la fois, le maître d'ouvrage et le maître d'œuvre, par écrit, de la date à laquelle il estime que les travaux ont été achevés ou le seront.\nLe maître d'œuvre procède, le titulaire ayant été convoqué, aux opérations préalables à la réception des ouvrages dans un délai qui est de vingt jours à compter de la date de réception de l'avis mentionné ci-dessus ou de la date indiquée dans cet avis pour l'achèvement des travaux, si cette dernière date est postérieure.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
+  "ref": "CCAG-Travaux, art. 41.1.2",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#41.1.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "41.1.2. Dans le cas où le maître d'œuvre n'a pas arrêté la date de ces opérations dans le délai fixé, le titulaire notifie cette information au maître d'ouvrage. Celui-ci fixe la date des opérations préalables à la réception, au plus tard, dans les trente jours qui suivent la réception de cette information, et la notifie au titulaire et au maître d'œuvre. Il les informe également qu'il sera présent ou représenté à la date des constatations et assisté, s'il le juge utile, d'un expert, afin que puissent être mises en application les stipulations particulières suivantes :\n\n- si le maître d'œuvre dûment convoqué n'est pas présent ou représenté à la date fixée, cette absence est constatée et les opérations préalables à la réception sont effectuées par le maître d'ouvrage et son assistant éventuel ;\n- il en est de même si le maître d'œuvre présent ou représenté refuse de procéder à ces opérations.\n\n41.1.3. A défaut de la fixation de cette date par le maître d'ouvrage, la réception des travaux est réputée acquise à l'expiration du délai de trente jours mentionné à l'article 41.1.2.",
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
@@ -1162,6 +1432,15 @@
   "depuis": "2021-04-01",
   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
   "texte": "44.1. Délai de garantie :\nLe délai de garantie est, sauf prolongation décidée conformément à l'article 44.2, d'un an à compter de la date d'effet de la réception.\nPendant le délai de garantie, outre les obligations qui peuvent résulter pour lui de l'application de l'article 41.4, le titulaire est tenu à une obligation appelée obligation de parfait achèvement, au titre de laquelle il doit :\na) Exécuter les travaux ou prestations éventuels de finition ou de reprise prévus aux articles 41.5 et 41.6 ;\nb) Remédier à tous les désordres signalés par le maître d'ouvrage ou le maître d'œuvre, de telle sorte que l'ouvrage soit conforme à l'état où il était lors de la réception ou après correction des imperfections constatées lors de celle-ci ;\nc) Procéder, le cas échéant, aux travaux confortatifs ou modificatifs, dont la nécessité serait apparue à l'issue des épreuves effectuées conformément aux stipulations prévues par les documents particuliers du marché ;\nLes dépenses correspondant aux travaux complémentaires prescrits par le maître d'ouvrage ou le maître d'œuvre ayant pour objet de remédier aux déficiences énoncées aux b et c ci-dessus ne sont à la charge du titulaire que si la cause de ces déficiences lui est imputable.\nL'obligation de parfait achèvement ne s'étend pas aux travaux nécessaires pour remédier aux effets de l'usage ou de l'usure normale.\nA l'expiration du délai de garantie, le titulaire est dégagé de ses obligations contractuelles, à l'exception des garanties particulières éventuellement prévues par les documents particuliers du marché.\nLes sûretés éventuellement constituées sont libérées dans les conditions réglementaires.\nSi le maître d'ouvrage fait obstacle à la libération des sûretés, il en informe, en même temps, le titulaire par tout moyen permettant de donner une date certaine.\n44.2. Prolongation du délai de garantie :\nSi, à l'expiration du délai de garantie, le titulaire n'a pas procédé à l'exécution des travaux et prestations énoncés à l'article 44.1 ainsi qu'à l'exécution de ceux qui sont exigés, le cas échéant, en application de l'article 39, le délai de garantie peut être prolongé par décision du maître d'ouvrage jusqu'à l'exécution complète des travaux et prestations, que celle-ci soit assurée par le titulaire ou qu'elle le soit d'office conformément aux stipulations de l'article 41.6.",
+  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+ },
+ {
+  "ref": "CCAG-Travaux, art. 44.2",
+  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
+  "id": "JORFTEXT000043310421#44.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "texte": "44.2. Prolongation du délai de garantie :\nSi, à l'expiration du délai de garantie, le titulaire n'a pas procédé à l'exécution des travaux et prestations énoncés à l'article 44.1 ainsi qu'à l'exécution de ceux qui sont exigés, le cas échéant, en application de l'article 39, le délai de garantie peut être prolongé par décision du maître d'ouvrage jusqu'à l'exécution complète des travaux et prestations, que celle-ci soit assurée par le titulaire ou qu'elle le soit d'office conformément aux stipulations de l'article 41.6.",
   "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
  },
  {
@@ -1237,6 +1516,15 @@
   "nota": ""
  },
  {
+  "ref": "2241",
+  "code": "Code civil",
+  "id": "LEGIARTI000019017098",
+  "depuis": "2008-06-19",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017098/2008-06-19",
+  "texte": "La demande en justice, même en référé, interrompt le délai de prescription ainsi que le délai de forclusion.\nIl en est de même lorsqu'elle est portée devant une juridiction incompétente ou lorsque l'acte de saisine de la juridiction est annulé par l'effet d'un vice de procédure.",
+  "nota": ""
+ },
+ {
   "ref": "L. 622-13",
   "code": "Code de commerce",
   "id": "LEGIARTI000028723946",
@@ -1246,12 +1534,30 @@
   "nota": ""
  },
  {
+  "ref": "L. 627-2",
+  "code": "Code de commerce",
+  "id": "LEGIARTI000019984150",
+  "depuis": "2009-02-15",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019984150/2009-02-15",
+  "texte": "Le débiteur exerce, après avis conforme du mandataire judiciaire, la faculté ouverte à l'administrateur de poursuivre des contrats en cours et de demander la résiliation du bail en application des articles L. 622-13 et L. 622-14. En cas de désaccord, le juge-commissaire est saisi par tout intéressé.",
+  "nota": ""
+ },
+ {
   "ref": "L. 641-11-1",
   "code": "Code de commerce",
   "id": "LEGIARTI000019984326",
   "depuis": "2009-02-15",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019984326/2009-02-15",
   "texte": "I. - Nonobstant toute disposition légale ou toute clause contractuelle, aucune indivisibilité, résiliation ou résolution d'un contrat en cours ne peut résulter du seul fait de l'ouverture ou du prononcé d'une liquidation judiciaire.\nLe cocontractant doit remplir ses obligations malgré le défaut d'exécution par le débiteur d'engagements antérieurs au jugement d'ouverture. Le défaut d'exécution de ces engagements n'ouvre droit au profit des créanciers qu'à déclaration au passif.\nII. - Le liquidateur a seul la faculté d'exiger l'exécution des contrats en cours en fournissant la prestation promise au cocontractant du débiteur.\nLorsque la prestation porte sur le paiement d'une somme d'argent, celui-ci doit se faire au comptant, sauf pour le liquidateur à obtenir l'acceptation, par le cocontractant du débiteur, de délais de paiement. Au vu des documents prévisionnels dont il dispose, le liquidateur s'assure, au moment où il demande l'exécution, qu'il disposera des fonds nécessaires à cet effet.S'il s'agit d'un contrat à exécution ou paiement échelonnés dans le temps, le liquidateur y met fin s'il lui apparaît qu'il ne disposera pas des fonds nécessaires pour remplir les obligations du terme suivant.\nIII. - Le contrat en cours est résilié de plein droit :\n1° Après une mise en demeure de prendre parti sur la poursuite du contrat adressée par le cocontractant au liquidateur et restée plus d'un mois sans réponse. Avant l'expiration de ce délai, le juge-commissaire peut impartir au liquidateur un délai plus court ou lui accorder une prolongation, qui ne peut excéder deux mois, pour se prononcer ;\n2° A défaut de paiement dans les conditions définies au II et d'accord du cocontractant pour poursuivre les relations contractuelles ;\n3° Lorsque la prestation du débiteur porte sur le paiement d'une somme d'argent, au jour où le cocontractant est informé de la décision du liquidateur de ne pas poursuivre le contrat.\nIV. - A la demande du liquidateur, lorsque la prestation du débiteur ne porte pas sur le paiement d'une somme d'argent, la résiliation est prononcée par le juge-commissaire si elle est nécessaire aux opérations de liquidation et ne porte pas une atteinte excessive aux intérêts du cocontractant.\nV. - Si le liquidateur n'use pas de la faculté de poursuivre le contrat ou y met fin dans les conditions du II ou encore si la résiliation du contrat est prononcée en application du IV, l'inexécution peut donner lieu à des dommages et intérêts au profit du cocontractant, dont le montant doit être déclaré au passif. Le cocontractant peut néanmoins différer la restitution des sommes versées en excédent par le débiteur en exécution du contrat jusqu'à ce qu'il ait été statué sur les dommages et intérêts.\nVI. - Les dispositions du présent article ne concernent pas les contrats de travail. Elles sont également inapplicables au contrat de fiducie et à la convention en exécution de laquelle le débiteur constituant conserve l'usage ou la jouissance de biens ou droits transférés dans un patrimoine fiduciaire.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 622-24",
+  "code": "Code de commerce",
+  "id": "LEGIARTI000029175247",
+  "depuis": "2014-07-02",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029175247/2014-07-02",
+  "texte": "Le délai de déclaration fixé en application de l'article L. 622-26 est de deux mois à compter de la publication du jugement d'ouverture au Bulletin officiel des annonces civiles et commerciales. Le même délai est applicable à l'information prévue par le troisième alinéa de l'article L. 622-24.\nLorsque la procédure est ouverte par une juridiction qui a son siège sur le territoire de la France métropolitaine, le délai de déclaration est augmenté de deux mois pour les créanciers qui ne demeurent pas sur ce territoire.\nLorsque la procédure est ouverte par une juridiction qui a son siège dans un département ou une collectivité d'outre-mer, le délai de déclaration est augmenté de deux mois pour les créanciers qui ne demeurent pas dans ce département ou cette collectivité.",
   "nota": ""
  },
  {
@@ -1345,12 +1651,48 @@
   "nota": "Conformément à l’article 7 du décret n° 2024-1022 du 13 novembre 2024 (NOR : TECP2409386D), ces dispositions entrent en vigueur le 1er janvier 2025."
  },
  {
+  "ref": "R. 554-22",
+  "code": "Code de l'environnement",
+  "id": "LEGIARTI000050497683",
+  "depuis": "2025-01-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050497683/2025-01-01",
+  "texte": "I. – Les exploitants sont tenus de répondre, sous leur responsabilité, dans le délai de neuf jours, jours fériés non compris, après la date de réception de la déclaration de projet de travaux dûment remplie. Ce délai est porté à quinze jours, jours fériés non compris, lorsque la déclaration est adressée sous forme non dématérialisée. La réponse, sous forme d'un récépissé, est adressée au déclarant. Elle lui apporte toutes informations utiles pour que les travaux soient exécutés dans les meilleures conditions de sécurité, notamment celles relatives à la localisation des ouvrages existants considérés et celles relatives aux précautions spécifiques à prendre selon la nature des opérations prévues et selon la nature, les caractéristiques et la configuration de ces ouvrages. Elle signale le cas échéant les dispositifs importants pour la sécurité qui sont situés dans l'emprise des travaux.\nLorsque la déclaration concerne un ouvrage mentionné au II de l'article R. 554-2, l'exploitant peut signaler dans le récépissé que cet ouvrage présente une criticité particulière, en raison de la probabilité d'occurrence de dommages susceptibles d'affecter l'ouvrage et de la gravité des conséquences que pourraient engendrer de tels dommages, justifiant que cet ouvrage soit assimilé à un réseau sensible pour la sécurité pour l'application du présent chapitre. La criticité peut être liée aux missions de service public que l'ouvrage permet de remplir. Les dispositions particulières aux réseaux sensibles pour la sécurité au sens de l'article R. 554-2 prévues au I de l'article R. 554-7 et à l'article R. 554-30 s'appliquent alors à cet ouvrage dans le cadre du projet de travaux concerné.\nL'exploitant d'un ouvrage empruntant un fourreau hébergeant des ouvrages de même catégorie, au sens de l'article R. 554-2, peut indiquer, dans sa réponse, que les données sur la localisation de son ouvrage figurent dans le récépissé transmis par l'exploitant propriétaire du fourreau, ou désigné par son propriétaire pour en assurer la gestion, à condition qu'une convention ait été préalablement signée entre les deux exploitants. Cette convention définit les conditions dans lesquelles l'exploitant propriétaire du fourreau, ou désigné par son propriétaire pour en assurer la gestion, se substitue à l'exploitant de l'ouvrage pour la transmission des données de localisation.\nPour l'application des dispositions du présent chapitre, la réponse fournie par l'exploitant propriétaire du fourreau ou désigné par son propriétaire pour en assurer la gestion est réputée avoir été transmise par l'exploitant de l'ouvrage et satisfaire aux obligations de transmission des données cartographiques de localisation de l'exploitant de l'ouvrage empruntant le fourreau.\nSi les informations contenues dans la déclaration ne permettent pas à l'exploitant de l'ouvrage d'apporter une réponse satisfaisante, celui-ci indique au déclarant dans le délai maximal indiqué au I du présent article les compléments qui doivent être fournis. Cette demande de complément peut notamment porter sur la délimitation de la zone d'emprise des travaux affectant le sol.\nSi l'exploitant effectue des mesures de localisation de ses ouvrages afin de respecter les règles relatives à la précision minimale mentionnées au VI, celui-ci dispose d'un délai complémentaire de quinze jours, jours fériés non compris, pour la fourniture au déclarant des éléments relatifs à la localisation de l'ouvrage conformes à ces critères. Il en informe le déclarant dans le délai maximal indiqué au premier alinéa du présent article.\nII. – L'exploitant peut, à son initiative ou en application de l'arrêté prévu au VI du présent article, apporter tout ou partie des informations nécessaires, notamment celles relatives à la localisation de l'ouvrage, dans le cadre d'une réunion sur site. Dans ce cas, il prend contact pour la prise de rendez-vous avec le déclarant dans le délai maximal indiqué au I du présent article. Si le déclarant ne souhaite pas un rendez-vous à brève échéance, il prend l'initiative d'un nouveau contact avec l'exploitant pour la prise de rendez-vous. L'exploitant peut profiter de la réunion sur site pour effectuer sous sa responsabilité des mesures de localisation de la partie de son ouvrage située dans l'emprise du projet qui soient de nature à lever toute incertitude de localisation au sens du II de l'article R. 554-23. Il dispose alors d'un délai complémentaire de quinze jours, jours fériés non compris, pour la fourniture au déclarant des éléments relatifs à la localisation de l'ouvrage.\nIII. – L'exploitant indique en outre si une modification ou une extension de son ouvrage est envisagée dans un délai inférieur à trois mois. En cas de modification de son ouvrage non prévisible dans ce délai, il prévient le déclarant préalablement à l'exécution de la modification par un envoi complémentaire au récépissé.\nIV. – Les exploitants d'ouvrages aériens ne sont pas tenus de joindre au récépissé de déclaration les éléments relatifs à la localisation de l'ouvrage, lorsque le déclarant n'a pas demandé ces éléments dans sa déclaration.\nV. – Si le marché de travaux ou la commande des travaux n'est pas signé dans les trois mois suivant la date de la consultation du guichet unique prévue à l'article R. 554-20, le responsable du projet renouvelle sa déclaration sauf si le marché de travaux prévoit des mesures techniques et financières permettant de prendre en compte d'éventuels ouvrages supplémentaires ou modifications d'ouvrages, et si les éléments nouveaux dont le responsable de projet a connaissance ne remettent pas en cause le projet.\nVI. – Un arrêté du ministre chargé de la sécurité des réseaux de transport et de distribution fixe le modèle du formulaire du récépissé de la déclaration de projet de travaux ainsi que sa notice d'emploi, les règles relatives, le cas échéant, à la dématérialisation de l'envoi du récépissé, les règles relatives à la précision minimale des informations accompagnant le récépissé et les cas où un rendez-vous sur site à la demande de l'exploitant pour préciser la localisation de son ouvrage est obligatoire. En outre, il fixe les modalités de traitement des déclarations incomplètes et encadre les mesures financières relatives à la prise en compte des ouvrages supplémentaires ou des modifications d'ouvrages.",
+  "nota": "Conformément à l’article 7 du décret n° 2024-1022 du 13 novembre 2024 (NOR : TECP2409386D), ces dispositions entrent en vigueur le 1er janvier 2025."
+ },
+ {
+  "ref": "R. 554-23",
+  "code": "Code de l'environnement",
+  "id": "LEGIARTI000037522525",
+  "depuis": "2020-01-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037522525/2020-01-01",
+  "texte": "I. – Le responsable du projet annexe au dossier de consultation des entreprises copie de l'ensemble des déclarations de projet de travaux qu'il a effectuées et des réponses reçues des exploitants d'ouvrages en service, ainsi que, le cas échéant, les résultats de ses propres investigations et le tracé des ouvrages concernés par l'emprise des travaux dont il est lui-même exploitant, ou situés sur un terrain dont il est propriétaire et qui seraient dispensés de la déclaration prévue à l'article R. 554-21.\nSi, à titre exceptionnel, certains des éléments prévus à l'alinéa précédent ne sont pas disponibles à la date de la consultation des entreprises, ils sont directement annexés au marché de travaux. Cette possibilité n'est tolérée que si les éléments concernés ne sont pas susceptibles de remettre en cause le projet de travaux.\nII. – Lorsque les plans fournis par un exploitant en réponse aux déclarations de projet de travaux ne respectent pas les critères de précision fixés par arrêté du ministre chargé de la sécurité des réseaux de transport et de distribution, le responsable du projet effectue des investigations complémentaires sur demande et à la charge de cet exploitant pour ce qui concerne la localisation des ouvrages ou tronçons d'ouvrages qu'il exploite. L'arrêté précité fixe en outre les échéances d'entrée en vigueur de ces dispositions et les cas de dispense de réalisation des investigations complémentaires.\nLes investigations complémentaires sont confiées à un prestataire certifié ou ayant recours à un prestataire certifié. Elles sont prévues dans un lot séparé du marché de travaux ou dans un marché séparé. Les investigations complémentaires précèdent la réalisation des travaux. Si elles nécessitent des travaux, elles sont précédées d'une déclaration conforme à l'article R. 554-25. Le résultat des investigations est ajouté aux réponses des exploitants d'ouvrages, selon le cas dans le dossier de consultation des entreprises ou dans le marché de travaux. Il est également porté, par le responsable du projet, à la connaissance des exploitants des ouvrages concernés dans le délai de quinze jours, jours fériés non compris, après la date de disponibilité du résultat des investigations.\nLorsque pour des raisons techniques les investigations complémentaires ne permettent pas d'obtenir le niveau de précision requis pour l'ensemble des ouvrages ou tronçons concernés par l'emprise des travaux, le marché de travaux en tient compte et prévoit les mesures techniques et financières permettant, lors des travaux, d'une part, soit de procéder à des opérations de localisation au démarrage des travaux, soit d'appliquer les précautions nécessaires à l'intervention à proximité des ouvrages ou tronçons d'ouvrages dans l'ensemble des zones d'incertitude situées à une distance maximale de leur localisation théorique fixée par arrêté du ministre chargé de la sécurité des réseaux de transport et de distribution, et d'autre part de prendre en compte une localisation réelle des ouvrages qui serait susceptible de remettre en cause le projet.\nIII. – Lorsque des investigations complémentaires n'ont pas à être réalisées en application du II du présent article, le responsable du projet procède à des opérations de localisation à sa propre charge lorsqu'il l'estime nécessaire. C'est notamment le cas lorsque l'incertitude sur la localisation d'un ouvrage ou tronçon d'ouvrage souterrain en service est susceptible de remettre en cause le projet de travaux ou la sécurité. Les opérations de localisation font, le cas échéant, l'objet de clauses financières spécifiques dans le marché de travaux ou sont prévues dans un lot séparé du marché de travaux ou dans un marché séparé. Si des opérations de localisation sont effectuées, leur résultat est ajouté aux réponses des exploitants d'ouvrages dans le dossier de consultation des entreprises ou dans le marché de travaux. Dans le cas contraire, l'exécutant des travaux intervient en tenant compte des conditions techniques et financières particulières prévues dans le marché permettant d'appliquer les précautions nécessaires dans les zones d'incertitude mentionnées au II du présent article. Le résultat des opérations de localisation éventuelles est transmis aux exploitants des ouvrages concernés sous réserve que ces opérations aient été effectuées dans les mêmes conditions que les investigations complémentaires prévues au II du présent article.\nIV. – L'exploitant de tout ouvrage dont un ou plusieurs tronçons souterrains présentent une précision de localisation insuffisante engage une démarche en vue d'améliorer cette précision. Dans ce cadre, il prévoit prioritairement le traitement des tronçons, y compris leurs branchements éventuels, dont l'incertitude de localisation est supérieure à 1,5 mètre.\nL'exécutant des travaux applique les précautions particulières définies par le guide technique prévu à l'article R. 554-29 aux travaux à proximité de branchements non localisés mais dotés d'un affleurant visible depuis le domaine public.\nV. – Un arrêté du ministre chargé de la sécurité des réseaux de transport et de distribution définit les critères de précision applicables aux ouvrages, les critères selon lesquels les investigations complémentaires sont effectuées, notamment dans le cas particulier des branchements, les modalités de prise en charge financière des coûts correspondants par l'exploitant concerné, les modalités de la certification, et le cas échéant d'exemption de certification ou de reconnaissance d'équivalence à cette certification, des prestataires auxquels il est fait appel pour la réalisation de ces investigations, et les modalités de prise en compte de leur résultat, par le responsable du projet, d'une part, et par l'exploitant concerné, d'autre part. Il fixe les conditions particulières d'exécution des travaux à proximité des ouvrages ou tronçons d'ouvrages dont la localisation est incertaine.",
+  "nota": ""
+ },
+ {
   "ref": "R. 554-25",
   "code": "Code de l'environnement",
   "id": "LEGIARTI000037522519",
   "depuis": "2020-01-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037522519/2020-01-01",
   "texte": "I. – L'exécutant des travaux adresse une déclaration d'intention de commencement de travaux à chacun des exploitants d'ouvrages en service mentionnés à l'article précédent et dont la zone d'implantation est touchée par l'emprise des travaux, à l'exception des suivants :\n– les exploitants de réseaux mentionnés au I de l'article R. 554-21 ;\n– les exploitants ayant indiqué dans leur récépissé de déclaration de projet de travaux relatif au même projet qu'ils ne sont pas concernés, à condition que ce récépissé date de moins de trois mois, et qu'aucune indication contraire n'ait été donnée dans un envoi complémentaire délivré au responsable du projet en application du III de l'article R. 554-22.\nCes exceptions ne dispensent pas de l'application des dispositions prévues à l'article R. 554-24 et aux sous-sections suivantes.\nII. – La déclaration d'intention de commencement de travaux reprend, dans le volet relatif à la déclaration de projet de travaux, exactement les mêmes informations que celles portées dans la déclaration de projet de travaux à laquelle elle se rapporte. Elle comporte l'indication aussi précise que possible de la localisation et du périmètre de l'emprise des travaux et de la nature des travaux et techniques opératoires prévus.\nIII. – Un arrêté du ministre chargé de la sécurité des réseaux de transport et de distribution fixe le modèle de la déclaration d'intention de commencement de travaux ainsi que sa notice d'emploi, les règles relatives, le cas échéant, à la dématérialisation de l'envoi de la déclaration et les règles relatives à la précision minimale des informations accompagnant la déclaration. Il prévoit, le cas échéant, les mêmes autres exceptions que celles mentionnées au III de l'article R. 554-21.\nIV. – Sous réserve du respect des dispositions de l'article R. 554-23 en cas d'incertitude sur la localisation géographique d'au moins un des ouvrages souterrains et lorsqu'il n'est matériellement pas possible d'attendre la réponse à la déclaration de projet de travaux pour émettre l'ordre d'engagement des travaux auprès de l'exécutant, la déclaration de projet de travaux et la déclaration d'intention de commencement de travaux relatives à un même projet peuvent être effectuées conjointement par le responsable de projet et l'exécutant des travaux, et à partir d'un document unique. C'est notamment le cas lorsque le responsable du projet est également exécutant des travaux ou pour les opérations unitaires dont l'emprise géographique est très limitée et dont le temps de réalisation est très court, définies par arrêté du ministre chargé de la sécurité des réseaux de transport et de distribution.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 122-3",
+  "code": "Code de la construction et de l’habitation",
+  "id": "LEGIARTI000054142549",
+  "depuis": "2026-05-28",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054142549/2026-05-28",
+  "texte": "Les travaux qui conduisent à la création, l'aménagement ou la modification d'un établissement recevant du public ne peuvent être exécutés qu'après autorisation délivrée par l'autorité administrative, qui vérifie leur conformité aux règles d'accessibilité prévues à l'article L. 161-1 et, lorsque l'effectif du public et la nature de l'établissement le justifient, leur conformité aux règles de sécurité contre l'incendie prévues aux articles L. 141-2 et L. 143-2.\nPar dérogation au premier alinéa du présent article, l'autorisation de travaux est remplacée par une déclaration de conformité des travaux aux règles d'accessibilité et de sécurité contre l'incendie qui y sont mentionnées pour les établissements de moins de 300 mètres carrés disposant d'un système d'extinction adapté au risque d'incendie ou situés dans une gare, lorsqu'ils conservent la même activité. Cette déclaration, certifiée par un tiers présentant des garanties de compétence et d'indépendance, est adressée avant le début des travaux à l'autorité administrative, qui peut s'y opposer. Les conditions d'application du présent alinéa sont précisées par décret en Conseil d'Etat.\nLa vérification de la conformité aux règles prévues à l'article L. 161-1 n'est pas exigée lorsque les travaux n'ont pas d'incidence sur l'accessibilité du cadre bâti. Il en va de même pour la vérification de la conformité aux règles prévues aux articles L. 141-2 et L. 143-2 lorsque les travaux n'ont pas d'incidence sur le niveau de sécurité contre l'incendie.\nLorsque ces travaux sont soumis à permis de construire, celui-ci tient lieu de cette autorisation dès lors que sa délivrance a fait l'objet d'un accord de la même autorité administrative. Toutefois, lorsque l'aménagement intérieur d'un établissement recevant du public ou d'une partie de celui-ci n'est pas connu lors du dépôt de la demande de permis de construire, le permis de construire indique qu'une autorisation complémentaire doit être obtenue en ce qui concerne l'aménagement intérieur du bâtiment ou de la partie de bâtiment concernée avant son ouverture au public.\nLes dispositions du présent article ne sont pas applicables lorsque les travaux font perdre la qualité d'établissement recevant du public à la totalité de l'immeuble, sauf lorsque celui-ci est situé dans un quartier prioritaire de la politique de la ville au sens de l'article 5 de la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 122-16",
+  "code": "Code de la construction et de l’habitation",
+  "id": "LEGIARTI000043818451",
+  "depuis": "2021-07-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043818451/2021-07-01",
+  "texte": "Le délai d'instruction de la demande d'autorisation est de quatre mois à compter du dépôt du dossier.\nSi les dossiers joints à la demande sont incomplets, l'autorité compétente, dans le délai d'un mois à compter de la réception ou du dépôt de la demande à la mairie, adresse au demandeur une lettre recommandée avec demande d'avis de réception ou, dans le cas prévu par l'article R. 423-48 du code de l'urbanisme, un courrier électronique, indiquant, de façon exhaustive, les pièces manquantes. Si les pièces manquantes n'ont pas été transmises dans le délai fixé par l'autorité administrative ou, à défaut dans un délai d'un mois à compter de la date à laquelle la demande en a été faite au pétitionnaire, la demande d'autorisation est rejetée. Le délai d'instruction de quatre mois ne commence à courir qu'à compter de la réception de ces pièces.\nLorsque le projet fait l'objet d'une demande de permis de construire, les dispositions des articles R. 423-39 à R. 423-41 du code de l'urbanisme sont applicables. Le délai d'instruction du permis de construire ne commence à courir qu'à compter de la plus tardive des dates de réception des pièces mentionnées à l'alinéa précédent ou des pièces manquantes au dossier de demande de permis de construire, lorsque l'autorité compétente a notifié au demandeur, dans les conditions définies par l'article R. 423-38 du même code, une liste de ces pièces.\nLorsque le permis doit être délivré par un établissement public de coopération intercommunale, l'autorité compétente pour délivrer l'autorisation prévue à l'article L. 122-3 du présent code adresse au président de cet établissement copie de la lettre mentionnée au deuxième alinéa ci-dessus.",
   "nota": ""
  },
  {
@@ -1390,12 +1732,30 @@
   "nota": "Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027."
  },
  {
+  "ref": "R. 423-28",
+  "code": "Code de l’urbanisme",
+  "id": "LEGIARTI000043841115",
+  "depuis": "2021-07-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043841115/2021-07-01",
+  "texte": "Le délai d'instruction prévu par le b et le c de l'article R. * 423-23 est porté à :\na) Cinq mois lorsqu'un permis porte sur un immeuble inscrit au titre des monuments historiques et, le cas échéant, lorsqu'il y a lieu d'instruire une dérogation en application du 2° de l'article L. 152-4 du code de l'urbanisme ;\nb) Cinq mois lorsqu'un permis de construire porte sur des travaux relatifs à un établissement recevant du public et soumis à l'autorisation prévue à l'article L. 122-3 du code de la construction et de l'habitation ou sur des travaux relatifs à un immeuble de grande hauteur et soumis à l'autorisation prévue à l'article L. 122-1 du même code.",
+  "nota": ""
+ },
+ {
   "ref": "L. 241-1",
   "code": "Code des assurances",
   "id": "LEGIARTI000031010281",
   "depuis": "2015-08-08",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031010281/2015-08-08",
   "texte": "Toute personne physique ou morale, dont la responsabilité décennale peut être engagée sur le fondement de la présomption établie par les articles 1792 et suivants du code civil, doit être couverte par une assurance.\nA l'ouverture de tout chantier, elle doit justifier qu'elle a souscrit un contrat d'assurance la couvrant pour cette responsabilité. Tout candidat à l'obtention d'un marché public doit être en mesure de justifier qu'il a souscrit un contrat d'assurance le couvrant pour cette responsabilité.\nTout contrat d'assurance souscrit en vertu du présent article est, nonobstant toute stipulation contraire, réputé comporter une clause assurant le maintien de la garantie pour la durée de la responsabilité décennale pesant sur la personne assujettie à l'obligation d'assurance.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 242-1",
+  "code": "Code des assurances",
+  "id": "LEGIARTI000019265425",
+  "depuis": "2008-07-30",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019265425/2008-07-30",
+  "texte": "Toute personne physique ou morale qui, agissant en qualité de propriétaire de l'ouvrage, de vendeur ou de mandataire du propriétaire de l'ouvrage, fait réaliser des travaux de construction, doit souscrire avant l'ouverture du chantier, pour son compte ou pour celui des propriétaires successifs, une assurance garantissant, en dehors de toute recherche des responsabilités, le paiement de la totalité des travaux de réparation des dommages de la nature de ceux dont sont responsables les constructeurs au sens de l'article 1792-1, les fabricants et importateurs ou le contrôleur technique sur le fondement de l'article 1792 du code civil.\nToutefois, l'obligation prévue au premier alinéa ci-dessus ne s'applique ni aux personnes morales de droit public, ni aux personnes morales assurant la maîtrise d'ouvrage dans le cadre d'un contrat de partenariat conclu en application de l'article 1er de l'ordonnance n° 2004-559 du 17 juin 2004 sur les contrats de partenariat, ni aux personnes morales exerçant une activité dont l'importance dépasse les seuils mentionnés au dernier alinéa de l'article L. 111-6, lorsque ces personnes font réaliser pour leur compte des travaux de construction pour un usage autre que l'habitation.\nL'assureur a un délai maximal de soixante jours, courant à compter de la réception de la déclaration du sinistre, pour notifier à l'assuré sa décision quant au principe de la mise en jeu des garanties prévues au contrat.\nLorsqu'il accepte la mise en jeu des garanties prévues au contrat, l'assureur présente, dans un délai maximal de quatre-vingt-dix jours, courant à compter de la réception de la déclaration du sinistre, une offre d'indemnité, revêtant le cas échéant un caractère provisionnel et destinée au paiement des travaux de réparation des dommages. En cas d'acceptation, par l'assuré, de l'offre qui lui a été faite, le règlement de l'indemnité par l'assureur intervient dans un délai de quinze jours.\nLorsque l'assureur ne respecte pas l'un des délais prévus aux deux alinéas ci-dessus ou propose une offre d'indemnité manifestement insuffisante, l'assuré peut, après l'avoir notifié à l'assureur, engager les dépenses nécessaires à la réparation des dommages.L'indemnité versée par l'assureur est alors majorée de plein droit d'un intérêt égal au double du taux de l'intérêt légal.\nDans les cas de difficultés exceptionnelles dues à la nature ou à l'importance du sinistre, l'assureur peut, en même temps qu'il notifie son accord sur le principe de la mise en jeu de la garantie, proposer à l'assuré la fixation d'un délai supplémentaire pour l'établissement de son offre d'indemnité. La proposition doit se fonder exclusivement sur des considérations d'ordre technique et être motivée.\nLe délai supplémentaire prévu à l'alinéa qui précède est subordonné à l'acceptation expresse de l'assuré et ne peut excéder cent trente-cinq jours.\nL'assurance mentionnée au premier alinéa du présent article prend effet après l'expiration du délai de garantie de parfait achèvement visé à l'article 1792-6 du code civil. Toutefois, elle garantit le paiement des réparations nécessaires lorsque :\nAvant la réception, après mise en demeure restée infructueuse, le contrat de louage d'ouvrage conclu avec l'entrepreneur est résilié pour inexécution, par celui-ci, de ses obligations ;\nAprès la réception, après mise en demeure restée infructueuse, l'entrepreneur n'a pas exécuté ses obligations.\nToute entreprise d'assurance agréée dans les conditions fixées par l'article L. 321-1, même si elle ne gère pas les risques régis par les articles L. 241-1 et L. 241-2 ci-dessus, est habilitée à prendre en charge les risques prévus au présent article.",
   "nota": ""
  },
  {
@@ -1426,6 +1786,15 @@
   "nota": ""
  },
  {
+  "ref": "L. 342-1",
+  "code": "Code des relations entre le public et l’administration",
+  "id": "LEGIARTI000045213381",
+  "depuis": "2022-02-23",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045213381/2022-02-23",
+  "texte": "La Commission d'accès aux documents administratifs émet des avis lorsqu'elle est saisie par une personne à qui est opposé un refus de communication ou un refus de publication d'un document administratif en application du titre Ier, un refus de consultation ou de communication des documents d'archives publiques, à l'exception des documents mentionnés au c de l'article L. 211-4 du code du patrimoine et des actes et documents produits ou reçus par les assemblées parlementaires, ou une décision défavorable en matière de réutilisation d'informations publiques.\nPar dérogation au premier alinéa du présent article, lorsqu'une saisine relève d'une série de demandes ayant le même objet, adressées par le même demandeur à différentes administrations mentionnées au premier alinéa de l'article L. 300-2, la commission ne peut être saisie que d'un refus de communication opposé au demandeur et n'émet qu'un avis.\nIl appartient au demandeur d'identifier auprès de la commission au moment de la saisine l'ensemble des demandes relevant d'une même série et d'informer les administrations concernées par la série de demandes de la saisine de la commission.\nUn décret en Conseil d'Etat définit les conditions de mise en œuvre des deuxième et troisième alinéas du présent article.\nLa saisine pour avis de la commission est un préalable obligatoire à l'exercice d'un recours contentieux.",
+  "nota": ""
+ },
+ {
   "ref": "R. 311-12",
   "code": "Code des relations entre le public et l’administration",
   "id": "LEGIARTI000031370407",
@@ -1441,6 +1810,15 @@
   "depuis": "2016-01-01",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031370409/2016-01-01",
   "texte": "Le délai au terme duquel intervient la décision mentionnée à l'article R. * 311-12 est d'un mois à compter de la réception de la demande par l'administration compétente.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 343-1",
+  "code": "Code des relations entre le public et l’administration",
+  "id": "LEGIARTI000031370507",
+  "depuis": "2016-01-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031370507/2016-01-01",
+  "texte": "L'intéressé dispose d'un délai de deux mois à compter de la notification du refus ou de l'expiration du délai prévu à l'article R. 311-13 pour saisir la Commission d'accès aux documents administratifs.\nLa commission est saisie par lettre, télécopie ou voie électronique. La saisine précise son objet et, le cas échéant, les dispositions sur lesquelles elle se fonde. Elle indique, lorsque le demandeur est une personne physique, ses nom, prénoms et domicile et, lorsqu'il s'agit d'une personne morale, sa forme, sa dénomination, son siège social et les nom et prénoms de la personne ayant qualité pour la représenter. Elle est accompagnée d'une copie, selon le cas, de la décision de refus ou de la demande restée sans réponse. La commission enregistre la demande lorsque celle-ci comporte l'ensemble de ces éléments après avoir, le cas échéant, invité le demandeur à la compléter. Elle en accuse alors réception sans délai.\nLa commission transmet les demandes d'avis à l'administration mise en cause.",
   "nota": ""
  },
  {
@@ -1570,6 +1948,15 @@
   "nota": "Conformément à l'article 2 du décret n° 2019-1375 du 17 décembre 2019, les dispositions de l'article D. 2131-5-1 du code général des collectivités territoriales qui en résultent sont applicables aux marchés pour lesquels une consultation est engagée ou un avis d'appel à la concurrence envoyé à la publication, postérieurement à la date d'entrée en vigueur du décret précité."
  },
  {
+  "ref": "L. 1612-1",
+  "code": "Code général des collectivités territoriales",
+  "id": "LEGIARTI000051731740",
+  "depuis": "2026-01-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051731740/2026-01-01",
+  "texte": "Dans le cas où le budget d'une collectivité territoriale n'a pas été adopté avant le 1er janvier de l'exercice auquel il s'applique, l'exécutif de la collectivité territoriale est en droit, jusqu'à l'adoption de ce budget, de mettre en recouvrement les recettes et d'engager, de liquider et de mandater les dépenses de la section de fonctionnement dans la limite de celles inscrites au budget de l'année précédente.\nIl est en droit de mandater les dépenses afférentes au remboursement en capital des annuités de la dette venant à échéance avant le vote du budget.\nEn outre, jusqu'à l'adoption du budget ou jusqu'au 15 avril, en l'absence d'adoption du budget avant cette date, l'exécutif de la collectivité territoriale peut, sur autorisation de l'organe délibérant, engager, liquider et mandater les dépenses d'investissement, dans la limite du quart des crédits ouverts au budget de l'exercice précédent, non compris les crédits afférents au remboursement de la dette.\nL'autorisation mentionnée à l'alinéa ci-dessus précise le montant et l'affectation des crédits.\nLorsque la section d'investissement ou la section de fonctionnement du budget comporte soit des autorisations de programme et des crédits de paiement, soit des autorisations d'engagement et des crédits de paiement, le maire ou le président de l'assemblée délibérante peut, jusqu'à l'adoption du budget ou jusqu'à son règlement s'il n'est pas adopté, liquider et mandater les dépenses d'investissement et les dépenses de fonctionnement correspondant aux autorisations ouvertes au cours des exercices antérieurs, dans la limite d'un montant de crédits de paiement par chapitre égal au tiers des autorisations ouvertes au cours de l'exercice précédent.\nLes crédits correspondants, visés aux alinéas ci-dessus, sont inscrits au budget lors de son adoption. Le comptable est en droit de payer les mandats et recouvrer les titres de recettes émis dans les conditions ci-dessus.",
+  "nota": "Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026."
+ },
+ {
   "ref": "L. 2121-10",
   "code": "Code général des collectivités territoriales",
   "id": "LEGIARTI000041410274",
@@ -1639,6 +2026,15 @@
   "depuis": "2004-08-17",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006389965/2004-08-17",
   "texte": "Les décisions prises par le maire en vertu de l'article L. 2122-22 sont soumises aux mêmes règles que celles qui sont applicables aux délibérations des conseils municipaux portant sur les mêmes objets.\nSauf disposition contraire dans la délibération portant délégation, les décisions prises en application de celle-ci peuvent être signées par un adjoint ou un conseiller municipal agissant par délégation du maire dans les conditions fixées à l'article L. 2122-18. Sauf disposition contraire dans la délibération, les décisions relatives aux matières ayant fait l'objet de la délégation sont prises, en cas d'empêchement du maire, par le conseil municipal.\nLe maire doit rendre compte à chacune des réunions obligatoires du conseil municipal.\nLe conseil municipal peut toujours mettre fin à la délégation.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 2122-26",
+  "code": "Code général des collectivités territoriales",
+  "id": "LEGIARTI000006389969",
+  "depuis": "1996-02-24",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006389969/1996-02-24",
+  "texte": "Dans le cas où les intérêts du maire se trouvent en opposition avec ceux de la commune, le conseil municipal désigne un autre de ses membres pour représenter la commune, soit en justice, soit dans les contrats.",
   "nota": ""
  },
  {
@@ -1741,6 +2137,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2334-24",
+  "code": "Code général des collectivités territoriales",
+  "id": "LEGIARTI000037109693",
+  "depuis": "2018-10-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037109693/2018-10-01",
+  "texte": "I. - Aucune subvention ne peut être accordée si l'opération a connu un commencement d'exécution avant la date de réception de la demande de subvention à l'autorité compétente. Le commencement d'exécution de l'opération est constitué par le premier acte juridique passé pour la réalisation de l'opération ou, dans le cas de travaux effectués en régie, par la constitution d'approvisionnements ou le début d'exécution des travaux. Les études ou l'acquisition de terrains, nécessaires à la réalisation de l'opération et réalisées préalablement, ne constituent pas un commencement d'exécution. Elles peuvent être prises en compte dans l'assiette de la subvention.\nII. - Par dérogation aux dispositions du I, le préfet peut notifier à la collectivité que le commencement d'exécution de l'opération avant la date de réception de la demande de subvention n'entraîne pas un rejet d'office de la demande de subvention.\nIII. - Le demandeur informe le préfet du commencement d'exécution de l'opération.",
+  "nota": ""
+ },
+ {
   "ref": "432-12",
   "code": "Code pénal",
   "id": "LEGIARTI000053152943",
@@ -1831,6 +2236,15 @@
   "nota": ""
  },
  {
+  "ref": "Loi n° 2021-1109, art. 1",
+  "code": "LOI n°2021-1109 du 24 août 2021",
+  "id": "LEGIARTI000043968705",
+  "depuis": "2021-08-26",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043968705/2021-08-26",
+  "texte": "I. - Lorsque la loi ou le règlement confie directement l'exécution d'un service public à un organisme de droit public ou de droit privé, celui-ci est tenu d'assurer l'égalité des usagers devant le service public et de veiller au respect des principes de laïcité et de neutralité du service public. Il prend les mesures nécessaires à cet effet et, en particulier, il veille à ce que ses salariés ou les personnes sur lesquelles il exerce une autorité hiérarchique ou un pouvoir de direction, lorsqu'ils participent à l'exécution du service public, s'abstiennent notamment de manifester leurs opinions politiques ou religieuses, traitent de façon égale toutes les personnes et respectent leur liberté de conscience et leur dignité.\nCet organisme veille également à ce que toute autre personne à laquelle il confie, en tout ou partie, l'exécution du service public s'assure du respect de ces obligations.\nLes organismes mentionnés à l'article L. 411-2 du code de la construction et de l'habitation et les sociétés d'économie mixte de construction et de gestion de logements sociaux agréées dans les conditions prévues à l'article L. 481-1 du même code, lorsqu'ils participent à l'exécution du service public, ainsi que les entreprises ferroviaires, lorsqu'elles assurent des services librement organisés de transport ferroviaire de voyageurs mentionnés à l'article L. 2121-12 du code des transports, à l'exception des services de transport international de voyageurs, sont soumis aux obligations mentionnées au premier alinéa du présent I.\nLes dispositions réglementaires applicables aux organismes mentionnés au présent I précisent les modalités de contrôle et de sanction des obligations mentionnées au présent I.\nII. - Lorsqu'un contrat de la commande publique, au sens de l'article L. 2 du code de la commande publique, a pour objet, en tout ou partie, l'exécution d'un service public, son titulaire est tenu d'assurer l'égalité des usagers devant le service public et de veiller au respect des principes de laïcité et de neutralité du service public. Il prend les mesures nécessaires à cet effet et, en particulier, il veille à ce que ses salariés ou les personnes sur lesquelles il exerce une autorité hiérarchique ou un pouvoir de direction, lorsqu'ils participent à l'exécution du service public, s'abstiennent notamment de manifester leurs opinions politiques ou religieuses, traitent de façon égale toutes les personnes et respectent leur liberté de conscience et leur dignité.\nLe titulaire du contrat veille également à ce que toute autre personne à laquelle il confie pour partie l'exécution du service public s'assure du respect de ces obligations. Il est tenu de communiquer à l'acheteur chacun des contrats de sous-traitance ou de sous-concession ayant pour effet de faire participer le sous-traitant ou le sous-concessionnaire à l'exécution de la mission de service public.\nLes clauses du contrat rappellent ces obligations et précisent les modalités de contrôle et de sanction du cocontractant lorsque celui-ci n'a pas pris les mesures adaptées pour les mettre en œuvre et faire cesser les manquements constatés.\nIII. - Le dernier alinéa du II s'applique aux contrats de la commande publique pour lesquels une consultation est engagée ou un avis de publicité est envoyé à la publication à compter de la publication de la présente loi.\nLes contrats pour lesquels une consultation ou un avis de publicité est en cours à la date de publication de la présente loi et les contrats en cours à cette même date sont modifiés, en tant que de besoin, pour se conformer aux obligations mentionnées au dernier alinéa du II dans un délai d'un an à compter de cette date ; toutefois, cette obligation de mise en conformité ne s'applique pas à ceux de ces contrats dont le terme intervient au cours des dix-huit mois suivant la publication de la présente loi.",
+  "nota": ""
+ },
+ {
   "ref": "Loi n° 2026-403, art. 13",
   "code": "LOI n°2026-403 du 26 mai 2026",
   "id": "LEGIARTI000054133232",
@@ -1855,210 +2269,381 @@
   "decision": "Conseil d’État, 19 octobre 2026, n° 513188",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055002187",
   "dit": "Les seuils sont valides, mais les grands principes s’appliquent quand même",
-  "regle": "RG-14"
+  "regle": "RG-14",
+  "extraits": [
+   "Les acheteurs qui peuvent conclure un marché public sans publicité ni mise en concurrence préalables en vertu des dispositions de l’article R. 2122-8 du code de la commande publique doivent néanmoins respecter les principes énoncés à l’article L. 3 du code de la commande publique selon des modalités qu’ils déterminent, sous le contrôle du juge, en fonction de la nature et du montant du marché en cause. Ils doivent en particulier veiller à choisir une offre pertinente, à faire une bonne utilisation des deniers publics et à ne pas contracter systématiquement avec un même opérateur économique lorsqu’il existe une pluralité d’offres susceptibles de répondre au besoin"
+  ]
  },
  {
   "sujet": "Demande de plusieurs devis",
   "decision": "Conseil d’État, 17 avril 2026, n° 503412",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053910851",
   "dit": "Demander des devis ne déclenche pas la procédure adaptée, sauf si la commune écrit qu’elle s’y soumet",
-  "regle": "RG-03"
+  "regle": "RG-03",
+  "extraits": [
+   "la circonstance que celui-ci ait, avant de le conclure, fait le choix de procéder à une certaine forme de publicité ou d'avoir recours à une mise en concurrence",
+   "L'application de ces procédures ne saurait en effet, dans un tel cas, que résulter de ce que l'acheteur y a expressément fait référence dans le règlement de la consultation, en indiquant s'y soumettre."
+  ]
  },
  {
   "sujet": "Deux propositions comparées",
   "decision": "Tribunal administratif de Dijon, 2 octobre 2025, n° 2400004",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA21/DTA_2400004_20251002",
   "dit": "La commune gagne : deux entreprises comparées, offre pertinente, budget maîtrisé",
-  "regle": "RG-14"
+  "regle": "RG-14",
+  "extraits": [
+   "la commune de Charnay-lès-Mâcon a mis en concurrence deux sociétés pour le projet, que l’offre de la société Auduc Marot est pertinente et qu’au vu de l’enveloppe financière des deux projets concurrents, la collectivité a fait une bonne utilisation des deniers publics"
+  ]
  },
  {
   "sujet": "Devis signé",
   "decision": "Tribunal administratif de Clermont-Ferrand, 17 novembre 2026, n° 2301083",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA63/DTA_2301083_20261117",
   "dit": "Un devis approuvé est un contrat. L’annuler coûte à la commune la marge perdue par l’entreprise",
-  "regle": "RG-22"
+  "regle": "RG-22",
+  "extraits": [
+   "Ce courrier se clôturait par l’information selon laquelle, en vertu de l’article L. 2195-3 du code de la commande publique et du 5° de l’article L. 6 du même code, l’acheteur a la possibilité de résilier le marché pour un motif d’intérêt général",
+   "Il y a lieu, dans ces conditions, d’indemniser la société requérante de l’intégralité du préjudice qu’elle a subi, tiré du manque à gagner du fait de la résiliation du marché en litige, en lui allouant la somme de 2 750 euros"
+  ]
  },
  {
   "sujet": "Devis accepté par courriel",
   "decision": "Tribunal administratif de Toulouse, 27 novembre 2025, n° 2300884",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA31/DTA_2300884_20251127",
   "dit": "Un simple courriel d’acceptation suffit à former le marché",
-  "regle": "RG-22"
+  "regle": "RG-22",
+  "extraits": [
+   "Par un courriel du 16 janvier 2019, ce commandant a accepté le devis, a indiqué à la société qu’il lui transmettrait dès réception la réquisition préfectorale et lui a demandé d’établir la facturation à l’ordre de la préfecture du Lot.",
+   "Dans ces conditions, la société requérante et le préfet du Lot doivent être regardés comme ayant conclu, antérieurement à l’arrêté du 17 janvier 2019, un marché public de services pour un montant de 8 960,16 euros TTC."
+  ]
  },
  {
   "sujet": "Marque déguisée",
   "decision": "Conseil d’État, 11 septembre 2006, n° 257545",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008218612",
-  "dit": "Une commune perd pour avoir recopié la fiche d’un fabricant de pavés en effaçant son nom",
-  "regle": "RG-15"
+  "dit": "Attribution annulée : la commune avait recopié le catalogue d’un fabricant de pavés en effaçant son nom",
+  "regle": "RG-15",
+  "extraits": [
+   "dès lors que ces spécifications propres à une marque de pavés ne sont pas justifiées par l'objet du contrat, la cour n'a commis aucune erreur de droit en jugeant que la commune, en reprenant au titre des exigences posées par le règlement de la consultation les normes et caractéristiques de cette marque, a porté atteinte au principe d'égalité entre les candidats",
+   "une annexe dont il n'est pas contesté qu'elle est la copie d'une page du catalogue des produits Quartzo dont la commune a fait disparaître le nom"
+  ]
  },
  {
   "sujet": "Exigence qui avantage une entreprise",
   "decision": "Conseil d’État, 16 juin 2026, n° 513564",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054280090",
   "dit": "L’exigence doit être nécessaire à la bonne exécution (affaire de concession)",
-  "regle": "RG-15"
+  "regle": "RG-15",
+  "extraits": [
+   "elle ne saurait, sans porter atteinte au principe d'égalité entre les candidats à l'attribution d'un contrat de la commande publique, fixer des exigences susceptibles d'avantager ou de désavantager certains candidats qui ne seraient pas nécessaires à la bonne exécution du contrat"
+  ]
  },
  {
   "sujet": "Entreprise locale",
   "decision": "Conseil d’État, 14 janvier 1998, n° 168688",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000007949527",
   "dit": "Être déjà implanté sur place ne peut pas être une condition ; s’engager à créer une antenne peut suffire",
-  "regle": "RG-16"
+  "regle": "RG-16",
+  "extraits": [
+   "n'aurait pu légalement faire de l'existence d'une implantation préalable dans le département une condition à l'obtention du marché",
+   "l'obligation, justifiée en l'espèce par l'objet du marché, de posséder une \"antenne\" locale pouvait être satisfaite au regard des critères qu'il avait établis, par l'engagement pris par l'entreprise candidate de créer une telle \"antenne\" si le marché lui était attribué"
+  ]
  },
  {
   "sujet": "Critères annoncés",
   "decision": "Conseil d’État, 30 janvier 2009, n° 290236",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000020212987",
   "dit": "Les critères et leur mise en œuvre sont connus dès le départ, selon le montant",
-  "regle": "RG-17"
+  "regle": "RG-17",
+  "extraits": [
+   "l'information appropriée des candidats sur les critères d'attribution d'un marché public est nécessaire, dès l'engagement de la procédure d'attribution du marché, dans l'avis d'appel public à concurrence ou le cahier des charges tenu à la disposition des candidats"
+  ]
  },
  {
   "sujet": "Sous-critères",
   "decision": "Conseil d’État, 18 juin 2010, n° 337377",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000022364688",
   "dit": "Un sous-critère qui pèse sur les offres est annoncé avec son poids (procédure formalisée)",
-  "regle": "RG-17"
+  "regle": "RG-17",
+  "extraits": [
+   "il doit porter à la connaissance des candidats la pondération ou la hiérarchisation de ces sous-critères dès lors que, eu égard à leur nature et à l'importance de cette pondération ou hiérarchisation, ils sont susceptibles d'exercer une influence sur la présentation des offres par les candidats ainsi que sur leur sélection et doivent en conséquence être eux-mêmes regardés comme des critères de sélection"
+  ]
  },
  {
   "sujet": "Expérience",
   "decision": "Conseil d’État, 2 août 2011, n° 348254",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000024448442",
   "dit": "Critère possible en procédure adaptée, si l’achat l’exige et sans discriminer",
-  "regle": "RG-17"
+  "regle": "RG-17",
+  "extraits": [
+   "un critère reposant sur l'expérience des candidats, et donc sur leurs références portant sur l'exécution d'autres marchés, lorsque sa prise en compte est rendue objectivement nécessaire par l'objet du marché et la nature des prestations à réaliser et n'a pas d'effet discriminatoire"
+  ]
  },
  {
   "sujet": "Critère social",
   "decision": "Conseil d’État, 25 mai 2018, n° 417580",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000036945776",
   "dit": "Un critère social porte sur le marché, pas sur la politique générale de l’entreprise",
-  "regle": "RG-05"
+  "regle": "RG-05",
+  "extraits": [
+   "ces dispositions n'ont, en revanche, ni pour objet ni pour effet de permettre l'utilisation d'un critère relatif à la politique générale de l'entreprise en matière sociale, apprécié au regard de l'ensemble de son activité et indistinctement applicable à l'ensemble des marchés de l'acheteur, indépendamment de l'objet ou des conditions d'exécution propres au marché en cause"
+  ]
  },
  {
   "sujet": "Délai et cohérence des pièces",
   "decision": "Conseil d’État, 5 août 2009, n° 307117",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000020964237",
   "dit": "Procédure annulée : délai de réponse trop court et durées contradictoires entre les pièces",
-  "regle": "RG-21"
+  "regle": "RG-21",
+  "extraits": [
+   "pour juger insuffisant le délai laissé aux candidats pour présenter une offre",
+   "les documents de la consultation recelaient des contradictions ne permettant pas aux candidats de connaître avec précision la durée d'exécution du marché"
+  ]
  },
  {
   "sujet": "Note de prix",
   "decision": "Conseil d’État, 3 novembre 2014, n° 373362",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000029691320",
   "dit": "Une formule qui écrase les écarts de prix est irrégulière",
-  "regle": "RG-18"
+  "regle": "RG-18",
+  "extraits": [
+   "une telle méthode de notation avait pour effet de neutraliser les écarts entre les prix de sorte que les offres ne pouvaient être différenciées qu'au regard des autres critères de sélection et qu'elle était ainsi susceptible de conduire à ce que l'offre économiquement la plus avantageuse ne soit pas choisie"
+  ]
  },
  {
   "sujet": "Note fixée par le candidat",
   "decision": "Conseil d’État, 22 novembre 2019, n° 418460",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000039417333",
-  "dit": "L’acheteur doit pouvoir vérifier chaque note",
-  "regle": "RG-10"
+  "dit": "Une note que l’entreprise se donne elle-même doit pouvoir être vérifiée par l’acheteur",
+  "regle": "RG-10",
+  "extraits": [
+   "Une méthode de notation des offres par laquelle le pouvoir adjudicateur laisse aux candidats le soin de fixer, pour l'un des critères ou sous-critères, la note qu'ils estiment devoir leur être attribuée est, par elle-même, de nature à priver de portée utile le critère ou sous-critère en cause si cette note ne peut donner lieu à vérification au stade de l'analyse des offres, quand bien même les documents de la consultation prévoiraient que le candidat attributaire qui ne respecterait pas, lors de l'exécution du marché, les engagements que cette note entend traduire pourrait, de ce fait, se voir infliger des pénalités."
+  ]
  },
  {
   "sujet": "Offre incomplète",
   "decision": "Conseil d’État, 3 juillet 2025, n° 501774",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000051847479",
   "dit": "Une pièce exigée et absente rend l’offre irrégulière ; une information seulement utile à la note, non",
-  "regle": "RG-20"
+  "regle": "RG-20",
+  "extraits": [
+   "Cette obligation ne fait pas obstacle à ce que ces documents prévoient en outre la communication, par les soumissionnaires, d'éléments d'information qui, sans être nécessaires pour la définition ou l'appréciation des offres et sans que leur communication doive donc être prescrite à peine d'irrégularité de l'offre, sont utiles au pouvoir adjudicateur pour lui permettre d'apprécier la valeur des offres au regard d'un critère ou d'un sous-critère et précisent qu'en l'absence de ces informations, l'offre sera notée zéro au regard du critère ou du sous-critère en cause."
+  ]
  },
  {
   "sujet": "Prix trop bas",
   "decision": "Conseil d’État, 29 mai 2013, n° 366606",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000027479457",
   "dit": "On demande d’abord des explications ; un simple écart avec les autres ne suffit pas",
-  "regle": "RG-19"
+  "regle": "RG-19",
+  "extraits": [
+   "il incombe au pouvoir adjudicateur qui constate qu'une offre paraît anormalement basse de solliciter auprès de son auteur toutes précisions et justifications de nature à expliquer le prix proposé",
+   "en se fondant ainsi, pour estimer que l'offre de l'attributaire était anormalement basse, sur le seul écart de prix avec l'offre concurrente, sans rechercher si le prix en cause était en lui-même manifestement sous-évalué et, ainsi, susceptible de compromettre la bonne exécution du marché, le juge des référés a commis une erreur de droit"
+  ]
  },
  {
   "sujet": "Négociation",
   "decision": "Conseil d’État, 30 novembre 2011, n° 353121",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000024911131",
   "dit": "Possible en procédure adaptée, à égalité entre les candidats",
-  "regle": "RG-17"
+  "regle": "RG-17",
+  "extraits": [
+   "peut librement choisir les candidats avec lesquels il souhaite négocier et peut en conséquence, dans le respect du principe d'égalité de traitement entre les candidats, admettre à la négociation les candidats ayant remis des offres inappropriées, irrégulières ou inacceptables et ne pas les éliminer d'emblée"
+  ]
  },
  {
   "sujet": "Conflit d’intérêts",
   "decision": "Conseil d’État, 14 octobre 2015, n° 390968",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000031315648",
   "dit": "Un lien récent avec l’attributaire suffit à faire douter de l’impartialité",
-  "regle": "RG-23"
+  "regle": "RG-23",
+  "extraits": [
+   "le caractère encore très récent de leur collaboration, à un haut niveau de responsabilité, pouvait légitimement faire naître un doute sur la persistance de tels intérêts et par voie de conséquence sur l'impartialité de la procédure suivie par la région Nord-Pas-de-Calais"
+  ]
  },
  {
   "sujet": "Secret des prix",
   "decision": "Conseil d’État, 30 mars 2016, n° 375529",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000032346668",
   "dit": "Le prix global est en principe communicable, le bordereau de prix unitaires non",
-  "regle": "RG-25"
+  "regle": "RG-25",
+  "extraits": [
+   "l'acte d'engagement, le prix global de l'offre et les prestations proposées par l'entreprise attributaire sont en principe communicables, le bordereau unitaire de prix de l'entreprise attributaire, en ce qu'il reflète la stratégie commerciale de l'entreprise opérant dans un secteur d'activité et qu'il est susceptible, ainsi, de porter atteinte au secret commercial, n'est quant à lui, en principe, pas communicable"
+  ]
  },
  {
   "sujet": "Recours et signature",
   "decision": "Conseil d’État, 8 décembre 2026, n° 515874",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055232691",
   "dit": "Une commune paie 10 000 € de pénalité pour avoir signé pendant un recours, après avoir mal indiqué le tribunal",
-  "regle": "RG-26"
+  "regle": "RG-26",
+  "extraits": [
+   "lorsque le contrat a été signé en méconnaissance de l’obligation de suspension prévue à l’article L. 551-4 du même code, le juge du référé contractuel est tenu soit de priver d’effets le contrat en l’annulant ou en le résiliant, soit de prononcer une sanction de substitution consistant en une pénalité financière ou une réduction de sa durée",
+   "il y a lieu d’infliger à la commune de Petit-Canal une pénalité financière de 10 000 euros",
+   "l’erreur de ces sociétés sur la juridiction compétente résultait d’indications erronées données par le mandataire du pouvoir adjudicateur sur les voies de recours",
+   "Cette interdiction de signer s’impose au pouvoir adjudicateur dès lors qu’il a été informé de cette saisine."
+  ]
  },
  {
   "sujet": "Pénalités de retard",
   "decision": "Conseil d’État, 19 juillet 2017, n° 392707",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000035245504",
   "dit": "Elles s’appliquent même sans préjudice ; le juge peut réduire celles qui sont manifestement excessives",
-  "regle": "RG-04"
+  "regle": "RG-04",
+  "extraits": [
+   "elles sont applicables au seul motif qu'un retard dans l'exécution du marché est constaté et alors même que le pouvoir adjudicateur n'aurait subi aucun préjudice",
+   "il peut, à titre exceptionnel, saisi de conclusions en ce sens par une partie, modérer ou augmenter les pénalités de retard résultant du contrat si elles atteignent un montant manifestement excessif ou dérisoire, eu égard au montant du marché et compte tenu de l'ampleur du retard constaté dans l'exécution des prestations"
+  ]
  },
  {
   "sujet": "Offre dénaturée",
   "decision": "Tribunal administratif de Melun, 27 novembre 2026, n° 2618286",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA77/DTA_2618286_20261127",
   "dit": "Le juge vérifie que l’acheteur n’a pas manifestement altéré le contenu d’une offre",
-  "regle": "RG-24"
+  "regle": "RG-24",
+  "extraits": [
+   "de vérifier que le pouvoir adjudicateur n'a pas dénaturé le contenu d'une offre en en méconnaissant ou en en altérant manifestement les termes"
+  ]
  },
  {
   "sujet": "Ce que dit la délibération",
   "decision": "Conseil d’État, 13 octobre 2004, n° 254007",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008176734",
   "dit": "Sans délégation, le conseil autorise le maire à signer en indiquant l’objet précis, le montant exact et l’entreprise",
-  "regle": "RG-52"
+  "regle": "RG-52",
+  "extraits": [
+   "le conseil municipal doit, sauf à méconnaître l'étendue de sa compétence, se prononcer sur tous les éléments essentiels du contrat à intervenir, au nombre desquels figurent notamment l'objet précis de celui-ci, tel qu'il ressort des pièces constitutives du marché, mais aussi son montant exact et l'identité de son attributaire"
+  ]
  },
  {
   "sujet": "Contrat déjà signé",
   "decision": "Conseil d’État, 4 avril 2014, n° 358994",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000028823786",
-  "dit": "Un tiers lésé peut contester un contrat signé pendant deux mois après sa publicité",
-  "regle": "RG-45"
+  "dit": "Un tiers lésé peut contester le contrat pendant deux mois après sa publicité. La délibération qui autorise à signer ne s’attaque pas séparément",
+  "regle": "RG-45",
+  "extraits": [
+   "ce recours doit être exercé, y compris si le contrat contesté est relatif à des travaux publics, dans un délai de deux mois à compter de l'accomplissement des mesures de publicité appropriées, notamment au moyen d'un avis mentionnant à la fois la conclusion du contrat et les modalités de sa consultation dans le respect des secrets protégés par la loi",
+   "la légalité du choix du cocontractant, de la délibération autorisant la conclusion du contrat et de la décision de le signer, ne peut être contestée qu'à l'occasion du recours ainsi défini"
+  ]
  },
  {
   "sujet": "Travaux en plus",
   "decision": "Cour administrative d’appel de Nancy, 16 juin 2020, n° 18NC02300",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000042013639",
-  "dit": "L’entreprise a droit au paiement des travaux en plus indispensables à la réalisation de l’ouvrage dans les règles de l’art",
-  "regle": "RG-48"
+  "dit": "Les travaux en plus indispensables sont dus. Ici, l’entreprise perd : ils étaient déjà compris dans son prix forfaitaire",
+  "regle": "RG-48",
+  "extraits": [
+   "L'entrepreneur a le droit d'être indemnisé du coût des travaux supplémentaires indispensables à la réalisation d'un ouvrage dans les règles de l'art.",
+   "la société CIM ne peut être regardée comme ayant réalisé des travaux supplémentaires, non prévus par les stipulations contractuelles"
+  ]
  },
  {
   "sujet": "Réception sans réserve",
   "decision": "Conseil d’État, 25 juin 2004, n° 221563",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008159028",
   "dit": "Une commune perd la garantie décennale : les défauts étaient connus avant la réception sans réserve",
-  "regle": "RG-47"
+  "regle": "RG-47",
+  "extraits": [
+   "devaient être regardés comme apparents à cette date",
+   "n'a, par suite, pas commis d'erreur de droit en déduisant de ces constatations que les conclusions de la COMMUNE DE GAP tendant à la condamnation des sociétés Festa père et fils et Ghebbano, de l'architecte Bernard Albert et de la société Socotec sur le fondement des principes dont s'inspirent les articles 1792 et 2270 du code civil ne pouvaient qu'être rejetées"
+  ]
  },
  {
   "sujet": "Hausse des prix",
   "decision": "Cour administrative d’appel de Paris, 6 novembre 2026, n° 24PA02603",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055070048",
   "dit": "Des surcoûts de 1,5 à 5,5 % du marché ne bouleversent pas le contrat : pas d’indemnité",
-  "regle": "RG-45"
+  "regle": "RG-45",
+  "extraits": [
+   "est évalué par elle-même à 3,82% du montant TTC du marché n° 20 13 009, à 2,53 % du montant TTC du marché n°20 13 011, à 5,48% du montant TTC du marché n°21 13 012 et à 1,49% du montant TTC du marché n° 19 13 017. Ces dépenses ne peuvent dès lors être regardées comme ayant bouleversé l’économie générale de ces marchés"
+  ]
  },
  {
   "sujet": "Résiliation pour faute",
   "decision": "Tribunal administratif d’Amiens, 27 septembre 2024, n° 2104246",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA80/DTA_2104246_20240927",
   "dit": "La collectivité gagne : mises en demeure répétées, observations reçues, plus de quinze jours laissés",
-  "regle": "RG-45"
+  "regle": "RG-45",
+  "extraits": [
+   "La décision de résiliation a été notifiée le 27 octobre 2021, soit plus de quinze jours après les mises en demeure",
+   "la société SBE a formulé ses observations"
+  ]
  },
  {
   "sujet": "Travaux en plus sans ordre écrit",
   "decision": "Tribunal administratif de Dijon, 29 juin 2023, n° 2002324",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA21/DTA_2002324_20230629",
-  "dit": "Une commune paie 17 900 € HT de travaux en plus, faits sans ordre écrit mais indispensables",
-  "regle": "RG-48"
+  "dit": "Une commune paie 17 900 € HT de travaux en plus, faits sans ordre de service mais indispensables",
+  "regle": "RG-48",
+  "extraits": [
+   "ne font pas obstacle à l'indemnisation de travaux supplémentaires réalisés sans ordre de service du maître d'ouvrage, mais indispensables à la réalisation de l'ouvrage dans les règles de l'art",
+   "elle a droit à la somme de 17 900 euros HT"
+  ]
+ },
+ {
+  "sujet": "Signature trop rapide",
+  "decision": "Conseil d’État, 10 novembre 2010, n° 314449",
+  "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000023038921",
+  "dit": "Signer avant d’avoir transmis la délibération à la préfecture est une irrégularité, même si elle ne fait pas toujours tomber le contrat",
+  "regle": "RG-52",
+  "extraits": [
+   "l'absence de transmission de la délibération du comité syndical autorisant le président du syndicat intercommunal à signer un contrat avant la date à laquelle le président procède à sa signature constitue un vice affectant les conditions dans lesquelles les parties ont donné leur consentement",
+   "ce seul vice ne saurait être regardé comme d'une gravité telle que le juge doive écarter le contrat et que le litige qui oppose les parties ne doive pas être tranché sur le terrain contractuel"
+  ]
+ },
+ {
+  "sujet": "Première année après les travaux",
+  "decision": "Cour administrative d’appel de Marseille, 13 juillet 2015, n° 12MA04748",
+  "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000031147504",
+  "dit": "La garantie d’un an s’applique même si le contrat n’en parle pas",
+  "regle": "RG-49",
+  "extraits": [
+   "la garantie de parfait achèvement comprend tant la reprise des désordres ayant fait l'objet de réserves dans le procès-verbal de réception que la réfection de ceux qui apparaissent et sont signalés dans l'année suivant la date de réception ; que les premiers juges ont considéré, à tort, que la commune d'Alaigne devait produire un document contractuel se référant à la garantie de parfait achèvement pour pouvoir l'invoquer"
+  ]
+ },
+ {
+  "sujet": "Hausse des prix",
+  "decision": "Conseil d’État (avis), 15 septembre 2022, n° 405540",
+  "lien": "https://www.conseil-etat.fr/plugin?plugin=Service.downloadFilePagePlugin&Index=Consilia_Web&Id=/Consilia_Web/CW/%7C103906",
+  "dit": "L’entreprise n’a pas droit à une hausse. Les parties peuvent changer le prix seul, dans les cas prévus par le code",
+  "regle": "RG-45",
+  "extraits": [
+   "en principe les prix prévus et les autres clauses financières lient les parties, ce dont il se déduit que le cocontractant de l’administration n’a pas de droit à leur modification",
+   "il ne résulte pas des dispositions du code de la commande publique citées aux points 1 et 2 que les modifications des marchés et des concessions qu’elles autorisent et encadrent ne peuvent porter que sur les caractéristiques ou les conditions d’exécution des prestations initialement convenues, et non sur les clauses financières"
+  ]
+ },
+ {
+  "sujet": "Exécution",
+  "decision": "Conseil d’État, 12 avril 2023, n° 461576",
+  "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000047439235",
+  "dit": "Après une mise en demeure restée sans effet, l’acheteur peut faire exécuter par une autre entreprise, aux frais de la première, même si le contrat n’en dit rien",
+  "regle": "RG-45",
+  "extraits": [
+   "l'acheteur public qui a vainement mis en demeure son cocontractant d'exécuter les prestations qu'il s'est engagé à réaliser conformément aux stipulations du contrat, dispose de la faculté de faire exécuter celles-ci, aux frais et risques de son cocontractant, par une entreprise tierce",
+   "est possible même en l'absence de toute stipulation du contrat le prévoyant expressément"
+  ]
+ },
+ {
+  "sujet": "Recours",
+  "decision": "Conseil d’État, 19 juillet 2023, n° 465308",
+  "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000047865657",
+  "dit": "Le délai de deux mois pour contester un contrat ne part que d’un avis complet. Sans lui, le recours reste possible, en général pendant un an à compter du jour où l’entreprise a connu le contrat",
+  "regle": "RG-45",
+  "extraits": [
+   "Ce délai de deux mois ne peut commencer à courir que si ces mesures indiquent au moins l'objet du contrat et l'identité des parties contractantes ainsi que les coordonnées, postales ou électroniques, du service auprès duquel le contrat peut être consulté.",
+   "En règle générale et sauf circonstance particulière dont se prévaudrait le requérant, un délai excédant un an ne peut être regardé comme raisonnable."
+  ]
+ },
+ {
+  "sujet": "Cantine",
+  "decision": "Tribunal administratif de la Martinique, 18 décembre 2023, n° 2300700",
+  "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA102/DTA_2300700_20231218",
+  "dit": "Des repas scolaires livrés à un collège ont pu suivre une procédure adaptée, sous le seuil de 750 000 €, parce que la restauration scolaire figure dans la liste officielle des services spécifiques",
+  "regle": "RG-01",
+  "extraits": [
+   "doit ainsi être regardé comme entrant dans le champ des marchés ayant pour objet des services sociaux et autres services spécifiques au sens des dispositions précitées de l'article R. 2123-1 du code de la commande publique",
+   "inférieur au seuil européen de 750 000 euros soumettant à une procédure formalisée les contrats de la commande publique ayant pour objet de telles prestations"
+  ]
  }
 ]; // nodate : décisions datées
   const api = { VERIFIE_LE, TEXTES, JURISPRUDENCE, parRef: ref => TEXTES.find(x => x.ref === ref) || null };

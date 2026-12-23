@@ -22,7 +22,7 @@ function ecranImport(m) {
   textesDeLEtape(['L. 2132-1', 'L. 2141-10', '432-12', '432-14', 'L. 311-6']);
 }
 // Population municipale publiée par l'Insee ; le texte officiel dit dans quels cas l'exception joue.
-function petiteCommune() { const x = acheteurChoisi(); return x && x.type === 'commune' && x.population <= 3500 ? el('p', {}, 'La commune compte ' + nombre(x.population) + ' habitants. L’article 432-12 prévoit des exceptions limitées pour les communes de 3 500 habitants au plus : faites-les vérifier avant de vous en servir.') : null; }
+function petiteCommune() { const x = acheteurChoisi(); return x && x.type === 'commune' && x.population <= AJ.regles.n('habitants') ? el('p', {}, 'La commune compte ' + nombre(x.population) + ' habitants. L’article 432-12 prévoit des exceptions limitées pour les communes de 3 500 habitants au plus : faites-les vérifier avant de vous en servir.') : null; }
 function zoneDepot(avis, fini) {
   const entree = el('input', { type: 'file', id: 'f-offres', multiple: true, accept: '.zip,.pdf,.docx,.txt,.md,.csv,.jpg,.jpeg,.png,.tif,.tiff' });
   const recevoir = async fichiers => {

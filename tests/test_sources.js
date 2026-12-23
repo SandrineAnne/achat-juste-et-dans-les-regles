@@ -38,7 +38,7 @@ function test_la_loi_de_2026_renvoie_bien_au_seuil_de_140000() {
 }
 function test_adresses_officielles() {
   for (const t of X.TEXTES) assert(/^https:\/\/www\.legifrance\.gouv\.fr\//.test(t.lien) && t.texte.length > 30, t.ref);
-  for (const j of X.JURISPRUDENCE) assert(/^https:\/\/(www\.legifrance\.gouv\.fr|opendata\.justice-administrative\.fr)\//.test(j.lien), j.decision);
+  for (const j of X.JURISPRUDENCE) assert(/^https:\/\/(www\.legifrance\.gouv\.fr|opendata\.justice-administrative\.fr|www\.conseil-etat\.fr)\//.test(j.lien), j.decision);
 }
 module.exports = { test_toute_reference_existe, test_sources_des_regles_existent, test_montants_dans_le_texte_cite, test_la_loi_de_2026_renvoie_bien_au_seuil_de_140000, test_adresses_officielles };
 if (require.main === module) { let ko = 0; for (const [n, f] of Object.entries(module.exports)) { try { f(); console.log('ok   ' + n); } catch (e) { ko++; console.log('ÉCHEC ' + n + ' : ' + e.message.slice(0, 700)); } } process.exit(ko ? 1 : 0); }

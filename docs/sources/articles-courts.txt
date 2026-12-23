@@ -225,3 +225,52 @@ Le délai d'instruction de droit commun est de :
 a) Un mois pour les déclarations préalables ;
 b) Deux mois pour les demandes de permis de démolir et pour les demandes de permis de construire portant sur une maison individuelle, au sens du titre III du livre II du code de la construction et de l'habitation, ou ses annexes ;
 c) Trois mois pour les autres demandes de permis de construire et pour les demandes de permis d'aménager.
+@@ CCP|R2192-17|LEGIARTI000037729691|2019-04-01
+Lorsque le marché prévoit une procédure de vérification de la conformité des prestations, il peut prévoir que le délai de paiement court à compter de la date à laquelle cette conformité est constatée, si cette date est postérieure à la date de réception de la demande de paiement.
+La durée de la procédure de vérification ne peut excéder trente jours. Toutefois, une durée plus longue peut être prévue par le marché, à condition que cela ne constitue pas un abus manifeste à l'égard du créancier, notamment au regard de l'usage ou des bonnes pratiques. A défaut de décision expresse dans ce délai, les prestations sont réputées conformes.
+@@ CCP|R2192-18|LEGIARTI000037729687|2019-04-01
+Si le pouvoir adjudicateur recourt à un maître d'œuvre ou à tout autre prestataire dont l'intervention conditionne le paiement des sommes dues, l'intervention du maître d'œuvre ou du prestataire ne modifie pas le délai de paiement qui s'impose au pouvoir adjudicateur.
+@@ CCP|L2192-14|LEGIARTI000037703789|2019-04-01
+Toute renonciation au paiement des intérêts moratoires est réputée non écrite.
+@@ CCP|R2194-4|LEGIARTI000037729557|2019-04-01
+Pour le calcul du montant de la modification mentionnée à l'article R. 2194-2, l'acheteur tient compte de la mise en œuvre de la clause de variation des prix.
+@@ CCP|R2112-4|LEGIARTI000037730987|2019-04-01
+Un marché peut prévoir une ou plusieurs reconductions à condition que ses caractéristiques restent inchangées et que la mise en concurrence ait été réalisée en prenant en compte sa durée totale.
+Sauf stipulation contraire, la reconduction prévue dans le marché est tacite et le titulaire ne peut s'y opposer.
+@@ CCP|L2112-5|LEGIARTI000037703476|2019-04-01
+La durée du marché est définie en tenant compte de la nature des prestations et de la nécessité d'une remise en concurrence périodique, dans des conditions prévues par décret en Conseil d'Etat, sous réserve des dispositions du présent livre relatives à la durée maximale de certains marchés.
+@@ CCP|L2113-4|LEGIARTI000037703494|2019-04-01
+L'acheteur qui recourt à une centrale d'achat pour la réalisation de travaux ou l'acquisition de fournitures ou de services est considéré comme ayant respecté ses obligations de publicité et de mise en concurrence pour les seules opérations de passation et d'exécution qu'il lui a confiées.
+@@ CCP|L2113-6|LEGIARTI000037703500|2019-04-01
+Des groupements de commandes peuvent être constitués entre des acheteurs afin de passer conjointement un ou plusieurs marchés.
+Un groupement de commandes peut également être constitué, aux mêmes fins, entre un ou plusieurs acheteurs et une ou plusieurs personnes morales de droit privé qui ne sont pas des acheteurs, à condition que chacun des membres du groupement applique, pour les achats réalisés dans le cadre du groupement, les règles prévues par la présente partie.
+@@ CCP|R2151-8|LEGIARTI000037730527|2019-04-01
+Les acheteurs peuvent autoriser la présentation de variantes dans les conditions suivantes :
+1° Pour les marchés passés selon une procédure formalisée :
+a) Lorsque le marché est passé par un pouvoir adjudicateur, les variantes sont interdites sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt ;
+b) Lorsque le marché est passé par une entité adjudicatrice, les variantes sont autorisées sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt ;
+2° Pour les marchés passés selon une procédure adaptée, les variantes sont autorisées sauf mention contraire dans les documents de la consultation.
+@@ CCP|R2143-7|LEGIARTI000037730605|2019-04-01
+L'acheteur accepte comme preuve suffisante attestant que le candidat ne se trouve pas dans un cas d'exclusion mentionné à l'article L. 2141-2, les certificats délivrés par les administrations et organismes compétents. La liste des impôts, taxes, contributions ou cotisations sociales devant donner lieu à délivrance d'un certificat ainsi que la liste des administrations et organismes compétents figurent dans un arrêté du ministre chargé de l'économie annexé au présent code.
+Le candidat établi à l'étranger produit un certificat établi par les administrations et organismes de son pays d'origine ou d'établissement.
+@@ CCP|L2191-4|LEGIARTI000037703753|2019-04-01
+Les marchés passés par les acheteurs mentionnés à l'article L. 2191-1 donnent lieu à des versements à titre d'acomptes dans les conditions prévues par voie réglementaire, dès lors que les prestations ont commencé à être exécutées.
+Le montant d'un acompte ne peut excéder la valeur des prestations auxquelles il se rapporte.
+@@ CCP|R2191-22|LEGIARTI000037729847|2019-04-01
+La périodicité du versement des acomptes est fixée au maximum à trois mois.
+Lorsque le titulaire du marché est une petite ou moyenne entreprise ou un artisan au sens de l'article R. 2151-13, une société coopérative de production, un groupement de producteurs agricoles, une société coopérative d'artisans, une société coopérative d'artistes ou une entreprise adaptée, ce délai est ramené à un mois pour les marchés de travaux, et, sur demande du titulaire du marché, pour les marchés de fournitures et de services.
+@@ CCP|R2192-36|LEGIARTI000037729643|2019-04-01
+Les intérêts moratoires et l'indemnité forfaitaire pour frais de recouvrement sont payés dans un délai de quarante-cinq jours suivant la mise en paiement du principal.
+@@ CCP|R2193-12|LEGIARTI000037729599|2019-04-01
+Le titulaire dispose d'un délai de quinze jours à compter de la date de réception ou du récépissé mentionnés à l'article R. 2193-11 pour donner son accord ou notifier un refus, d'une part, au sous-traitant et, d'autre part, à l'acheteur.
+@@ CGCT|L2122-26|LEGIARTI000006389969|1996-02-24
+Dans le cas où les intérêts du maire se trouvent en opposition avec ceux de la commune, le conseil municipal désigne un autre de ses membres pour représenter la commune, soit en justice, soit dans les contrats.
+@@ CC|2241|LEGIARTI000019017098|2008-06-19
+La demande en justice, même en référé, interrompt le délai de prescription ainsi que le délai de forclusion.
+Il en est de même lorsqu'elle est portée devant une juridiction incompétente ou lorsque l'acte de saisine de la juridiction est annulé par l'effet d'un vice de procédure.
+@@ CCP|R2162-4|LEGIARTI000043970202|2021-08-26
+Les accords-cadres peuvent être conclus :
+1° Soit avec un minimum et un maximum en valeur ou en quantité ;
+2° Soit avec seulement un maximum en valeur ou en quantité.
+@@ CCP|R2162-13|LEGIARTI000037730335|2019-04-01
+Les bons de commande sont des documents écrits adressés aux titulaires de l'accord-cadre qui précisent celles des prestations, décrites dans l'accord-cadre, dont l'exécution est demandée et en déterminent la quantité.
