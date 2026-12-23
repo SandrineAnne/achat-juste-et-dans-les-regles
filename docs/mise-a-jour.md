@@ -14,10 +14,10 @@ Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 jours avant, puis refuse de proposer une démarche.
 
 ## À faire dès la publication du budget de l'État pour 2027
-L'outil compte la TVA rendue par l'État (FCTVA) à 11,404 %, d'après un texte adopté le 18 décembre 2026 et pas encore publié au Journal officiel le 23. Le contrôle du lundi signalera la publication. À ce moment-là :
+L'outil compte la TVA rendue par l'État (FCTVA) à 11,404 %, d'après un texte adopté le 18 décembre 2026 et pas encore publié au Journal officiel le 23. Cette baisse est contestée devant le Conseil constitutionnel (affaire n° 2026-919 DC) : s'il l'annule, le taux reste à 16,404 %. Le contrôle du lundi signalera la publication. À ce moment-là :
 1. Lire l'article L. 1615-6 du code général des collectivités territoriales dans sa nouvelle version, et l'arrêté qui fixe les dépenses gardées à 16,404 %.
 2. Refaire la base avec `build/extraire_sources.py`, puis changer `fctva` dans `src/coeur/regles.js` et `FCTVA_2027` dans `src/coeur/soutenir.js`.
-3. Corriger les trois phrases de `src/ecrans/soutenir.js` qui disent « adopté, pas encore publié ».
+3. Corriger les trois phrases de `src/ecrans/soutenir.js` qui disent que le texte est adopté, contesté et pas encore publié.
 
 Passé le 31 janvier 2027 sans cette relecture, l'écran prévient de lui-même.
 

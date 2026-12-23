@@ -10,7 +10,7 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - **L'étude d'impact** : l'outil prévient quand la loi en demande une avant un gros investissement.
 - **Le plan de financement** a sa page Word. Il s'ajoute à la page pour le maire et, si on le demande, à la délibération.
 ### À savoir
-- Le taux de la TVA rendue par l'État (FCTVA) baisse avec le budget 2027, adopté mais pas encore publié. L'outil compte au plus bas, le dit, et laisse choisir.
+- Le taux de la TVA rendue par l'État (FCTVA) baisse avec le budget 2027, adopté mais contesté devant le Conseil constitutionnel et pas encore publié. L'outil compte au plus bas, le dit, et laisse choisir.
 
 ## [0.6.1] — 2026-12-23
 ### Corrigé
