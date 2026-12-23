@@ -1,4 +1,4 @@
-# SPEC — Achat juste — v0.6
+# SPEC — Achat juste — v0.7
 Statut : prototype à faire essayer par des communes volontaires
 Source : échanges avec l'émettrice du besoin et réactions publiques à un post LinkedIn sur les outils gratuits
 
@@ -126,10 +126,16 @@ Comparer, masquer, remettre les noms :
 - RG-84 — Dans un tableur, un nombre d'une colonne de prix, ou d'une colonne sans titre clair, est masqué comme un prix.
 - RG-85 — Un ZIP qui contient plusieurs dossiers fait poser la question : une entreprise par dossier ? La lettre d'une entreprise retirée n'est jamais redonnée. Un nom absent de l'offre est signalé.
 - RG-86 — La comparaison s'enregistre dans un nouveau fichier, avec les offres et les codes. À la réouverture, un document reste « relu » seulement si son texte masqué est identique.
+- RG-87 — Les comptes viennent de l'Observatoire des finances et de la gestion publique locales, budget principal, dernier exercice publié pour presque toutes les communes. Un compte absent n'est pas estimé. Les chiffres saisis par l'agent priment.
+- RG-88 — L'étude d'impact est signalée au-delà du seuil de l'article D. 1611-35, selon la population. Les recettes publiées servent de repère ; celles du budget de l'année font foi, et l'outil le dit. Pour un syndicat mixte, la métropole de Lyon ou un CCAS, l'outil ne calcule pas de seuil.
+- RG-89 — Qui paie : aides accordées, aides demandées, TVA rendue, emprunt, part de la collectivité. Une aide non accordée est toujours montrée à part, avec ce qui se passe si elle n'arrive pas. Le FCTVA est compté au taux le plus bas tant que la loi de finances pour 2027 n'est pas publiée. Aucun taux d'emprunt n'est proposé.
+- RG-90 — Chaque année ensuite : entretien, personnel, économies et échéance. Une case vide reste « à compléter » ; zéro est une réponse. Une dépense courante se compare au contrat qu'elle remplace.
+- RG-91 — L'outil donne des ordres de grandeur. Il n'affiche ni note, ni feu, ni « oui » ou « non ». Le plan n'entre dans la délibération que si l'agent coche la case ; si le prix retenu diffère de l'estimation, il est à refaire.
+- RG-92 — L'étape est proposée quand l'achat atteint un dixième de l'équipement d'une année ordinaire ou de l'épargne d'une année. C'est un choix de l'outil, pas une règle.
 
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
-- Données embarquées : fichiers publics (Insee, DILA, DGCL, Union européenne, ministères de l'Économie, de la Culture et de l'Éducation nationale), voir `docs/mise-a-jour.md`
+- Données embarquées : fichiers publics (Insee, DILA, DGCL, Union européenne, ministères de l'Économie, de la Culture et de l'Éducation nationale, Observatoire des finances et de la gestion publique locales), voir `docs/mise-a-jour.md`
 - Sorties : Word (.docx), .json, .md, agenda (.ics), tableur (.csv)
 - Stockage : aucun (rien n’est noté dans le navigateur, sauf l’affichage de l’aide)
 - Sensibilité : offres couvertes par le secret des affaires ; noms d'interlocuteurs
@@ -174,6 +180,11 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-27 (RG-85) — Entreprises A, B, C ; B est retirée, une autre est ajoutée : elle reçoit D.
 - CA-28 (RG-86) — Comparaison enregistrée puis rouverte : les codes rendent les mêmes noms.
 - CA-20 (RG-72) — Prix à 61 points sur 100 : « À regarder ». À 60 : rien à signaler.
+
+- CA-29 (RG-88) — Commune de 640 habitants, 610 000 € de recettes : 915 000 € de travaux ne demandent pas d'étude, 915 001 € en demandent une.
+- CA-30 (RG-89) — 80 000 € d'aides pour 100 000 € HT : rien à signaler. 80 001 € : l'outil prévient.
+- CA-31 (RG-87) — Les recettes 2025 d'Orléans affichées sont celles publiées, à l'euro près.
+- CA-32 (RG-91) — Sans la case cochée, la délibération ne parle pas du plan de financement.
 
 ## 9. Hors périmètre
 Procédures formalisées, maîtrise d'œuvre, documents propres aux achats innovants, aux petits lots dispensés et aux entités adjudicatrices (eau, énergie, transports : l'outil les signale), collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, accord-cadre, plusieurs lots dans un même travail, lecture optique des scans, notation automatique.

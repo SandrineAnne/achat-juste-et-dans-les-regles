@@ -237,12 +237,28 @@
     return { total: r.length, avecCriteres: r.filter(i => criteres[i]).length, prix: poids.length >= 5 ? { nombre: poids.length, bas: quantile(poids, 0.25), milieu: quantile(poids, 0.5), haut: quantile(poids, 0.75) } : null, delai: jours.length >= 5 ? { nombre: jours.length, bas: quantile(jours, 0.25), milieu: quantile(jours, 0.5), haut: quantile(jours, 0.75) } : null, liste };
   }
 
+  // ——— RG-87 : les comptes publiés de l'acheteur, budget principal ———
+  const rangsComptes = () => une('rangsComptes', () => new Map(colonnes('comptes')[0].map((q, i) => [q, i])));
+  function comptes(id) {
+    if (!id) return null; const type = String(id || '')[0], cle = String(id || '').slice(1), n = type === 'g' ? T.rangGroupement().get(cle) : T.rangCommune().get(cle);
+    const i = n == null || !'cga'.includes(type) ? null : rangsComptes().get((type === 'c' ? '' : type) + n); if (i == null) return null;
+    const l = colonnes('comptes').map(c => (c[i] === '' ? null : Number(c[i])));
+    return { recettes: l[1], epargnes: [l[2], l[3], l[4]], epargne: l[4], rembourse: l[5], dette: l[6], reserves: l[7], equipement: l[8], annees: l[9] };
+  }
+  /* Population pour le seuil de l'étude d'impact : celle de la commune, ou la somme des communes d'un groupement de communes.
+     Pour un syndicat mixte, le texte renvoie au membre le plus peuplé ; la métropole de Lyon a son propre seuil : l'outil ne tranche pas. */
+  function populationDe(id) {
+    if (!id) return null; const a = acheteur(id); if (!a) return null; if (a.type === 'commune') return a.population;
+    if (!['CC', 'CA', 'CU', 'METRO', 'SIVU', 'SIVOM'].includes(a.nature)) return null;
+    const g = T.groupements()[T.rangGroupement().get(String(id).slice(1))]; return decoder(g[G.communes]).reduce((s, i) => s + Number(T.communes()[i][C.pop]), 0) || null;
+  }
+
   const luhn = n => /^\d+$/.test(n) && [...n].reverse().reduce((s, c, i) => { const x = Number(c) * (i % 2 ? 2 : 1); return s + (x > 9 ? x - 9 : x); }, 0) % 10 === 0;
   // La Poste (SIREN 356 000 000) suit une règle propre : la somme des chiffres est un multiple de 5.
   const siretValide = s => { const n = String(s || '').replace(/\D/g, ''); return n.length === 14 && (luhn(n) || (n.startsWith('356000000') && [...n].reduce((t, c) => t + Number(c), 0) % 5 === 0)); };
   const ecrireSiret = s => String(s || '').replace(/\D/g, '').replace(/^(\d{3})(\d{3})(\d{3})(\d{5})$/, '$1 $2 $3 $4');
 
-  const api = { brancher, plier, acheteur, chercherAcheteur, communesDuCP, groupementsDe, competencesConfiees, A_REGARDER, chercherCPV, natureCPV, libelleCPV, cleCPV, chercherIndex, comparables, dejaAchetes, achatsDe, patrimoine, vacances, avisSemblables, motsDe, TROP_LARGES, siretValide, ecrireSiret, distance, nombreMarches: () => marches().n, preparerMarches: () => { marchesPlies(); }, tables: T };
+  const api = { brancher, plier, acheteur, chercherAcheteur, communesDuCP, groupementsDe, competencesConfiees, A_REGARDER, chercherCPV, natureCPV, libelleCPV, cleCPV, chercherIndex, comparables, dejaAchetes, achatsDe, patrimoine, vacances, comptes, populationDe, avisSemblables, motsDe, TROP_LARGES, siretValide, ecrireSiret, distance, nombreMarches: () => marches().n, preparerMarches: () => { marchesPlies(); }, tables: T };
   racine.AJ = Object.assign(racine.AJ || {}, { ref: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

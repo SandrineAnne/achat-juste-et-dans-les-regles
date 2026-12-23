@@ -1,17 +1,25 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.6.1
+Version documentée : 0.7.0
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
 | Quoi | Qui s'en charge | Publié seul ? |
 |---|---|---|
-| Listes (communes, adresses, achats, avis, monuments, vacances) | GitHub, le 6 du mois (`listes.yml`), avec contrôles | Oui, si tous les contrôles passent |
+| Listes (communes, adresses, achats, avis, monuments, vacances, comptes) | GitHub, le 6 du mois (`listes.yml`), avec contrôles | Oui, si tous les contrôles passent |
 | Textes officiels | GitHub, chaque lundi (`textes.yml`) : signalement et proposition | Non, jamais |
 | L'outil installé sur les postes | Le navigateur, à l'ouverture | Oui, au démarrage suivant |
 | Le fichier téléchargé | La personne qui l'utilise | Non : lien « Vérifier s'il existe une version plus récente » |
 
 Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 jours avant, puis refuse de proposer une démarche.
+
+## À faire dès la publication du budget de l'État pour 2027
+L'outil compte la TVA rendue par l'État (FCTVA) à 11,404 %, d'après un texte adopté le 18 décembre 2026 et pas encore publié au Journal officiel le 23. Cette baisse est contestée devant le Conseil constitutionnel (affaire n° 2026-919 DC) : s'il l'annule, le taux reste à 16,404 %. Le contrôle du lundi signalera la publication. À ce moment-là :
+1. Lire l'article L. 1615-6 du code général des collectivités territoriales dans sa nouvelle version, et l'arrêté qui fixe les dépenses gardées à 16,404 %.
+2. Refaire la base avec `build/extraire_sources.py`, puis changer `fctva` dans `src/coeur/regles.js` et `FCTVA_2027` dans `src/coeur/soutenir.js`.
+3. Corriger les trois phrases de `src/ecrans/soutenir.js` qui disent que le texte est adopté, contesté et pas encore publié.
+
+Passé le 31 janvier 2027 sans cette relecture, l'écran prévient de lui-même.
 
 ## Accepter une proposition, ou revenir en arrière
 Toute modification passe par une proposition (« pull request »). GitHub rejoue alors les contrôles de la publication (`verifier.yml`).
@@ -69,8 +77,11 @@ GitHub s'en charge chaque mois. À faire à la main en janvier, quand l'Insee pu
 | Achats publiés 2025 et 2026 | Ministère de l'Économie | fichiers du 14/12/2026 |
 | Avis de procédure adaptée, quinze derniers mois | DILA, BOAMP | jour même, https://boamp-datadila.opendatasoft.com |
 | Immeubles protégés, sites patrimoniaux remarquables | Ministère de la Culture | fichiers des 17/12/2026 et 21/12/2026 |
+| Comptes 2025, budget principal (communes, groupements, CCAS) | Observatoire des finances et de la gestion publique locales, https://data.ofgl.fr | pris le 23/12/2026 : 34 873 communes, 9 075 groupements, 10 298 CCAS |
 | Vacances scolaires, académie de chaque département | Ministère de l'Éducation nationale | jour même |
 | Fusions et changements de code des communes | Insee | millésime 2026 |
+
+**Les comptes** passent seuls à l'année suivante quand 97 % des communes sont publiées, en général en fin d'année. Pour les refaire sans le reste : `python3 build/referentiels.py comptes <dossier>` (environ 110 Mo, trois minutes). Le programme s'arrête si recettes moins dépenses ne donne pas l'épargne publiée. Brunet (04) et Geloux (40) n'ont pas de comptes 2025.
 
 Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de 148 groupements ; l'outil les demande. 25 immeubles protégés n'ont pas pu être rattachés à une commune actuelle (notice sans code ou territoire hors périmètre). Seuls 3 087 avis sur 22 499 donnent le poids de leurs critères sous une forme sûre. L'annuaire cite tous les tribunaux d'une même cour d'appel : c'est l'article R. 221-3 du code de justice administrative qui désigne le tribunal, par département.
 

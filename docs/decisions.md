@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.6.1
+Version documentée : 0.7.0
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -59,3 +59,8 @@ Version documentée : 0.6.1
 | 23/12/2026 | Enregistrer la comparaison, offres comprises | Sans la table des codes, la réponse arrivée le lendemain était inutilisable. Le fichier le dit : à garder comme les offres |
 | 23/12/2026 | Une référence dans chaque dossier masqué | Deux achats ont tous deux une « Entreprise A ». Sans référence, l'outil pouvait remettre les noms d'un autre achat |
 | 23/12/2026 | Tableurs : masquer dans le doute | Un nombre sans signe € dans une cellule est souvent un prix |
+| 23/12/2026 | Embarquer les comptes publiés, budget principal seulement | Un conseil demande d'abord « peut-on se le permettre ? ». Les budgets annexes ont leurs propres recettes : les mélanger tromperait |
+| 23/12/2026 | Ni feu, ni note, ni « oui » ou « non » | Les comptes publiés ne montrent ni les projets votés, ni la trésorerie du jour. Un verdict pourrait être faux sans que rien ne le montre |
+| 23/12/2026 | L'épargne montrée en mois | « 11 mois d'épargne » se comprend sans connaître les finances locales |
+| 23/12/2026 | FCTVA compté au taux le plus bas | Le budget 2027 est adopté mais pas publié. Se tromper dans ce sens laisse une marge à la collectivité |
+| 23/12/2026 | Le plan n'entre dans la délibération que sur demande | Une délibération engage. L'outil n'y ajoute rien sans un geste de l'agent |

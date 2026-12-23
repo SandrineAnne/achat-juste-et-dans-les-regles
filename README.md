@@ -28,7 +28,7 @@ Un parcours par onglet. Un clic ouvre la page qui le raconte.
 | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#preparer"><img src="images/2-trois-gestes.webp" alt="" width="270"></a><br>**Préparer**<br>Savoir quelle démarche suivre | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#comparer"><img src="images/7-comparer.webp" alt="" width="270"></a><br>**Comparer**<br>Lire chaque offre de la même façon | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#suivre"><img src="images/12-garanties.webp" alt="" width="270"></a><br>**Suivre**<br>Ne plus oublier une garantie |
 | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#que-faire"><img src="images/11-que-faire-si.webp" alt="" width="270"></a><br>**Que faire si… ?**<br>Savoir quoi écrire quand ça coince | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#depenser-moins"><img src="images/14-depenser-moins.webp" alt="" width="270"></a><br>**Dépenser moins**<br>Dépenser mieux, et l'expliquer | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#annee"><img src="images/13-annee.webp" alt="" width="270"></a><br>**Achats de l'année**<br>Voir le seuil arriver |
 
-**À envoyer à un collègue ou à un élu :** [le guide en PDF, 13 pages](docs/Achat-juste-en-images.pdf).
+**À envoyer à un collègue ou à un élu :** [le guide en PDF, 14 pages](docs/Achat-juste-en-images.pdf).
 
 ---
 
@@ -124,11 +124,24 @@ Chaque règle s'ouvre avec son texte officiel, en entier, et un lien vers Légif
 
 ![Trois leviers. Acheter autrement : réparer, partager, prendre d'occasion. Régler les points : voir ce qu'ils valent en euros. Compter jusqu'au bout : énergie, entretien, fin de vie.](images/14-depenser-moins.webp)
 
-Quand le budget est serré, l'essentiel se joue **avant** la consultation. « Dépenser moins » tient en trois étapes :
+Quand le budget est serré, l'essentiel se joue **avant** la consultation. « Dépenser moins » tient en quatre étapes :
 
 - **Une autre solution ?** Réparer, emprunter, louer, prendre d'occasion, acheter à plusieurs. Huit questions, et une page à montrer aux élus.
 - **Ce que valent les points.** On déplace un curseur : l'outil montre combien la commune accepte de payer en plus pour une meilleure offre.
 - **Le coût complet.** L'appareil le moins cher à l'achat peut coûter plus cher en dix ans. L'outil fait le calcul, année par année.
+- **Peut-on se le permettre ?** Ce que l'achat pèse dans le budget, avec les comptes de la collectivité. C'est juste en dessous.
+
+### Peut-on se le permettre ?
+
+![Une commune inventée paierait 56 578 € sur ses propres moyens : 11 mois d'épargne, montrés par onze cases jaunes sur douze. Une barre dit qui paie : aides accordées, aides demandées, TVA rendue, emprunt, commune.](images/18-se-le-permettre.webp)
+
+On choisit sa commune, et **ses comptes 2025 sont déjà là**. L'outil répond à trois questions de conseil municipal :
+
+- **Qu'est-ce que ça représente ?** Tant de mois d'épargne, ou tant d'années d'investissement.
+- **Qui paie ?** Les aides accordées, celles qui ne sont pas encore sûres, la TVA rendue par l'État, l'emprunt, et le reste.
+- **Et chaque année ensuite ?** L'entretien, l'énergie, le personnel. C'est ce qu'on oublie le plus souvent.
+
+**L'outil ne dit ni oui, ni non.** Les comptes de 2025 ne montrent ni les projets déjà votés, ni l'argent disponible aujourd'hui. Des chiffres plus récents se saisissent d'un clic, et le comptable reste le bon interlocuteur.
 
 **Le savez-vous ?** Chaque année, une part des achats de mobilier, d'informatique, de papier ou de véhicules doit venir du réemploi ou contenir des matières recyclées. « Achats de l'année » dit où vous en êtes, et ce qui manque.
 
@@ -294,10 +307,11 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | 9 263 groupements et leurs compétences | Ministère de l'Intérieur |
 | 122 132 achats publiés | Ministère de l'Économie |
 | 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
+| Comptes 2025 : 34 873 communes, 9 075 intercommunalités et syndicats, 10 298 CCAS | Observatoire des finances et de la gestion publique locales |
 | Vacances scolaires | Ministère de l'Éducation nationale |
 | 37 conseils tirés de cinq guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État |
 | 9 454 codes d'achat | Union européenne |
-| 286 textes officiels, 37 décisions de justice | Légifrance, justice administrative et droit européen, lus avec Libre justice |
+| 292 textes officiels, 37 décisions de justice | Légifrance, justice administrative et droit européen, lus avec Libre justice |
 
 **Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 
