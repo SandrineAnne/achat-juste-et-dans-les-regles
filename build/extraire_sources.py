@@ -37,7 +37,8 @@ def lire(dossier):
         try: d = json.load(open(f, encoding='utf8'))
         except ValueError: continue
         if not isinstance(d, dict): continue
-        if d.get('legiarti') and d.get('texte') and d.get('etat') in ('VIGUEUR', 'VIGUEUR_DIFF'): r['articles'][d['legiarti']] = d
+        if d.get('celex') == '32016R0679' and d.get('num') == '28' and d.get('etat') == 'VIGUEUR': r['rgpd'] = d
+        elif d.get('legiarti') and d.get('texte') and d.get('etat') in ('VIGUEUR', 'VIGUEUR_DIFF'): r['articles'][d['legiarti']] = d
         elif d.get('legitext') in DECRETS and isinstance(d.get('articles'), list) and 'derniere_modification' in d: r['decrets'][d['legitext']] = d
         elif d.get('id') in CODE_PUBLIE: r['publie'] += d['texte']
         elif d.get('legitext') in CCAG and isinstance(d.get('articles'), list) and 'derniere_modification' in d: r['ccag'][d['legitext']] = d
@@ -71,6 +72,7 @@ def morceau(d, num, nom):
 def textes(r):
     sortie = [{'ref': numero(d['num']) if not d['titre_texte'].startswith('LOI') else nom_loi(d['titre_texte']) + ', art. ' + d['num'], 'code': next((n for n in NOMS.values() if n.lower().replace('’', "'") == d['titre_texte'].lower().replace('’', "'")), NOMS.get(d['code'], d['titre_texte'])), 'id': d['legiarti'],
                'depuis': d['date_debut'], 'lien': d['source_url'], 'texte': d['texte'].strip(), 'nota': (d.get('nota') or '').strip()} for d in r['articles'].values()]
+    if 'rgpd' in r: d = r['rgpd']; sortie.append({'ref': 'RGPD, art. 28', 'code': 'Règlement général sur la protection des données', 'id': 'CELEX:32016R0679#28', 'depuis': d['date_application'], 'lien': d['source_url'], 'texte': d['texte'].strip(), 'nota': ''})
     for bloc in open('docs/sources/articles-courts.txt', encoding='utf8').read().split('@@ ')[1:]:
         entete, texte = bloc.split('\n', 1)
         code, num, ident, depuis = entete.split('|'); texte = texte.strip()

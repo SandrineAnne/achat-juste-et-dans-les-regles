@@ -13,13 +13,23 @@ Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
 Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 jours avant, puis refuse de proposer une démarche.
 
+## Accepter une proposition, ou revenir en arrière
+Toute modification passe par une proposition (« pull request »). GitHub rejoue alors les contrôles de la publication (`verifier.yml`).
+
+| En bas de la proposition | Ce que cela veut dire |
+|---|---|
+| Coche verte, « Vérifier la proposition » | Les contrôles passent. Lire la description, puis « Merge pull request » : le site est refait en quelques minutes |
+| Croix rouge | Ne pas accepter en l'état. Une phrase, un passage ou un calcul ne correspond plus |
+
+**Revenir à la version d'avant** : ouvrir la proposition acceptée, cliquer sur « Revert », puis accepter la proposition que GitHub prépare. Le site et les outils installés reprennent la version d'avant au démarrage suivant. Aucun travail enregistré n'est touché.
+
 ## Quand un signalement « Textes officiels à relire » arrive
 1. Lire chaque texte cité sur Légifrance, et les textes récents du Journal officiel : une loi peut créer un seuil sans modifier l'article du code.
 2. Dire si une règle change. Si oui : SPEC, puis `seuils.js`, `familles.js` ou `trames.js`, puis un test.
 3. Faire valider par un juriste ou un acheteur nommé.
-4. Accepter la proposition préparée (lien en bas du signalement) : le site est refait tout seul.
+4. Ouvrir la proposition préparée (lien en bas du signalement). Elle porte souvent une croix rouge : les phrases qui s'appuyaient sur l'ancien passage sont à corriger d'abord. Une fois la coche verte, l'accepter : le site est refait tout seul.
 
-La surveillance cherche les articles par leur numéro officiel et les nouveaux textes par leur titre : elle peut en oublier. La relecture complète ci-dessous reste utile une fois par an, en décembre.
+La surveillance cherche les articles par leur numéro officiel et les nouveaux textes par leur titre : elle peut en oublier. Elle suit aussi les trois CCAG, dont l'outil garde des extraits : un extrait changé se reprend avec `build/extraire_sources.py`. Elle ne suit pas le règlement européen sur les données personnelles ni les décisions de justice. La relecture complète ci-dessous reste utile une fois par an, en décembre.
 
 ## Après un changement : refaire la preuve
 

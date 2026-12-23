@@ -49,3 +49,8 @@ Version documentée : 0.5.0
 | 23/12/2026 | BOAMP montré comme un usage | Un avis publié n'est ni vérifié, ni exemplaire |
 | 23/12/2026 | Guide du sourçage : édition de mars 2019 | L'édition de décembre 2025 n'a pas pu être ouverte. L'outil écrit qu'une version plus récente existe |
 | 23/12/2026 | Menus en onglets de dossier, avec icône ; les trois temps d'un achat reliés | Demande de l'autrice : menus trop discrets. L'ordre se voit sans explication |
+| 23/12/2026 | Une phrase libre à l'accueil, lue par des listes de mots | Le débutant ne sait pas quel menu choisir. Une IA demanderait d'envoyer la phrase ; des listes de mots se relisent et se testent |
+| 23/12/2026 | Balance : l'achat face au seuil | C'est la première question de tout achat. Une image la fait comprendre sans vocabulaire |
+| 23/12/2026 | Pas de fenêtre de bienvenue à l'ouverture | Elle cachait l'outil au premier regard. La visite est un lien visible |
+| 23/12/2026 | Contrôle automatique de chaque proposition avant acceptation | La publication s'arrêtait après la fusion : l'erreur se découvrait trop tard |
+| 23/12/2026 | Article sur les données personnelles ajouté au contrat, à faire relire | Le règlement européen exige un contrat ; l'outil n'en disait rien |

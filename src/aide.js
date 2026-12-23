@@ -2,6 +2,12 @@
 'use strict';
 const q = (question, variantes, r, montrer) => ({ q: question, variantes, r: '<p>' + r + '</p>', ...(montrer ? { montrer } : {}) });
 const QUESTIONS_AIDE = [
+  q('Que peut-on écrire dans la première case ?', ['une phrase suffit', 'que se passe-t-il', 'comment commencer', 'par quoi commencer', 'case de l’accueil'], 'Un achat, avec son prix si possible : « refaire le toit de l’école, 45 000 € ». Ou un problème : « l’entreprise ne vient plus ». L’outil montre ce qu’il a compris. Chaque élément se retire d’un clic.', 'phrase'),
+  q('L’outil n’a pas compris la phrase', ['pas encore compris', 'il se trompe', 'mauvaise compréhension', 'phrase mal comprise'], 'Il cherche des mots courants, sans IA. Essayez plus court : la chose à acheter, puis son prix. Ou choisissez un menu en haut.', 'phrase'),
+  q('Une IA lit-elle ce que j’écris ?', ['intelligence artificielle', 'chatgpt', 'mes phrases sont envoyées', 'qui lit ma phrase'], 'Non. La phrase est lue par l’outil, sur l’ordinateur, avec des listes de mots. Rien n’est envoyé.', 'phrase'),
+  q('Que montre la balance ?', ['balance', 'à quoi sert la balance', 'plateau', 'poids'], 'À gauche, l’achat. À droite, le seuil du jour, comme un poids. Si l’achat est plus léger, des devis suffisent. En haut de la page, la petite balance penche tant qu’il reste des cases à remplir.', 'phrase'),
+  q('J’ai tout effacé par erreur', ['annuler l’effacement', 'revenir en arrière', 'récupérer mon travail', 'tout effacer'], 'Pendant une minute, « Annuler l’effacement » remet tout en place. Après, plus rien n’existe : seul un travail enregistré peut se rouvrir.'),
+  q('Le texte est trop petit', ['agrandir', 'zoom', 'je lis mal', 'grossir les lettres', 'mal voyant'], 'Tenez la touche Ctrl et appuyez sur +. L’outil s’adapte. Ctrl et 0 revient à la taille normale.'),
   q('Que mettre dans une case ?', ['je ne sais pas quoi écrire', 'exemple de réponse', 'comment remplir', 'modèle de texte', 'quoi écrire dans le besoin', 'texte en gris'], 'Chaque case vide montre un exemple en gris, adapté à l’achat choisi. Il disparaît dès la première lettre et ne va jamais dans le document. Une fois la case remplie, « Revoir l’exemple » le fait revenir.', 'attendu'),
   q('Une case peut-elle rester vide ?', ['case vide', 'je n’ai pas l’information', 'champ obligatoire', 'passer une question'], 'Oui. Rien n’est bloqué. Ce qui manque apparaît en jaune dans le document, et la liste s’affiche à la fin.'),
   q('Où trouver les bonnes pratiques ?', ['conseils', 'guide de l’achat public', 'bien acheter', 'recommandations', 'exemples du boamp', 'comment font les autres'], 'Le bouton « Bonnes pratiques », en haut des étapes, affiche des conseils sous les cases, au fil de la saisie. Ils viennent de guides officiels : le nom et la page sont indiqués.', 'pratiques'),
@@ -82,6 +88,7 @@ const ERREURS_AIDE = {
 // Pendant la visite et les réponses de l'aide, toutes les questions de la première étape sont visibles.
 const voir = (p, i) => () => { etat.toutMontrer = true; if (etat.parcours !== p || etat.etape !== i || p === 'preparer') allerA(p, i); };
 PriseEnMain.init({
+  accueilAuto: false, // l'ouverture se comprend seule ; la visite reste proposée sur l'accueil et par le bouton
   appli: 'achat-juste', nom: 'Achat juste', version: VERSION_OUTIL, bouton: '#outils', referent: 'par le lien « Signaler un problème », en bas de page',
   confidentialite: 'Tout reste sur l’ordinateur. L’outil n’envoie rien et ne garde rien.',
   accueil: { intro: 'De la première idée à la fin des garanties. Trois idées pour démarrer.', duree: '3 minutes', idees: [
@@ -89,7 +96,7 @@ PriseEnMain.init({
   etapes: [
     { titre: 'Bienvenue', texte: '<p>Une visite en treize étapes. Flèches pour avancer, Échap pour quitter.</p>' },
     { cible: 'parcours', titre: 'La vie d’un achat', texte: '<p>Préparer, comparer, puis suivre le contrat signé. À côté : les problèmes courants et les achats de l’année.</p>' },
-    { cible: 'situations', titre: 'Quelque chose coince ?', texte: '<p>Écrivez ce qui se passe : l’outil dit quoi faire et prépare la lettre.</p>', avant: () => { etat.parcours = ''; afficherEtape(true); } },
+    { cible: 'phrase', titre: 'Une phrase suffit', texte: '<p>Un achat ou un problème : écrivez-le avec vos mots. L’outil montre ce qu’il a compris et propose la suite.</p>', avant: () => { etat.parcours = ''; afficherEtape(true); } },
     { cible: 'acheteur', titre: 'Qui achète ?', texte: '<p>Tapez le nom ou le code postal. L’adresse, le SIRET et le tribunal se remplissent.</p>', avant: voir('preparer', 0) },
     { cible: 'montant', titre: 'Le montant entier', texte: '<p>Ajoutez les achats liés : c’est l’achat entier qui compte.</p>', avant: voir('preparer', 0) },
     { cible: 'texte', titre: 'Le texte officiel', texte: '<p>Cliquez sur une référence : l’article complet s’affiche.</p>', avant: () => { voir('preparer', 0)(); basculer('textes'); } },
@@ -97,7 +104,7 @@ PriseEnMain.init({
     { cible: 'pratiques', titre: 'Bonnes pratiques', texte: '<p>Ce bouton affiche des conseils de guides officiels, au fil de la saisie.</p>', avant: voir('preparer', 1) },
     { cible: 'depot', titre: 'Importer en une fois', texte: '<p>Un fichier ZIP par entreprise.</p>', avant: () => { const c = comp(); if (!c.liens) c.liens = 'Aucun lien déclaré par la personne qui analyse les offres.'; allerA('comparer', 0); } },
     { cible: 'etapes', titre: 'Relire, comparer, choisir', texte: '<p>Chaque constat s’appuie sur un passage de l’offre.</p>', avant: voir('comparer', 0) },
-    { cible: 'effacer', titre: 'Tout effacer', texte: '<p>Rien n’est gardé. Ce bouton vide l’outil tout de suite.</p>' },
+    { cible: 'effacer', titre: 'Tout effacer', texte: '<p>Ce bouton vide l’outil. Vous avez une minute pour changer d’avis.</p>' },
     { cible: 'exemple', titre: 'Essayer sans risque', texte: '<p>Trois offres inventées pour vous entraîner.</p>', avant: () => { etat.parcours = ''; afficherEtape(true); } },
     { cible: 'aide', titre: 'Besoin d’aide ?', texte: '<p>Ce bouton rouvre la visite, le guide et les réponses aux questions.</p>' }],
   guide: [

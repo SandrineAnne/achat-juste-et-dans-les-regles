@@ -18,6 +18,7 @@ function resteParEtape() {
   return r;
 }
 function majReste() {
+  $('effacer').classList.toggle('inutile', !travailEnCours() && !etat.achat.montant && !etat.cal.objectif);
   const r = resteParEtape();
   $('etapes').querySelectorAll('button').forEach((b, i) => { const n = b.querySelector('.reste'); n.textContent = r && i < 3 ? (r[i] ? r[i] + ' à remplir' : 'Complet') : ''; n.className = 'reste' + (r && i < 3 && r[i] ? ' vide' : ''); b.classList.toggle('fait', Boolean(r && i < 3 && !r[i])); });
   pencher(r ? r[0] + r[1] + r[2] : etat.docs ? AJ.trames.manquants(etat.docs()).length : etat.parcours === 'preparer' ? 12 : 0);
@@ -30,14 +31,14 @@ $('contenu').addEventListener('change', () => { etat.enregistre = false; majRest
 $('contenu').addEventListener('input', differer(() => { majReste(); majFeuille(); }, 160));
 matchMedia('(max-width:74rem)').addEventListener('change', () => { etat.anciens = null; majFeuille(); });
 
-function allerA(parcours, etape) { if (etat.parcours !== parcours) etat.identiteOuverte = false; if (parcours === 'suivre' && !etat.achat.type) actualiserDemarche(); etat.parcours = parcours; etat.etape = etape; afficherEtape(true); }
+function allerA(parcours, etape) { if (parcours === 'premiere' && etat.parcours !== 'premiere') { etat.chemin = etat.cheminNeuf || null; etat.cheminNeuf = null; } if (etat.parcours !== parcours) etat.identiteOuverte = false; if (parcours === 'suivre' && !etat.achat.type) actualiserDemarche(); etat.parcours = parcours; etat.etape = etape; afficherEtape(true); }
 function afficherEtape(focus) {
   const m = vider($('contenu')), plan = $('plan'), etapes = vider($('etapes')), liste = PARCOURS[etat.parcours];
   const onglet = { calendrier: 'preparer', premiere: 'preparer' }[etat.parcours] || etat.parcours; etat.docs = etat.avantFeuille = null;
   for (const b of $('parcours').querySelectorAll('button')) { if (b.dataset.parcours === onglet) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
   { const n = $('parcours'), b = n.querySelector('[aria-current]'); if (b && n.scrollWidth > n.clientWidth) n.scrollLeft = b.offsetLeft - n.offsetLeft - 40; } // téléphone : l'onglet ouvert reste visible
   plan.className = 'plan' + (liste ? (etat.parcours === 'comparer' && etat.etape >= 2 && etat.etape <= 3) || PLEIN.includes(etat.parcours) || (etat.parcours === 'aider' && !etat.situation) ? ' large' : '' : ' accueil');
-  if (focus) etat.cote = 'feuille'; etat.anciens = null; if (!liste) { pencher(0); $('voir-feuille').hidden = true; ecranAccueil(m); }
+  if (focus) etat.cote = 'feuille'; etat.anciens = null; if (!liste) { pencher(0); $('voir-feuille').hidden = true; ecranAccueil(m); $('effacer').classList.toggle('inutile', !travailEnCours()); }
   else {
     const seul = SANS_ETAPES.includes(etat.parcours); if (!seul) etapes.append(el('ol', {}, liste.map(([nom], i) => el('li', {}, el('button', { type: 'button', 'aria-current': i === etat.etape ? 'step' : null, onclick: () => allerA(etat.parcours, i) }, el('span', { class: 'num', 'aria-hidden': 'true' }, String(i + 1)), el('span', {}, nom), el('span', { class: 'reste' }))))));
     liste[etat.etape][1](m); boutonPratiques(m); suivrePratiques(); majReste(); basculer(etat.cote || 'feuille');
@@ -49,12 +50,11 @@ function afficherEtape(focus) {
 function ecranAccueil(m) {
   const travail = el('input', { type: 'file', id: 'f-ouvrir', accept: '.json', class: 'cache', onchange: ev => { ouvrirTravail(ev.target.files[0]); ev.target.value = ''; } });
   // Repères invisibles : la visite guidée ouvre elle-même l'écran où se trouve le vrai élément.
-  for (const r of ['montant', 'attendu', 'pratiques', 'depot', 'texte']) m.append(el('span', { 'data-tuto': r, class: 'cache', 'aria-hidden': 'true' }));
-  const choisi = acheteurChoisi(), revenir = () => afficherEtape(false);
-  const vitrine = el('div', { class: 'vitrine', 'aria-hidden': 'true', inert: true }, el('div', { class: 'liasse' }, apercu(AJ.trames.documentsPour({ ...etat.achat, total: 0, criteres: null, quantites: null }, 'devis')[0])));
-  m.append(el('section', { class: 'hero' }, el('div', {}, el('div', {}, el('h1', {}, choisi ? 'Bienvenue. Quel achat aujourd’hui ?' : 'Achetez au juste prix, dans les règles'),
-      choisi ? carteAcheteur(revenir) : [el('p', { class: 'chapo' }, 'Indiquer la collectivité suffit : l’outil connaît déjà son adresse, son tribunal et ce que d’autres ont payé pour des achats semblables, partout en France.'), rechercheAcheteur(() => { afficherEtape(false); $('contenu').querySelector('.entree .bouton').focus(); }, { libelle: 'Commune, intercommunalité ou syndicat' })],
-      el('div', { class: 'liens' }, el('button', { type: 'button', class: 'lien', id: 'exemple', 'data-tuto': 'exemple', onclick: chargerExemple }, 'Essayer avec un exemple inventé'), el('label', { for: 'f-ouvrir', class: 'lien', tabindex: '0', onkeydown: ev => { if (ev.key === 'Enter') travail.click(); } }, 'Rouvrir un travail enregistré'), travail)), vitrine)),
+  for (const r of ['acheteur', 'montant', 'attendu', 'pratiques', 'depot', 'texte']) m.append(el('span', { 'data-tuto': r, class: 'cache', 'aria-hidden': 'true' }));
+  const choisi = acheteurChoisi(), enCours = etat.achat.objet && !etat.exemple, ouverture = blocOuverture();
+  m.append(el('section', { class: 'hero' }, el('div', {}, el('div', {}, el('h1', {}, 'Achetez au juste prix, dans les règles'),
+      enCours ? el('p', { class: 'en-cours' }, 'En cours : ', el('strong', {}, etat.achat.objet), choisi ? ', ' + choisi.nom : null, ' ', el('button', { type: 'button', class: 'lien', onclick: () => allerA('preparer', 0) }, 'Reprendre')) : null, ouverture.gauche,
+      el('div', { class: 'liens' }, el('button', { type: 'button', class: 'lien', onclick: () => PriseEnMain.lancerVisite() }, 'Première fois ? Visite de 3 minutes'), el('button', { type: 'button', class: 'lien', id: 'exemple', 'data-tuto': 'exemple', onclick: chargerExemple }, 'Essayer avec un exemple inventé'), el('label', { for: 'f-ouvrir', class: 'lien', tabindex: '0', onkeydown: ev => { if (ev.key === 'Enter') travail.click(); } }, 'Rouvrir un travail enregistré'), travail), preuveHorsLigne()), ouverture.droite)),
     blocMoments(), blocCoince(), blocBudget(),
     blocRegle(),
     el('section', { class: 'bloc' }, el('div', {}, el('h2', {}, 'Trois engagements'), el('ul', { class: 'engagements' }, [['Rien n’est inventé', 'Ce qui manque apparaît en jaune. Chaque règle s’affiche avec son texte officiel.'], ['Rien ne sort', 'Tout reste sur l’ordinateur. L’outil n’envoie rien et ne garde rien.'], ['L’humain décide', 'L’outil ne note pas, ne classe pas et n’écarte aucune entreprise.']].map(([t, d]) => el('li', {}, el('strong', {}, t), d))),
@@ -71,7 +71,7 @@ function blocMoments() {
 }
 function blocCoince() {
   const vues = ['aucune-offre', 'trop-cher', 'retard', 'en-plus', 'facture-fausse', 'conteste'];
-  return el('section', { class: 'bloc coince' }, el('div', {}, el('div', {}, el('h2', {}, 'Quelque chose coince ?'), rechercheSituation('Que se passe-t-il ?'), el('div', { class: 'situations' }, vues.map(id => carteSituation(AJ.situations.parId(id)))), el('p', {}, el('button', { type: 'button', class: 'lien', onclick: () => { etat.situation = ''; allerA('aider', 0); } }, 'Voir les ' + AJ.situations.SITUATIONS.length + ' situations'))),
+  return el('section', { class: 'bloc coince' }, el('div', {}, el('div', {}, el('h2', {}, 'Quelque chose coince ?'), el('p', {}, 'La marche à suivre, le texte officiel et la lettre.'), el('div', { class: 'situations', 'data-tuto': 'situations' }, vues.map(id => carteSituation(AJ.situations.parId(id)))), el('p', {}, el('button', { type: 'button', class: 'lien', onclick: () => { etat.situation = ''; allerA('aider', 0); } }, 'Voir les ' + AJ.situations.SITUATIONS.length + ' situations'))),
     el('div', { class: 'annee-porte' }, el('h3', {}, 'Et sur l’année ?'), el('p', {}, 'Achats semblables à additionner, seuils bientôt atteints, contrats qui se terminent.'), el('button', { type: 'button', class: 'second', onclick: () => allerA('annee', 0) }, 'Voir les achats de l’année'))));
 }
 /* Le budget se joue avant la consultation : trois leviers, chacun avec son écran (RG-64 à RG-66). */
@@ -121,7 +121,7 @@ function ouvrirSources() {
   const T = AJ.textes, m = vider($('contenu')), codes = [...new Set(T.TEXTES.map(t => t.code))];
   m.append(el('h1', { tabindex: '-1' }, 'Les textes derrière l’outil'), el('p', { class: 'chapo' }, 'Lus le ' + AJ.trames.dateFr(T.VERIFIE_LE) + ' dans les données officielles de Légifrance, par Libre justice. Une version plus récente peut exister : le lien ouvre toujours la source.'),
     commentVerifie(), tableauSeuils(), listeGuides(), sourcesDonnees(), el('h2', {}, 'Décisions de justice'), el('p', {}, 'Les résumés sont propres à l’outil. Cliquer sur une décision montre le passage recopié.'), el('div', { class: 'tableau' }, el('table', {}, el('thead', {}, el('tr', {}, ['Sujet', 'Décision', 'Ce qu’elle dit'].map(x => el('th', { scope: 'col' }, x)))), el('tbody', {}, T.JURISPRUDENCE.map(j => el('tr', {}, el('th', { scope: 'row' }, j.sujet), el('td', {}, refBouton(j.decision)), el('td', {}, j.dit)))))),
-    ...codes.flatMap(c => [el('h2', {}, c), el('ul', { class: 'liste-simple' }, T.TEXTES.filter(t => t.code === c).map(t => el('li', {}, el('details', {}, el('summary', {}, t.ref), el('p', { class: 'page' }, t.texte), t.nota ? el('p', { class: 'meta' }, t.nota) : null, el('a', { href: t.lien, target: '_blank', rel: 'noopener noreferrer' }, 'Ouvrir sur Légifrance')))))]), el('button', { type: 'button', class: 'second', onclick: () => { $('cote').hidden = false; afficherEtape(true); } }, 'Revenir'));
+    ...codes.flatMap(c => [el('h2', {}, c), el('ul', { class: 'liste-simple' }, T.TEXTES.filter(t => t.code === c).map(t => el('li', {}, el('details', {}, el('summary', {}, t.ref), el('p', { class: 'page' }, t.texte), t.nota ? el('p', { class: 'meta' }, t.nota) : null, el('a', { href: t.lien, target: '_blank', rel: 'noopener noreferrer' }, t.lien.includes('eur-lex') ? 'Ouvrir sur EUR-Lex' : 'Ouvrir sur Légifrance')))))]), el('button', { type: 'button', class: 'second', onclick: () => { $('cote').hidden = false; afficherEtape(true); } }, 'Revenir'));
   window.scrollTo(0, 0); m.querySelector('h1').focus();
 }
 
@@ -136,7 +136,14 @@ async function chargerExemple() {
   ajouterEntreprises(r.recus); allerA('preparer', 0);
   annoncer('Exemple chargé : un achat et trois offres, entièrement inventés.');
 }
-function toutEffacer() { etat.exemple = false; etat.achat = {}; etat.comp = {}; etat.suivi = {}; etat.cal = {}; etat.mieux = null; etat.annee = null; etat.situation = ''; etat.identiteOuverte = false; etat.modifVue = null; etat.parcours = ''; etat.etape = 0; etat.refs = []; vider($('texte')); afficherEtape(true); annoncer('Tout est effacé. Rien n’a été gardé.'); }
+/* Un effacement se rattrape pendant une minute. Ensuite, plus rien n'existe. */
+let sauvetage = null, minutage = null;
+function retablir() { if (!sauvetage) return; Object.assign(etat, sauvetage); sauvetage = null; clearTimeout(minutage); afficherEtape(true); annoncer('Tout est revenu.'); }
+function toutEffacer() {
+  if (travailEnCours() || etat.achat.montant || etat.cal.objectif || etat.mieux) { sauvetage = Object.fromEntries(['exemple', 'achat', 'comp', 'suivi', 'cal', 'mieux', 'annee', 'situation', 'parcours', 'etape', 'refs', 'enregistre', 'chemin'].map(k => [k, etat[k]])); clearTimeout(minutage); minutage = setTimeout(() => { sauvetage = null; const b = $('annonce').querySelector('button'); if (b) $('annonce').textContent = 'Rien n’a été gardé.'; }, 60000); }
+  etat.phrase = ''; etat.chemin = null; etat.exemple = false; etat.achat = {}; etat.comp = {}; etat.suivi = {}; etat.cal = {}; etat.mieux = null; etat.annee = null; etat.situation = ''; etat.identiteOuverte = false; etat.modifVue = null; etat.parcours = ''; etat.etape = 0; etat.refs = []; vider($('texte')); afficherEtape(true);
+  if (sauvetage) { annoncer('Tout est effacé. '); clearTimeout(minuterie); $('annonce').append(el('button', { type: 'button', class: 'lien', onclick: retablir }, 'Annuler l’effacement')); } else annoncer('Tout est effacé. Rien n’a été gardé.');
+}
 
 function verifierLaBase() {
   const b = AJ.seuils.etatDeLaBase(aujourdhui()), age = Math.floor((Date.parse(aujourdhui()) - Date.parse(AJ.textes.VERIFIE_LE)) / 2628e6);

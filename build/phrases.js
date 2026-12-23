@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path'), P = require('../src/coeur/preuves.js'), X = require('../src/coeur/textes.js'), R = path.join(__dirname, '..');
 const FICHIERS = () => ['src/ecrans', 'src/coeur'].flatMap(d => fs.readdirSync(path.join(R, d)).filter(f => f.endsWith('.js')).map(f => d + '/' + f)).concat('src/aide.js')
   // Bases recopiées par programme, ou déjà contrôlées phrase par phrase par tests/test_preuves.js.
-  .filter(f => !/coeur\/(textes|referentiels|preuves|regles|situations|familles|seuils|exemples|pratiques)\.js$/.test(f));
+  .filter(f => !/coeur\/(textes|referentiels|preuves|regles|situations|familles|seuils|exemples|pratiques|phrase)\.js$/.test(f));
 function chaines(code) {
   const l = []; let i = 0;
   while (i < code.length) {

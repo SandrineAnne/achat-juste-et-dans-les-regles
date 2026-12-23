@@ -37,7 +37,7 @@ function test_la_loi_de_2026_renvoie_bien_au_seuil_de_140000() {
   assert(/Autorités publiques centrales[^|]*\| 140 000 € HT/.test(nu(X.parRef('Avis sur les seuils du 04/12/2026').texte)));
 }
 function test_adresses_officielles() {
-  for (const t of X.TEXTES) assert(/^https:\/\/www\.legifrance\.gouv\.fr\//.test(t.lien) && t.texte.length > 30, t.ref);
+  for (const t of X.TEXTES) assert((t.ref.startsWith('RGPD') ? /^https:\/\/eur-lex\.europa\.eu\// : /^https:\/\/www\.legifrance\.gouv\.fr\//).test(t.lien) && t.texte.length > 30, t.ref);
   for (const j of X.JURISPRUDENCE) assert(/^https:\/\/(www\.legifrance\.gouv\.fr|opendata\.justice-administrative\.fr|www\.conseil-etat\.fr)\//.test(j.lien), j.decision);
 }
 module.exports = { test_toute_reference_existe, test_sources_des_regles_existent, test_montants_dans_le_texte_cite, test_la_loi_de_2026_renvoie_bien_au_seuil_de_140000, test_adresses_officielles };

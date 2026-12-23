@@ -55,7 +55,7 @@
   const ENTREPRISE = 'Entreprise Imaginaire';
   const ACHAT = { commune: 'Commune de Valmorin-sur-Test', adresse: '1 place de la Mairie, 00000 Valmorin-sur-Test', siret: '123 456 789 00012', montant: '45 000', autres: '8 000', annuel: '12 000', annees: '3',
     justification: 'Devis reçu l’an dernier pour un achat semblable : 41 000 € HT\nTrois achats publiés ailleurs, entre 38 000 et 52 000 €\nHausse des prix ajoutée : 3 %',
-    intervention: '4 heures', visite: 'Mercredi 10 mars à 14 h, ou sur rendez-vous', courriel: 'mairie@commune.example', contact: 'Secrétariat de mairie, le matin', heureLimite: '12 h', signataire: 'Prénom Nom, maire',
+    donneesObjet: 'Le nom et la classe des 85 enfants, pour compter les repas, pendant l’année scolaire', intervention: '4 heures', visite: 'Mercredi 10 mars à 14 h, ou sur rendez-vous', courriel: 'mairie@commune.example', contact: 'Secrétariat de mairie, le matin', heureLimite: '12 h', signataire: 'Prénom Nom, maire',
     piecesExigees: 'Attestation d’assurance\nDescription des produits proposés', conditionEnv: 'L’entreprise reprend et recycle les emballages.', validite: '90', profil: 'https://achats.commune.example', preparation: '2 semaines', avance: '10 %', retenue: '3 %', penalite: '100 €', comptable: 'Service de gestion comptable du secteur',
     delegation: '12 juin 2026, n° 2026-21', chapitre: '21', urgence: 'Un orage a arraché une partie du toit de l’école le 4 juin. La pluie entre dans deux classes.', coutAnnees: '12', coutKwh: '0,20',
     conclusionPistes: 'Vingt chaises réparées, quarante achetées d’occasion. La dépense passe de 9 000 à 3 500 €.' };

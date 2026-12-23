@@ -1,0 +1,28 @@
+# Sur chaque proposition (« pull request ») : les mêmes contrôles que la publication, avant d'accepter. Une croix rouge veut dire : ne pas accepter en l'état.
+name: Vérifier la proposition
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency: { group: "verifier-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  verifier:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22 }
+      - name: Essais
+        run: |
+          ko=0
+          for t in tests/test_*.js; do echo "== $t"; node "$t" || ko=1; done
+          python3 tests/test_surveillance.py || ko=1
+          exit $ko
+      - name: Assembler comme pour publier
+        run: python3 build/assembler.py && python3 build/publier.py && node build/carnet.js site/Carnet-de-relecture.html
+      - name: Garder la page pour l'essayer
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: Achat-juste a essayer, path: page/Achat-juste.html, retention-days: 30 }

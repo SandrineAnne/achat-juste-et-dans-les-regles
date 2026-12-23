@@ -1,4 +1,4 @@
-[![Achat juste, et dans les règles. Une demande de devis se remplit toute seule pendant qu'on décrit l'achat ; ce qui manque reste en jaune.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
+[![L'écran d'accueil. On écrit « refaire le toit de l'école, environ 160 000 € » : une grande balance pèse l'achat, indique qu'il faut une consultation, et la lettre commence à s'écrire. Puis on écrit « l'entreprise ne vient plus » : la mise en demeure apparaît.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
 
 # Achat juste, et dans les règles
 
@@ -13,9 +13,23 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 >
 > **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
 
-**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
+**Sur cette page :** [une phrase suffit](#une-phrase-suffit) · [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
 > **Prototype à essayer.** Les modèles n'ont pas encore été relus par un juriste. Pour une vraie consultation, les faire relire avant envoi.
+
+---
+
+## Une phrase suffit
+
+![« Refaire le toit de l'école, environ 45 000 €, avant septembre. » L'outil montre ce qu'il a compris : travaux, bâtiment, montant, date. La balance indique que des devis suffisent.](images/17-une-phrase.webp)
+
+Écrire l'achat, ou le problème, avec des mots ordinaires :
+
+- « **Refaire le toit de l'école, 45 000 €** » : la balance compare l'achat au seuil du jour et donne la réponse.
+- « **L'entreprise ne vient plus** » : la marche à suivre et la lettre.
+- « **J'ai reçu trois devis** » : place à la comparaison.
+
+L'outil montre ce qu'il a compris, et chaque élément se retire. Il ne pose ensuite que les questions qui manquent. **Pas d'IA, rien d'envoyé** : des listes de mots, dans la page. S'il ne comprend pas, il le dit.
 
 ---
 
@@ -27,7 +41,7 @@ L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndi
 
 **Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, délibération ou décision, page pour le maire, courriers aux entreprises, données à publier.
 
-**C'est la première fois ?** Choisir « Être guidé, une question à la fois » sur l'accueil. Dix questions, un exemple à côté. « Je ne sais pas encore » est une réponse acceptée.
+**C'est la première fois ?** Écrire l'achat en une phrase, puis « Commencer ». Une question à la fois, dix au plus, un exemple à côté. « Je ne sais pas encore » est une réponse acceptée.
 
 ---
 
@@ -264,7 +278,7 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | Vacances scolaires | Ministère de l'Éducation nationale |
 | 37 conseils tirés de cinq guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État |
 | 9 454 codes d'achat | Union européenne |
-| 285 textes officiels, 37 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
+| 286 textes officiels, 37 décisions de justice | Légifrance, justice administrative et droit européen, lus avec Libre justice |
 
 **Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 
@@ -275,7 +289,7 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 - **Une page HTML, sans serveur ni dépendance à l'exécution.** Règle de sécurité : `connect-src 'none'`. La version en ligne ajoute un seul fichier, `sw.js`, qui garde la page hors ligne et prend la suivante.
 - **Fabriquer la page** : `python3 build/assembler.py`, puis `python3 build/publier.py` pour le site.
 - **Essais** : `for t in tests/test_*.js; do node "$t"; done; python3 tests/test_surveillance.py`
-- **Automatismes** (`.github/workflows/`) : publication à chaque changement, listes reprises et contrôlées chaque mois, textes officiels comparés chaque semaine.
+- **Automatismes** (`.github/workflows/`) : contrôle de chaque proposition, publication après acceptation, listes reprises et contrôlées chaque mois, textes officiels comparés chaque semaine.
 - **Pour comprendre** : [les règles de l'outil](SPEC.md) · [les décisions techniques](docs/decisions.md) · [les mises à jour](docs/mise-a-jour.md) · [les composants](docs/composants.md) · [les nouveautés](CHANGELOG.md)
 - **Accessibilité : non conforme.** Aucun audit n'a encore été fait. L'outil est conçu pour le clavier et les lecteurs d'écran ; un blocage se [signale ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose).
 

@@ -91,7 +91,7 @@
 
   function modification(a, s, m) {
     const x = m || {}, calcul = V.modifications(a, s), montant = Number(x.montant) || 0;
-    const fondement = calcul.etat === 'sous' && !calcul.baisse ? 'Le total des modifications reste sous ' + calcul.plafond + ' % du montant de départ (articles R. 2194-8 et R. 2194-9' + CCP + ').' : 'Cas prévu par le code' + ' : ' + v('', 'article du code qui autorise la modification') + '.';
+    const fondement = calcul.etat === 'sous' && !calcul.baisse ? 'Le total des modifications reste sous ' + calcul.plafond + ' % du montant de départ et sous le seuil européen (articles R. 2194-8 et R. 2194-9' + CCP + ').' : 'Cas prévu par le code' + ' : ' + v('', 'article du code qui autorise la modification') + '.';
     return { id: 'modification', nom: 'Modification du marché', titre: 'Modification du marché (avenant)', blocs: [entete(a, [['Entreprise', v(s.entreprise, 'nom de l’entreprise')], ['Montant de départ', Number(s.montant) > 0 ? euros(s.montant) + ' HT' : v('', 'montant hors taxes')]]),
       h('Ce qui change'), p(v(x.nom, 'ce qui est modifié')), h('Pourquoi'), p(v(x.raison, 'raison de la modification')), h('Conséquence sur le prix'),
       tab([], [['Cette modification', montant ? euros(montant) + ' HT' : v('', 'montant de la modification')], ['Total des modifications', calcul.cumul ? euros(calcul.cumul) + ' HT' : ''], ['Nouveau montant', calcul.total && !calcul.baisse ? euros(calcul.total) + ' HT' : v('', 'nouveau montant')]], [45, 55]),

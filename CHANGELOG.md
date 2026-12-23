@@ -4,6 +4,10 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 
 ## [0.5.0] — 2026-12-23
 ### Ajouté
+- **Une phrase suffit pour commencer.** On écrit l'achat ou le problème avec ses mots. L'outil montre ce qu'il a compris, et ne pose que les questions qui manquent. Sans IA, sans envoi.
+- **Une grande balance à l'accueil** : elle pèse l'achat face au seuil du jour et donne la réponse. Elle prévient si un seuil va bientôt changer.
+- **Annuler l'effacement**, pendant une minute.
+- **Données personnelles** : une question, et l'article qui manque souvent dans les contrats.
 - **« Dépenser moins »** : huit questions avant d'acheter (réparer, partager, prendre d'occasion, réduire…), un essai des points pour voir ce qu'ils valent en euros, et le coût complet sur toute la durée d'usage. Le coût complet peut aussi servir à juger les offres : l'outil l'annonce alors dans le dossier.
 - **Réemploi et recyclé** : dans les achats de l'année, la part atteinte et ce qui manque, pour les dix-sept sortes de produits du décret du 21 février 2024. Les parts changent le 1er janvier 2027.
 - **Une preuve sous chaque règle** : le passage officiel est recopié mot à mot, et surligné dans le texte complet. Une case l'affiche sous chaque étape.
@@ -23,7 +27,7 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - **Un exemple dans chaque case vide**, adapté au type d'achat : toit, voirie, cantine, ménage, espaces verts, mobilier, étude. Il s'efface à la première lettre, se revoit d'un clic, et n'entre jamais dans un document.
 - **Un bouton « Bonnes pratiques »** : 37 conseils de cinq guides publics, sous les cases, au fil de la saisie, avec le guide et la page. L'outil dit aussi ce qu'il repère : une exigence qui se mesure, une date en plein été, un prix à plus de 60 points. À côté, ce que d'autres ont publié au BOAMP.
 - **Trois cahiers officiels au lieu de deux** : le CCAG des prestations intellectuelles est lu. L'outil demande lequel le contrat cite.
-- 164 textes officiels et 14 décisions de justice de plus : 285 textes et 37 décisions.
+- 165 textes officiels et 14 décisions de justice de plus : 286 textes et 37 décisions.
 ### Corrigé avant publication (deux relectures contradictoires, l'une en juriste, l'autre en acheteur)
 - Attestations sociales et fiscales : demandées **avant** la signature. Après, on ne peut plus passer à l'entreprise suivante.
 - Travaux de 100 000 à 140 000 € HT en 2027 : les actes citent la loi du 26 mai 2026, et non l'article R. 2122-8. La liste annuelle n'y remplace pas la publication.
@@ -45,7 +49,10 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - **Convocation** : l'article qui impose cinq jours francs aux intercommunalités est cité. Pour un syndicat mixte ouvert, l'outil renvoie aux statuts.
 - **Références** : quatre numéros du CCAG corrigés, textes récents ajoutés, liens vers les versions consolidées, nom du code à côté de chaque numéro.
 - Formules plus prudentes quand une seule décision de justice est citée.
+- Surveillance des textes : les changements des CCAG n'étaient plus vus, et les fichiers officiels du lundi soir étaient sautés.
+- Contrat : la garantie d'un an cite l'article du cahier choisi.
 ### Modifié
+- **L'accueil s'ouvre directement**, sans fenêtre à fermer. La visite de trois minutes reste proposée. Le champ « Que se passe-t-il ? » est passé en haut de la page ; il cherchait seulement les problèmes, il comprend maintenant aussi les achats.
 - **Des menus bien visibles** : grands onglets avec une icône, menu ouvert en bleu nuit. Préparer, Comparer et Suivre se tiennent, dans l'ordre d'un achat. Sur téléphone, les six menus se voient d'un coup d'œil ; avant, il fallait les faire glisser.
 - L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé.
 - Le fichier de travail garde aussi le suivi et le calendrier. Les anciens fichiers se rouvrent.

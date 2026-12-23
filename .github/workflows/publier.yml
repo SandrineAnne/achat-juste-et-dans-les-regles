@@ -3,7 +3,8 @@ name: Publier le site
 on:
   push:
     branches: [main]
-    paths-ignore: ['docs/**', '*.md']
+    # La relecture (docs/relecture) change le site : le nombre de phrases relues par un juriste y est affiché. Le reste de la documentation, non.
+    paths: ['**', '!docs/**', '!*.md', 'docs/relecture/**', 'CHANGELOG.md']
   workflow_dispatch:
   workflow_call:
     inputs:

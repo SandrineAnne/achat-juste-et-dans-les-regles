@@ -51,7 +51,7 @@ function test_les_documents_citent_le_bon_code() {
     docs.push(...T.documentsPour(a, type), ...Object.keys(K.DOCS).concat('retrait', 'reception', 'modification', 'explications').map(id => K.courrier(id, a, s, '2026-12-23')), B.deliberationAvant(a), B.deliberationApres(a, { entreprises: [] }), B.decision(a, { entreprises: [] }));
   }
   const cites = new Set(); for (const d of docs) for (const m of JSON.stringify(d).matchAll(/articles? ((?:[LRD]\. )?\d[\d-]*(?:(?:, | et )(?:[LRD]\. )?\d[\d-]*)*)(?: du (code .{0,70}))?/g)) for (const r of m[1].split(/, | et /)) cites.add(r + '|' + (m[2] || ''));
-  assert(cites.size > 30); tout([...cites], k => { const [r, code] = k.split('|'); if (!/^[LRD]\. /.test(r)) return false; const t = X.parRef(r); return !t ? r + ' absent de la base' : code && !code.startsWith(t.code.charAt(0).toLowerCase() + t.code.slice(1)) && r + ' : « ' + code + ' » au lieu de « ' + t.code + ' »'; });
+  assert(cites.size > 30); tout([...cites], k => { const [r, code] = k.split('|'); if (!/^[LRD]\. /.test(r)) return false; const t = X.parRef(r); return !t ? r + ' absent de la base' : code && !code.startsWith((t.code.charAt(0).toLowerCase() + t.code.slice(1)).replace(/'/g, '’')) && r + ' : « ' + code + ' » au lieu de « ' + t.code + ' »'; });
 }
 // Texte publié qui s'applique dans quelques jours : admis seulement si la phrase qui le cite donne la date.
 const A_VENIR = { 'L. 8222-1-1': '25 décembre 2026', 'L. 8222-2': '' };

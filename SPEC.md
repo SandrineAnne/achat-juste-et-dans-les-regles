@@ -73,7 +73,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-42 — La page n'appelle jamais Internet. Dans la version installée, seul le navigateur récupère la nouvelle version, depuis le site de l'outil ; elle est proposée, puis prise au prochain démarrage ou au clic, jamais pendant un travail en cours.
 - RG-43 — Une liste épuisée se dit : quand le calendrier des vacances embarqué est terminé, l'outil l'écrit avec sa date de fin au lieu de faire disparaître le repère.
 
-- RG-44 — L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé ; les problèmes et l'année ont leur entrée.
+- RG-44 — L'accueil commence par une phrase libre (RG-73), puis suit la vie d'un achat : un besoin, des réponses, un contrat signé ; les problèmes et l'année ont leur entrée.
 - RG-45 — Dans « Que faire si… ? », chaque étape cite un texte ou une décision de la base ; sinon elle est affichée comme conseil pratique et ne contient ni délai ni obligation. Ce qui dépend d'une réponse inconnue n'est pas deviné. Quand aucun texte n'est trouvé, l'outil le dit.
 - RG-46 — Chaque courrier de situation garde ses zones vides visibles ; une mise en demeure invite toujours l'entreprise à présenter ses observations ; la déclaration de lien avec une entreprise se remplit à la main et n'est pas gardée.
 - RG-47 — Chaque date du suivi affiche le texte qui la fixe. Le paiement est dû trente jours après la réception, ou après l'exécution si elle est plus tardive ; le délai ne s'interrompt qu'une fois.
@@ -85,7 +85,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-53 — La page pour décider reprend ce qui est déjà saisi, en une page, avec les vérifications qui restent.
 - RG-54 — Dans les achats de l'année, le regroupement appartient à l'agent ; l'outil additionne et compare au seuil de la date du dernier achat. Il ne qualifie pas une irrégularité.
 - RG-55 — L'export pour tableur neutralise les cellules qui commencent par un signe de calcul.
-- RG-56 — Le parcours « première fois » pose une question par écran, avec un exemple inventé, et remplit le même achat que le parcours complet. « Je ne sais pas encore » laisse la zone à compléter.
+- RG-56 — Le parcours « première fois » pose une question par écran, avec un exemple inventé, et remplit le même achat que le parcours complet. Il saute ce que la phrase d'accueil a déjà donné (RG-75). « Je ne sais pas encore » laisse la zone à compléter.
 - RG-57 — Le fichier de travail contient aussi le suivi, le calendrier et « Dépenser moins » ; à la lecture, seules les clés connues sont reprises, en texte ou en nombre.
 
 Garde-fous contre l'invention :
@@ -109,11 +109,19 @@ Exemples et bonnes pratiques :
 - RG-71 — Un conseil vient d'un guide public, dit avec les mots de l'outil, avec le guide, sa date et la page. Il n'énonce aucune obligation : une règle de droit garde sa preuve (RG-58).
 - RG-72 — Un constat (« 2 lignes se mesurent déjà ») décrit ce qui est écrit, sans noter ni bloquer. Un avis du BOAMP est montré comme un usage, jamais comme un modèle.
 
+Ouverture :
+- RG-73 — Une phrase libre suffit pour commencer. Elle est lue sur place, par des listes de mots, sans IA ni envoi. Elle mène à un achat, à une situation, à la comparaison ou au suivi.
+- RG-74 — Ce qui est compris s'affiche morceau par morceau et se retire. Ce qui n'est pas écrit n'est jamais supposé : un prix toutes taxes comprises n'est pas converti, un montant annuel sans durée n'est pas multiplié. Une phrase non comprise le dit.
+- RG-75 — Après la phrase, seules les questions utiles sont posées. Le montant et les achats liés se revoient toujours.
+- RG-76 — La balance compare l'achat au seuil du jour, avec la même table que la démarche (RG-02). Si un seuil déjà publié change la réponse, la date est dite.
+- RG-77 — Un effacement s'annule pendant une minute. Ensuite, plus rien n'existe.
+- RG-78 — Si l'entreprise reçoit des données sur des personnes, le contrat contient un article à compléter et à faire relire par le délégué à la protection des données.
+
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
 - Données embarquées : fichiers publics (Insee, DILA, DGCL, Union européenne, ministères de l'Économie, de la Culture et de l'Éducation nationale), voir `docs/mise-a-jour.md`
 - Sorties : Word (.docx), .json, .md, agenda (.ics), tableur (.csv)
-- Stockage : aucun (seule la première ouverture de l'aide est notée dans le navigateur)
+- Stockage : aucun (rien n’est noté dans le navigateur, sauf l’affichage de l’aide)
 - Sensibilité : offres couvertes par le secret des affaires ; noms d'interlocuteurs
 - Logiciels en jeu : aucun
 
@@ -147,6 +155,9 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 
 - CA-18 (RG-49) — Une étude livrée le 1er février 2027, contrat citant le CCAG des prestations intellectuelles : réponse au plus tard le 1er avril. Le même contrat citant celui des services : le 16 février.
 - CA-19 (RG-69) — Une case vide montre un exemple de cantine pour une cantine ; le document garde sa zone jaune.
+- CA-21 (RG-73) — « L'entreprise ne vient plus » mène à la mise en demeure ; les titres des 36 situations sont tous reconnus.
+- CA-22 (RG-74) — « Des chaises, 4 000 euros TTC » ne remplit aucun montant.
+- CA-23 (RG-76) — Le 31 décembre 2026, 120 000 € de travaux donnent « consultation » et annoncent le changement du lendemain ; le 1er janvier 2027, « des devis suffisent ».
 - CA-20 (RG-72) — Prix à 61 points sur 100 : « À regarder ». À 60 : rien à signaler.
 
 ## 9. Hors périmètre
