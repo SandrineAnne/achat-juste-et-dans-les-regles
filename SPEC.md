@@ -1,4 +1,4 @@
-# SPEC — Achat juste — v0.5
+# SPEC — Achat juste — v0.6
 Statut : prototype à faire essayer par des communes volontaires
 Source : échanges avec l'émettrice du besoin et réactions publiques à un post LinkedIn sur les outils gratuits
 

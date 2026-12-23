@@ -161,7 +161,9 @@
   const SIGNE = '\u2060', copie = (x, f, sauf = []) => (typeof x === 'string' ? f(x) : Array.isArray(x) ? x.map(y => copie(y, f, sauf)) : x && typeof x === 'object' && !(ArrayBuffer.isView(x) || x instanceof Map) ? Object.fromEntries(Object.entries(x).map(([k, y]) => [k, sauf.includes(k) ? y : copie(y, f, sauf)])) : x);
   const proteger = x => copie(x, t => t.replace(/ommune/g, 'omm' + SIGNE + 'une'), ['documents', 'table', 'genre']);
   const accorder = (doc, genre) => copie(doc, t => t.split(/(\[À COMPLÉTER : [^\]]+\])/).map(m => (m.startsWith('[À COMPLÉTER') ? m : m.replace(/([Ll]a )commune(?![\p{L}])/gu, '$1' + genre))).join('').split(SIGNE).join(''));
-  const selonAcheteur = f => (a, ...suite) => { if (!a.genre || a.genre === 'commune') return f(a, ...suite); const d = f(proteger(a), ...suite.map(proteger)); return Array.isArray(d) ? d.map(x => accorder(x, a.genre)) : accorder(d, a.genre); };
+  // Un mot qui ne désigne pas un acheteur (« achat », venu de la phrase d'accueil) laisse « la commune ».
+  const ACHETEUR = /^(?:communauté|métropole|personne publique)/;
+  const selonAcheteur = f => (a, ...suite) => { if (!ACHETEUR.test(a.genre || '')) return f(a, ...suite); const d = f(proteger(a), ...suite.map(proteger)); return Array.isArray(d) ? d.map(x => accorder(x, a.genre)) : accorder(d, a.genre); };
 
   // Le coût complet s'annonce dans le dossier : mêmes données et même méthode pour tous (R. 2152-10). Module chargé à l'appel : il dépend de celui-ci.
   const coutDemande = a => (a.coutComplet === 'oui' ? [(nodeReq ? require('./mieux.js') : racine.AJ.mieux).cadreCout(a)] : []);

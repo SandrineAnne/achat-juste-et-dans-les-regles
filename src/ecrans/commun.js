@@ -1,6 +1,6 @@
 /* Achat juste — éléments d'écran communs. Tout texte passe par textContent : rien d'importé n'est interprété comme du HTML. */
 'use strict';
-const APP_VERSION = '0.6.0', VERSION_OUTIL = APP_VERSION;
+const APP_VERSION = '0.6.1', VERSION_OUTIL = APP_VERSION;
 const $ = id => document.getElementById(id);
 const etat = { parcours: '', etape: 0, achat: {}, comp: {}, suivi: {}, cal: {}, annee: null, docs: null, avantFeuille: null };
 

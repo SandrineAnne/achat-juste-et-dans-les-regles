@@ -2,6 +2,12 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.6.1] — 2026-12-23
+### Corrigé
+- **À l'accueil**, la lettre montrée pendant la saisie d'une phrase disait « la achat fixe les modalités » au lieu de « la commune ». Les documents à télécharger n'étaient pas touchés.
+### Ajouté
+- **Le guide en images** : un parcours par page, à lire en ligne ou à envoyer en PDF.
+
 ## [0.6.0] — 2026-12-23
 ### Corrigé
 - **Masquage** : des noms passaient sans alerte (« Paul Durand, gérant », un nom repris seul à la page suivante, un sous-traitant cité deux fois), ainsi que des prix écrits « 98 450.00 » ou « € 98 450 ».
