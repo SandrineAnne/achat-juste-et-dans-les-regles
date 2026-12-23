@@ -133,3 +133,178 @@ Les résultats des études et échanges préalables peuvent être utilisés par 
 Dans le périmètre d'un site patrimonial remarquable, sont soumis à une autorisation préalable les travaux susceptibles de modifier l'état des parties extérieures des immeubles bâtis, y compris du second œuvre, ou des immeubles non bâtis.
 Sont également soumis à une autorisation préalable les travaux susceptibles de modifier l'état des éléments d'architecture et de décoration, immeubles par nature ou effets mobiliers attachés à perpétuelle demeure, au sens des articles 524 et 525 du code civil, lorsque ces éléments, situés à l'extérieur ou à l'intérieur d'un immeuble, sont protégés par le plan de sauvegarde et de mise en valeur. Pendant la phase de mise à l'étude du plan de sauvegarde et de mise en valeur, sont soumis à une autorisation préalable les travaux susceptibles de modifier l'état des parties intérieures du bâti.
 L'autorisation peut être refusée ou assortie de prescriptions lorsque les travaux sont susceptibles de porter atteinte à la conservation ou à la mise en valeur du site patrimonial remarquable.
+@@ CCP|L2152-3|LEGIARTI000037703651|2019-04-01
+Une offre inacceptable est une offre dont le prix excède les crédits budgétaires alloués au marché, déterminés et établis avant le lancement de la procédure.
+@@ CCP|L2152-4|LEGIARTI000037703653|2019-04-01
+Une offre inappropriée est une offre sans rapport avec le marché parce qu'elle n'est manifestement pas en mesure, sans modification substantielle, de répondre au besoin et aux exigences de l'acheteur qui sont formulés dans les documents de la consultation.
+@@ CCP|R2185-1|LEGIARTI000037729917|2019-04-01
+L'acheteur peut, à tout moment, déclarer une procédure sans suite.
+@@ CCP|R2185-2|LEGIARTI000037729915|2019-04-01
+Lorsqu'il déclare une procédure sans suite, l'acheteur communique dans les plus brefs délais les motifs de sa décision de ne pas attribuer le marché ou de recommencer la procédure aux opérateurs économiques y ayant participé.
+@@ CCP|R2151-4|LEGIARTI000037730539|2019-04-01
+Le délai de réception des offres est prolongé dans les cas suivants :
+1° Lorsqu'un complément d'informations, nécessaire à l'élaboration de l'offre, demandé en temps utile par l'opérateur économique, n'est pas fourni dans les délais prévus à l'article R. 2132-6 ;
+2° Lorsque des modifications importantes sont apportées aux documents de la consultation.
+La durée de la prolongation est proportionnée à l'importance des informations demandées ou des modifications apportées.
+@@ CCP|R2151-5|LEGIARTI000037730537|2019-04-01
+Les offres reçues hors délai sont éliminées.
+@@ CCP|R2144-7|LEGIARTI000037730561|2019-04-01
+Si un candidat ou un soumissionnaire se trouve dans un cas d'exclusion, ne satisfait pas aux conditions de participation fixées par l'acheteur, produit, à l'appui de sa candidature, de faux renseignements ou documents, ou ne peut produire dans le délai imparti les documents justificatifs, les moyens de preuve, les compléments ou explications requis par l'acheteur, sa candidature est déclarée irrecevable et le candidat est éliminé.
+Dans ce cas, lorsque la vérification des candidatures intervient après la sélection des candidats ou le classement des offres, le candidat ou le soumissionnaire dont la candidature ou l'offre a été classée immédiatement après la sienne est sollicité pour produire les documents nécessaires. Si nécessaire, cette procédure peut être reproduite tant qu'il subsiste des candidatures recevables ou des offres qui n'ont pas été écartées au motif qu'elles sont inappropriées, irrégulières ou inacceptables.
+@@ CCP|R2194-1|LEGIARTI000037729565|2019-04-01
+Le marché peut être modifié lorsque les modifications, quel que soit leur montant, ont été prévues dans les documents contractuels initiaux sous la forme de clauses de réexamen, dont des clauses de variation du prix ou d'options claires, précises et sans équivoque.
+Ces clauses indiquent le champ d'application et la nature des modifications ou options envisageables ainsi que les conditions dans lesquelles il peut en être fait usage.
+@@ CCP|R2194-2|LEGIARTI000037729561|2019-04-01
+Le marché peut être modifié lorsque, sous réserve de la limite fixée à l'article R. 2194-3, des travaux, fournitures ou services supplémentaires, quel que soit leur montant, sont devenus nécessaires et ne figuraient pas dans le marché initial, à la condition qu'un changement de titulaire soit impossible pour des raisons économiques ou techniques tenant notamment à des exigences d'interchangeabilité ou d'interopérabilité avec les équipements, services ou installations existants achetés dans le cadre du marché initial.
+@@ CCP|R2194-3|LEGIARTI000037729559|2019-04-01
+Lorsque le marché est conclu par un pouvoir adjudicateur, le montant de la modification prévue à l'article R. 2194-2 ne peut être supérieur à 50 % du montant du marché initial.
+Lorsque plusieurs modifications successives sont effectuées, cette limite s'applique au montant de chaque modification.
+Ces modifications successives ne doivent pas avoir pour objet de contourner les obligations de publicité et de mise en concurrence.
+@@ CCP|R2194-5|LEGIARTI000037729553|2019-04-01
+Le marché peut être modifié lorsque la modification est rendue nécessaire par des circonstances qu'un acheteur diligent ne pouvait pas prévoir.
+Dans ce cas, les dispositions des articles R. 2194-3 et R. 2194-4 sont applicables.
+@@ CCP|R2194-7|LEGIARTI000037729545|2019-04-01
+Le marché peut être modifié sans nouvelle procédure de mise en concurrence lorsque les modifications, quel que soit leur montant, ne sont pas substantielles.
+Pour l'application de l'article L. 2194-1, une modification est substantielle, notamment, lorsque au moins une des conditions suivantes est remplie :
+1° Elle introduit des conditions qui, si elles avaient été incluses dans la procédure de passation initiale, auraient attiré davantage d'opérateurs économiques ou permis l'admission d'autres opérateurs économiques ou permis le choix d'une offre autre que celle retenue ;
+2° Elle modifie l'équilibre économique du marché en faveur du titulaire d'une manière qui n'était pas prévue dans le marché initial ;
+3° Elle modifie considérablement l'objet du marché ;
+4° Elle a pour effet de remplacer le titulaire initial par un nouveau titulaire en dehors des hypothèses prévues à l'article R. 2194-6.
+@@ CCP|R2194-8|LEGIARTI000037729541|2019-04-01
+Le marché peut être modifié lorsque le montant de la modification est inférieur aux seuils européens qui figurent dans l'avis annexé au présent code et à 10 % du montant du marché initial pour les marchés de services et de fournitures ou à 15 % du montant du marché initial pour les marchés de travaux, sans qu'il soit nécessaire de vérifier si les conditions prévues à l'article R. 2194-7 sont remplies.
+Les dispositions de l'article R. 2194-4 sont applicables au cas de modification prévue au présent article.
+@@ CCP|R2194-9|LEGIARTI000037729539|2019-04-01
+Lorsque plusieurs modifications successives relevant de l'article R. 2194-8 sont effectuées, l'acheteur prend en compte leur montant cumulé.
+@@ CCP|R2191-32|LEGIARTI000037729813|2019-04-01
+La retenue de garantie a pour seul objet de couvrir les réserves formulées à la réception des prestations du marché et, le cas échéant, celles formulées pendant le délai de garantie lorsque les malfaçons n'étaient pas apparentes ou que leurs conséquences n'étaient pas identifiables au moment de la réception.
+@@ CCP|R2191-35|LEGIARTI000037729807|2019-04-01
+Lorsque le marché prévoit une retenue de garantie, celle-ci est remboursée dans un délai de trente jours à compter de la date d'expiration du délai de garantie.
+Toutefois, si des réserves ont été notifiées au créancier pendant le délai de garantie et si elles n'ont pas été levées avant l'expiration de ce délai, la retenue de garantie est remboursée dans un délai de trente jours après la date de leur levée.
+@@ CCP|R2191-36|LEGIARTI000037729803|2019-04-01
+Le titulaire du marché a la possibilité, pendant toute la durée du marché, de substituer à la retenue de garantie une garantie à première demande ou, si l'acheteur ne s'y oppose pas, une caution personnelle et solidaire.
+L'objet de cette garantie de substitution est identique à celui de la retenue de garantie qu'elle remplace.
+@@ CCP|R2192-12|LEGIARTI000037729703|2019-04-01
+Sous réserve des dispositions prévues aux articles R. 2192-13, R. 2192-17 et R. 2192-18, le délai de paiement court à compter de la date de réception de la demande de paiement par le pouvoir adjudicateur ou, si le marché le prévoit, par le maître d'œuvre ou toute autre personne habilitée à cet effet.
+@@ CCP|R2192-13|LEGIARTI000037729701|2019-04-01
+Lorsque la date de réception de la demande de paiement est incertaine ou antérieure à la date d'exécution des prestations, le délai de paiement court à compter de la date d'exécution des prestations.
+@@ CCP|R2192-27|LEGIARTI000037729663|2019-04-01
+Lorsque la demande de paiement ne comporte pas l'ensemble des pièces et des mentions prévues par la loi ou par le marché ou que celles-ci sont erronées ou incohérentes, le délai de paiement peut être interrompu une seule fois par le pouvoir adjudicateur.
+Pour les pouvoirs adjudicateurs dotés d'un comptable public, cette interruption ne peut intervenir qu'avant l'ordonnancement de la dépense.
+@@ CCP|R2192-28|LEGIARTI000037729661|2019-04-01
+L'interruption du délai de paiement mentionnée à l'article R. 2192-27 fait l'objet d'une notification au créancier par tout moyen permettant d'attester une date certaine de réception.
+Cette notification précise les raisons imputables au créancier qui s'opposent au paiement, ainsi que les pièces à fournir ou à compléter.
+@@ CCP|R2192-29|LEGIARTI000037729659|2019-04-01
+A compter de la réception de la totalité des pièces et mentions prévues à l'article R. 2192-27, un nouveau délai de paiement est ouvert. Ce délai est de trente jours ou égal au solde restant à courir à la date de réception de la notification de l'interruption si ce solde est supérieur à trente jours.
+@@ CCP|R2192-31|LEGIARTI000037729653|2019-04-01
+Le taux des intérêts moratoires mentionnés à l'article L. 2192-13 est égal au taux d'intérêt appliqué par la Banque centrale européenne à ses opérations principales de refinancement les plus récentes, en vigueur au premier jour du semestre de l'année civile au cours duquel les intérêts moratoires ont commencé à courir, majoré de huit points de pourcentage.
+@@ CCP|R2192-32|LEGIARTI000038808532|2019-07-22
+Les intérêts moratoires courent à compter du lendemain de l'expiration du délai de paiement ou de l'échéance prévue par le marché jusqu'à la date de mise en paiement du principal incluse.
+@@ CCP|R2193-3|LEGIARTI000037729623|2019-04-01
+Lorsque la déclaration de sous-traitance intervient après la notification du marché, le titulaire remet à l'acheteur contre récépissé ou lui adresse par lettre recommandée avec demande d'avis de réception, un acte spécial de sous-traitance contenant les renseignements mentionnés à l'article R. 2193-1.
+Le titulaire établit en outre qu'aucune cession ni aucun nantissement de créances résultant du marché ne font obstacle au paiement direct du sous-traitant, en produisant, lorsque les dispositions du chapitre Ier du présent titre s'appliquent, soit l'exemplaire unique ou le certificat de cessibilité du marché qui lui a été délivré, soit une attestation ou une mainlevée du bénéficiaire de la cession ou du nantissement de créances.
+@@ CCP|R2193-4|LEGIARTI000037729621|2019-04-01
+L'acceptation du sous-traitant et l'agrément des conditions de paiement sont constatés par la signature de l'acte spécial de sous-traitance. Le silence de l'acheteur gardé pendant vingt-et-un jours à compter de la réception des documents mentionnés à l'article R. 2193-3 vaut également acceptation du sous-traitant et agrément des conditions de paiement.
+@@ CCP|R2193-10|LEGIARTI000037729603|2019-04-01
+Le seuil prévu à l'article L. 2193-10 à partir duquel un sous-traitant qui a été accepté et dont les conditions de paiement ont été agréées est payé directement par l'acheteur est fixé à 600 euros toutes taxes comprises.
+En ce qui concerne les marchés de services, de travaux ou de fournitures nécessitant des travaux de pose ou d'installation ou comportant des prestations de service, passés par les services de la défense, notamment des marchés de réalisation de prototypes, de fabrication, d'assemblage, d'essais, de réparations ou de maintien en condition et de prestations intellectuelles, ce seuil est fixé à 10 % du montant total du marché.
+@@ CGCT|L2121-11|LEGIARTI000006389867|1996-02-24
+Dans les communes de moins de 3 500 habitants, la convocation est adressée trois jours francs au moins avant celui de la réunion.
+En cas d'urgence, le délai peut être abrégé par le maire, sans pouvoir être toutefois inférieur à un jour franc. Le maire en rend compte dès l'ouverture de la séance au conseil municipal qui se prononce sur l'urgence et peut décider le renvoi de la discussion, pour tout ou partie, à l'ordre du jour d'une séance ultérieure.
+@@ CC|1792-3|LEGIARTI000006443534|2005-06-09
+Les autres éléments d'équipement de l'ouvrage font l'objet d'une garantie de bon fonctionnement d'une durée minimale de deux ans à compter de sa réception.
+@@ CC|1792-4-1|LEGIARTI000019017055|2008-06-19
+Toute personne physique ou morale dont la responsabilité peut être engagée en vertu des articles 1792 à 1792-4 du présent code est déchargée des responsabilités et garanties pesant sur elle, en application des articles 1792 à 1792-2, après dix ans à compter de la réception des travaux ou, en application de l'article 1792-3, à l'expiration du délai visé à cet article.
+@@ CJA|L551-13|LEGIARTI000020602079|2009-05-09
+Le président du tribunal administratif, ou le magistrat qu'il délègue, peut être saisi, une fois conclu l'un des contrats mentionnés aux articles L. 551-1 et L. 551-5, d'un recours régi par la présente section.
+@@ CRPA|R*311-12|LEGIARTI000031370407|2016-01-01
+Le silence gardé par l'administration, saisie d'une demande de communication de documents en application de l'article L. 311-1, vaut décision de refus.
+@@ CRPA|R311-13|LEGIARTI000031370409|2016-01-01
+Le délai au terme duquel intervient la décision mentionnée à l'article R. * 311-12 est d'un mois à compter de la réception de la demande par l'administration compétente.
+@@ CU|R*423-23|LEGIARTI000006819920|2007-10-01
+Le délai d'instruction de droit commun est de :
+a) Un mois pour les déclarations préalables ;
+b) Deux mois pour les demandes de permis de démolir et pour les demandes de permis de construire portant sur une maison individuelle, au sens du titre III du livre II du code de la construction et de l'habitation, ou ses annexes ;
+c) Trois mois pour les autres demandes de permis de construire et pour les demandes de permis d'aménager.
+@@ CCP|R2192-17|LEGIARTI000037729691|2019-04-01
+Lorsque le marché prévoit une procédure de vérification de la conformité des prestations, il peut prévoir que le délai de paiement court à compter de la date à laquelle cette conformité est constatée, si cette date est postérieure à la date de réception de la demande de paiement.
+La durée de la procédure de vérification ne peut excéder trente jours. Toutefois, une durée plus longue peut être prévue par le marché, à condition que cela ne constitue pas un abus manifeste à l'égard du créancier, notamment au regard de l'usage ou des bonnes pratiques. A défaut de décision expresse dans ce délai, les prestations sont réputées conformes.
+@@ CCP|R2192-18|LEGIARTI000037729687|2019-04-01
+Si le pouvoir adjudicateur recourt à un maître d'œuvre ou à tout autre prestataire dont l'intervention conditionne le paiement des sommes dues, l'intervention du maître d'œuvre ou du prestataire ne modifie pas le délai de paiement qui s'impose au pouvoir adjudicateur.
+@@ CCP|L2192-14|LEGIARTI000037703789|2019-04-01
+Toute renonciation au paiement des intérêts moratoires est réputée non écrite.
+@@ CCP|R2194-4|LEGIARTI000037729557|2019-04-01
+Pour le calcul du montant de la modification mentionnée à l'article R. 2194-2, l'acheteur tient compte de la mise en œuvre de la clause de variation des prix.
+@@ CCP|R2112-4|LEGIARTI000037730987|2019-04-01
+Un marché peut prévoir une ou plusieurs reconductions à condition que ses caractéristiques restent inchangées et que la mise en concurrence ait été réalisée en prenant en compte sa durée totale.
+Sauf stipulation contraire, la reconduction prévue dans le marché est tacite et le titulaire ne peut s'y opposer.
+@@ CCP|L2112-5|LEGIARTI000037703476|2019-04-01
+La durée du marché est définie en tenant compte de la nature des prestations et de la nécessité d'une remise en concurrence périodique, dans des conditions prévues par décret en Conseil d'Etat, sous réserve des dispositions du présent livre relatives à la durée maximale de certains marchés.
+@@ CCP|L2113-4|LEGIARTI000037703494|2019-04-01
+L'acheteur qui recourt à une centrale d'achat pour la réalisation de travaux ou l'acquisition de fournitures ou de services est considéré comme ayant respecté ses obligations de publicité et de mise en concurrence pour les seules opérations de passation et d'exécution qu'il lui a confiées.
+@@ CCP|L2113-6|LEGIARTI000037703500|2019-04-01
+Des groupements de commandes peuvent être constitués entre des acheteurs afin de passer conjointement un ou plusieurs marchés.
+Un groupement de commandes peut également être constitué, aux mêmes fins, entre un ou plusieurs acheteurs et une ou plusieurs personnes morales de droit privé qui ne sont pas des acheteurs, à condition que chacun des membres du groupement applique, pour les achats réalisés dans le cadre du groupement, les règles prévues par la présente partie.
+@@ CCP|R2151-8|LEGIARTI000037730527|2019-04-01
+Les acheteurs peuvent autoriser la présentation de variantes dans les conditions suivantes :
+1° Pour les marchés passés selon une procédure formalisée :
+a) Lorsque le marché est passé par un pouvoir adjudicateur, les variantes sont interdites sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt ;
+b) Lorsque le marché est passé par une entité adjudicatrice, les variantes sont autorisées sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt ;
+2° Pour les marchés passés selon une procédure adaptée, les variantes sont autorisées sauf mention contraire dans les documents de la consultation.
+@@ CCP|R2143-7|LEGIARTI000037730605|2019-04-01
+L'acheteur accepte comme preuve suffisante attestant que le candidat ne se trouve pas dans un cas d'exclusion mentionné à l'article L. 2141-2, les certificats délivrés par les administrations et organismes compétents. La liste des impôts, taxes, contributions ou cotisations sociales devant donner lieu à délivrance d'un certificat ainsi que la liste des administrations et organismes compétents figurent dans un arrêté du ministre chargé de l'économie annexé au présent code.
+Le candidat établi à l'étranger produit un certificat établi par les administrations et organismes de son pays d'origine ou d'établissement.
+@@ CCP|L2191-4|LEGIARTI000037703753|2019-04-01
+Les marchés passés par les acheteurs mentionnés à l'article L. 2191-1 donnent lieu à des versements à titre d'acomptes dans les conditions prévues par voie réglementaire, dès lors que les prestations ont commencé à être exécutées.
+Le montant d'un acompte ne peut excéder la valeur des prestations auxquelles il se rapporte.
+@@ CCP|R2191-22|LEGIARTI000037729847|2019-04-01
+La périodicité du versement des acomptes est fixée au maximum à trois mois.
+Lorsque le titulaire du marché est une petite ou moyenne entreprise ou un artisan au sens de l'article R. 2151-13, une société coopérative de production, un groupement de producteurs agricoles, une société coopérative d'artisans, une société coopérative d'artistes ou une entreprise adaptée, ce délai est ramené à un mois pour les marchés de travaux, et, sur demande du titulaire du marché, pour les marchés de fournitures et de services.
+@@ CCP|R2192-36|LEGIARTI000037729643|2019-04-01
+Les intérêts moratoires et l'indemnité forfaitaire pour frais de recouvrement sont payés dans un délai de quarante-cinq jours suivant la mise en paiement du principal.
+@@ CCP|R2193-12|LEGIARTI000037729599|2019-04-01
+Le titulaire dispose d'un délai de quinze jours à compter de la date de réception ou du récépissé mentionnés à l'article R. 2193-11 pour donner son accord ou notifier un refus, d'une part, au sous-traitant et, d'autre part, à l'acheteur.
+@@ CGCT|L2122-26|LEGIARTI000006389969|1996-02-24
+Dans le cas où les intérêts du maire se trouvent en opposition avec ceux de la commune, le conseil municipal désigne un autre de ses membres pour représenter la commune, soit en justice, soit dans les contrats.
+@@ CC|2241|LEGIARTI000019017098|2008-06-19
+La demande en justice, même en référé, interrompt le délai de prescription ainsi que le délai de forclusion.
+Il en est de même lorsqu'elle est portée devant une juridiction incompétente ou lorsque l'acte de saisine de la juridiction est annulé par l'effet d'un vice de procédure.
+@@ CCP|R2162-4|LEGIARTI000043970202|2021-08-26
+Les accords-cadres peuvent être conclus :
+1° Soit avec un minimum et un maximum en valeur ou en quantité ;
+2° Soit avec seulement un maximum en valeur ou en quantité.
+@@ CCP|R2162-13|LEGIARTI000037730335|2019-04-01
+Les bons de commande sont des documents écrits adressés aux titulaires de l'accord-cadre qui précisent celles des prestations, décrites dans l'accord-cadre, dont l'exécution est demandée et en déterminent la quantité.
+@@ CCP|R2152-9|LEGIARTI000037730479|2019-04-01
+Le coût du cycle de vie couvre, dans la mesure où ils sont pertinents, tout ou partie des coûts suivants du cycle de vie d'un produit, d'un service ou d'un ouvrage :
+1° Les coûts supportés par l'acheteur ou par d'autres utilisateurs, tels que :
+a) Les coûts liés à l'acquisition ;
+b) Les coûts liés à l'utilisation comme la consommation d'énergie et d'autres ressources ;
+c) Les frais de maintenance ;
+d) Les coûts liés à la fin de vie comme les coûts de collecte et de recyclage ;
+2° Les coûts imputés aux externalités environnementales et liés au produit, au service ou à l'ouvrage pendant son cycle de vie, à condition que leur valeur monétaire puisse être déterminée et vérifiée. Ces coûts peuvent inclure le coût des émissions de gaz à effet de serre et d'autres émissions polluantes ainsi que d'autres coûts d'atténuation du changement climatique.
+@@ CCP|R2152-10|LEGIARTI000037730477|2019-04-01
+Lorsque l'acheteur évalue les coûts selon une approche fondée sur le cycle de vie, il indique dans les documents de la consultation les données que doivent fournir les soumissionnaires et la méthode qu'il utilisera pour déterminer le coût du cycle de vie sur la base de ces données.
+La méthode utilisée pour évaluer les coûts imputés aux externalités environnementales respecte l'ensemble des conditions suivantes :
+a) Elle se fonde sur des critères non-discriminatoires et vérifiables de façon objective ;
+b) Elle est accessible à toutes les parties intéressées ;
+c) Elle implique que les données requises puissent être fournies moyennant un effort raisonnable consenti par des opérateurs économiques normalement diligents.
+@@ CCP|R2194-10|LEGIARTI000037729535|2019-04-01
+Dans les cas prévus aux articles R. 2194-2 et R. 2194-5, lorsque le marché a été passé selon une procédure formalisée, l'acheteur publie un avis de modification.
+Cet avis est publié au Journal officiel de l'Union européenne dans les conditions fixées aux articles R. 2131-19 et R. 2131-20, conformément au modèle fixé par le règlement de la Commission européenne établissant les formulaires standards pour la publication d'avis dans le cadre de la passation de marchés.
+@@ CCP|R2181-3|LEGIARTI000038327414|2019-04-01
+La notification prévue à l'article R. 2181-1 mentionne les motifs du rejet de la candidature ou de l'offre.
+Lorsque la notification de rejet intervient après l'attribution du marché, l'acheteur communique en outre :
+1° Le nom de l'attributaire ainsi que les motifs qui ont conduit au choix de son offre ;
+2° La date à compter de laquelle il est susceptible de signer le marché dans le respect des dispositions de l'article R. 2182-1.
+@@ CCP|R2182-1|LEGIARTI000037729989|2019-04-01
+Pour les marchés passés selon une procédure formalisée, un délai minimal de onze jours est respecté entre la date d'envoi de la notification prévue aux articles R. 2181-1 et R. 2181-3 et la date de signature du marché par l'acheteur.
+Ce délai minimal est porté à seize jours lorsque cette notification n'a pas été transmise par voie électronique.
+@@ CCP|L2151-2|LEGIARTI000054136465|2026-05-28
+Pour les marchés passés selon une procédure formalisée, la présentation des variantes est autorisée sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt. Pour les marchés passés selon une procédure adaptée, la présentation des variantes est autorisée sauf mention contraire dans les documents de la consultation.
+@@ C.com|L631-21|LEGIARTI000006238342|2006-01-01
+Les dispositions du chapitre VII du titre II sont applicables au plan de redressement.
+Pendant la période d'observation, l'activité est poursuivie par le débiteur qui exerce les prérogatives dévolues à l'administrateur par l'article L. 631-17 et procède aux notifications prévues au second alinéa du II de l'article L. 631-19.
+Le mandataire judiciaire exerce les fonctions dévolues à l'administrateur par les deuxième et troisième alinéas de l'article L. 631-10.
+@@ CT|L4412-2|LEGIARTI000033013763|2016-08-10
+En vue de renforcer le rôle de surveillance dévolu aux agents de contrôle de l'inspection du travail, le donneur d'ordre, le maître d'ouvrage ou le propriétaire d'immeubles par nature ou par destination, d'équipements, de matériels ou d'articles y font rechercher la présence d'amiante préalablement à toute opération comportant des risques d'exposition des travailleurs à l'amiante. Cette recherche donne lieu à un document mentionnant, le cas échéant, la présence, la nature et la localisation de matériaux ou de produits contenant de l'amiante. Ce document est joint aux documents de la consultation remis aux entreprises candidates ou transmis aux entreprises envisageant de réaliser l'opération.
+Les conditions d'application ou d'exemption, selon la nature de l'opération envisagée, du présent article sont déterminées par décret en Conseil d'Etat.

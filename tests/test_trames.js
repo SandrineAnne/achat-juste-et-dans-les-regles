@@ -1,6 +1,6 @@
 // RG-03, RG-04, RG-05, RG-17, RG-20, RG-22, RG-25, RG-26 et relectures RG-15, RG-16, RG-21
 const assert = require('assert'), T = require('../src/coeur/trames.js'), C = require('../src/coeur/controles.js'), W = require('../src/coeur/word.js'), R = require('../src/coeur/trace.js');
-const plein = { commune: 'Commune de Valmorin', adresse: '1 place des Essais', objet: 'Réfection du toit de l’école', lieu: 'École', nature: 'travaux', famille: 'batiment', montant: 120000, total: 120000, contexte: 'Fuites', attendu: 'Déposer\nPoser', delai: '8 semaines', duree: '6 mois', dateLimite: '2027-02-28', heureLimite: '12 h', dateQuestions: '2027-02-15', courriel: 'mairie@exemple.invalid', contact: 'Secrétariat', signataire: 'Le maire', profil: 'profil.exemple.invalid', raisonLots: 'une seule prestation', capacites: 'Références', tribunal: 'Tribunal administratif', indice: 'BT01', avance: '10 %', conditionEnv: 'Tri des déchets', type: 'consultation', // nodate
+const plein = { commune: 'Commune de Valmorin', adresse: '1 place des Essais', objet: 'Réfection du toit de l’école', lieu: 'École', nature: 'travaux', famille: 'batiment', montant: 120000, total: 120000, contexte: 'Fuites', attendu: 'Déposer\nPoser', delai: '8 semaines', duree: '6 mois', dateLimite: '2027-02-28', heureLimite: '12 h', dateQuestions: '2027-02-15', courriel: 'mairie@exemple.invalid', contact: 'Secrétariat', signataire: 'Le maire', profil: 'profil.exemple.invalid', casLots: 'unique', raisonLots: 'une seule prestation', validite: 90, preparation: '2 semaines', capacites: 'Références', tribunal: 'Tribunal administratif', indice: 'BT01', avance: '10 %', conditionEnv: 'Tri des déchets', type: 'consultation', // nodate
   criteres: [{ nom: 'Prix', points: 50, prix: true }, { nom: 'Méthode', points: 40, sous: 'Phasage, sécurité' }, { nom: 'Environnement', points: 10, sous: 'Déchets', env: true }], quantites: [{ designation: 'Tuiles', unite: 'm²', quantite: 420 }] };
 const texte = (a, t) => T.documentsPour(a, t).map(d => d.titre + '\n' + T.texteDe(d)).join('\n');
 function test_rg03_devis_sans_procedure() {
@@ -21,7 +21,7 @@ function test_rg17_criteres_sous_criteres_points() {
 }
 function test_contrat_penalites_et_derogation() {
   const sans = T.texteDe(T.contrat(plein)), avec = T.texteDe(T.contrat({ ...plein, penalite: '80 €' }));
-  assert(sans.includes('1/3 000') && /Dérogations au CCAG-Travaux\nAucune\./.test(sans));
+  assert(sans.includes('1/3 000') && sans.includes('Aucune autre dérogation.'));
   assert(avec.includes('80 €') && avec.includes('déroge à l’article 19.2.3 du CCAG-Travaux'));
   assert(T.texteDe(T.contrat({ ...plein, nature: 'services', famille: 'etude' })).includes('CCAG-Prestations intellectuelles'));
 }

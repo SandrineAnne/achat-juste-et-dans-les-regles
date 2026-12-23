@@ -33,6 +33,15 @@ def test_sans_proposer_rien_ne_change():
 def test_changement_futur_et_abrogation():
     a = un(); d = monde({'x/article/a.xml': article(N, 'R2122-8', 'VIGUEUR_DIFF', '2099-01-01', '2999-01-01', 'Plus tard.', [a['id'], N])}, {}); code, r = lancer(d, '--proposer'); assert code == 3 and 'qui vont changer' in r and a['id'] in base(d), r
     d = monde({'x/article/a.xml': article(a['id'], 'R2122-8', 'ABROGE', a['depuis'], '2026-12-22', a['texte'], [a['id']])}, {}); code, r = lancer(d); assert code == 3 and 'abrog' in r, r
+def test_le_fichier_du_soir_n_est_pas_saute(): # le robot passe le matin, la DILA publie le soir du même jour
+    a = un(); d = monde({'x/article/a.xml': article(N, 'R2122-8', 'VIGUEUR', '2026-12-22', '2999-01-01', 'Autre.', [a['id'], N])}, {}, '20261222'); code, r = lancer(d); assert code == 3 and 'Articles changés' in r, r
+def test_un_cahier_change(): # CCAG : l'outil n'en garde que des extraits, plusieurs par article
+    l = [x for x in base_du_projet().values() if x['ref'] in ('CCAG-Travaux, art. 52.1', 'CCAG-Travaux, art. 52.2')]; i = l[0]['id'].split('#')[0]; assert len(l) == 2 and all(x['id'].startswith(i + '#') for x in l)
+    entier = 'Article 52. ' + ' '.join(x['texte'] for x in l); d = monde({'x/article/a.xml': article(i, '52', 'VIGUEUR', '2021-04-01', '2999-01-01', entier, [i])}, {}); code, r = lancer(d); assert code == 0, r
+    d = monde({'x/article/a.xml': article(N, '52', 'VIGUEUR', '2026-12-22', '2999-01-01', l[0]['texte'] + ' Suite inventée.', [i, N])}, {}); avant = base(d); code, r = lancer(d, '--proposer'); assert code == 3 and 'CCAG-Travaux, art. 52.1' in r and 'CCAG-Travaux, art. 52.2' in r and 'passage inchangé' in r and base(d) == avant, r
+    d = monde({'legi/TNC/LEGITEXT000043315621/article/b.xml': article(N, '60', 'VIGUEUR', '2099-01-01', '2999-01-01', 'Article ajouté, inventé.', [N])}, {}); code, r = lancer(d); assert code == 3 and 'CCAG-Travaux' in r and 'article 60' in r, r
+def test_texte_publie_mais_pas_encore_applicable(): # déjà connu de l'outil : rien à signaler
+    a = next(x for x in base_du_projet().values() if x['ref'] == 'L. 8222-1-1'); d = monde({'x/article/a.xml': article(a['id'], 'L8222-1-1', 'VIGUEUR_DIFF', a['depuis'], '2999-01-01', a['texte'], [a['id']])}, {}); code, r = lancer(d); assert code == 0, r
 def test_journal_officiel():
     x = lambda t: f'<T><ID>JORFTEXT000099999999</ID><NATURE>AVIS</NATURE><DATE_PUBLI>2026-12-23</DATE_PUBLI><TITREFULL>{t}</TITREFULL></T>'
     code, r = lancer(monde({}, {'x/texte/version/a.xml': x('Avis relatif aux seuils de procédure (inventé)')})); assert code == 3 and 'seuils de procédure (inventé)' in r, r

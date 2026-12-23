@@ -216,6 +216,9 @@
     return r.sort((x, y) => y.date.localeCompare(x.date));
   }
 
+  // RG-54 : tous les achats publiés par cet acheteur, pour remplir la liste de l'année sans recopier.
+  function achatsDe(a, depuis) { const m = marches(), r = []; if (!a || !a.rang) return r; for (let i = 0; i < m.n; i++) if (m.qui[i] === a.rang && jour(m.date[i]) >= depuis) r.push(fiche(i)); return r.sort((x, y) => y.date.localeCompare(x.date)); }
+
   // ——— RG-38 : avis de procédure adaptée publiés au BOAMP ———
   const avisPlies = () => une('avisPlies', () => colonnes('avis')[8].map(o => ' ' + plier(o) + ' '));
   const PRIX = /^(?:le |les )?(?:crit[eè]re )?(?:prix|co[uû]t|montant|tarif|offre de prix|valeur financi|valeur [ée]conomique)/i;
@@ -239,7 +242,7 @@
   const siretValide = s => { const n = String(s || '').replace(/\D/g, ''); return n.length === 14 && (luhn(n) || (n.startsWith('356000000') && [...n].reduce((t, c) => t + Number(c), 0) % 5 === 0)); };
   const ecrireSiret = s => String(s || '').replace(/\D/g, '').replace(/^(\d{3})(\d{3})(\d{3})(\d{5})$/, '$1 $2 $3 $4');
 
-  const api = { brancher, plier, acheteur, chercherAcheteur, communesDuCP, groupementsDe, competencesConfiees, A_REGARDER, chercherCPV, natureCPV, libelleCPV, cleCPV, chercherIndex, comparables, dejaAchetes, patrimoine, vacances, avisSemblables, motsDe, TROP_LARGES, siretValide, ecrireSiret, distance, nombreMarches: () => marches().n, preparerMarches: () => { marchesPlies(); }, tables: T };
+  const api = { brancher, plier, acheteur, chercherAcheteur, communesDuCP, groupementsDe, competencesConfiees, A_REGARDER, chercherCPV, natureCPV, libelleCPV, cleCPV, chercherIndex, comparables, dejaAchetes, achatsDe, patrimoine, vacances, avisSemblables, motsDe, TROP_LARGES, siretValide, ecrireSiret, distance, nombreMarches: () => marches().n, preparerMarches: () => { marchesPlies(); }, tables: T };
   racine.AJ = Object.assign(racine.AJ || {}, { ref: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

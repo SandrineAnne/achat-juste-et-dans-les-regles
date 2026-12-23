@@ -43,17 +43,18 @@ function barresPrix(c) {
   return el('section', { class: 'barres', 'aria-label': 'Prix à l’échelle, dans l’ordre de dépôt' }, l.map(x => barre(x)), estime ? barre(['Estimation', estime], 'estime') : null);
 }
 function vuePrix(critere, dessiner) {
-  const c = comp(), P = AJ.prix, prix = c.entreprises.map(e => e.prix), bas = P.prixAExpliquer(prix), notes = Number(critere.points) > 0 ? P.notesPrix(prix, Number(critere.points)) : null;
+  const c = comp(), P = AJ.prix, complet = etat.achat.coutComplet === 'oui', cout = e => (e.prix == null ? null : Math.round(AJ.mieux.coutComplet({ achat: e.prix / 100, energie: e.energie, entretien: e.entretien, fin: e.fin }, { annees: etat.achat.coutAnnees, kwh: etat.achat.coutKwh }).total * 100)), prix = c.entreprises.map(e => e.prix), bas = P.prixAExpliquer(prix), notes = Number(critere.points) > 0 ? P.notesPrix(complet ? c.entreprises.map(cout) : prix, Number(critere.points)) : null;
   const carte = (e, i) => {
     const poser = texte => { e.prixTexte = texte; e.prix = P.lireMontant(texte); }, reperes = montantsReperes(e);
-    const libelle = champ(e, 'prixTexte', 'Total HT', { apres: () => { e.prix = P.lireMontant(e.prixTexte); } });
+    const libelle = champ(e, 'prixTexte', 'Total HT', { exemple: AJ.exemples.OFFRE.prixTexte, apres: () => { e.prix = P.lireMontant(e.prixTexte); } });
     libelle.querySelector('input').addEventListener('change', dessiner);
     return el('section', { class: 'carte' }, el('h3', {}, nomEntreprise(e)), libelle, e.prixTexte && e.prix == null ? el('p', { class: 'message' }, 'Montant illisible. Exemple attendu : 98 450,00') : null,
       reperes.length ? el('div', {}, el('span', { class: 'aide' }, 'Totaux trouvés dans l’offre. Prenez le total hors taxes :'), el('ul', { class: 'liste-simple' }, reperes.map(x => el('li', {}, el('button', { type: 'button', class: 'lien', onclick: () => { poser(P.afficher(x.montant)); dessiner(); } }, x.ligne), el('span', { class: 'meta' }, ' ' + x.ou))))) : null,
+      complet ? el('div', {}, el('span', { class: 'aide' }, 'Coût complet, annoncé dans le dossier :'), champ(e, 'energie', 'Énergie par an, en kWh', { exemple: AJ.exemples.OFFRE.energie, type: 'number', apres: differer(dessiner, 900) }), champ(e, 'entretien', 'Entretien et consommables par an', { exemple: AJ.exemples.OFFRE.entretien, type: 'number', apres: differer(dessiner, 900) }), champ(e, 'fin', 'Reprise ou élimination à la fin', { exemple: AJ.exemples.OFFRE.fin, type: 'number', apres: differer(dessiner, 900) }), e.prix != null ? el('p', {}, 'Coût sur ' + (etat.achat.coutAnnees || '…') + ' ans : ', el('strong', {}, P.afficher(cout(e)))) : null) : null,
       notes && notes[i] != null ? el('p', {}, el('strong', {}, notes[i].toLocaleString('fr-FR') + ' points sur ' + critere.points)) : null,
-      bas[i] ? el('div', { class: 'message' }, el('p', {}, 'Prix inférieur de ' + bas[i].ecart + ' % à celui des autres. Un écart ne suffit pas à écarter une offre : demandez des explications. ', refBouton('L. 2152-6')), champ(e, 'explications', 'Réponse de l’entreprise', { lignes: 2 })) : null);
+      bas[i] ? el('div', { class: 'message' }, el('p', {}, 'Prix inférieur de ' + bas[i].ecart + ' % à celui des autres. Un écart ne suffit pas à écarter une offre : demandez des explications. ', refBouton('L. 2152-6')), champ(e, 'explications', 'Réponse de l’entreprise', { exemple: AJ.exemples.OFFRE.explications, lignes: 2 })) : null);
   };
-  return [el('p', {}, RAPPEL_PRIX + (notes ? ' La note suit la formule annoncée : (prix le plus bas ÷ prix de l’offre) × ' + critere.points + '.' : '')), barresPrix(c), el('div', { class: 'colonnes', 'data-tuto': 'comparaison' }, c.entreprises.map(carte)),
+  return [el('p', {}, RAPPEL_PRIX + (notes ? (complet ? ' La note suit la formule annoncée : (coût complet le plus bas ÷ coût complet de l’offre) × ' : ' La note suit la formule annoncée : (prix le plus bas ÷ prix de l’offre) × ') + critere.points + '.' : '')), barresPrix(c), el('div', { class: 'colonnes', 'data-tuto': 'comparaison' }, c.entreprises.map(carte)),
     el('p', { class: 'meta' }, 'Le repère de 30 % utilisé pour signaler un prix bas est un choix de l’outil, pas un seuil légal.')].filter(Boolean);
 }
 
@@ -106,8 +107,8 @@ function carteConstat(e, critere, dessiner) {
   const docs = [['', 'Choisir…']].concat(e.documents.map(d => [d.nom, d.nom + (d.pages.length ? '' : ' (à lire à l’écran)')]));
   const valider = () => { const r = verifierConstat(e, k); if (!r.ok) { vider(avis).append(erreur('E-CONSTAT-01', r.raison)); return; } if (r.page) k.page = r.page; k.valide = true; dessiner(); annoncer('Constat validé pour ' + nomEntreprise(e) + '.'); };
   return el('section', { class: 'carte' }, el('h3', {}, nomEntreprise(e)), k.source === 'ia' && !k.valide ? el('p', { class: 'message' }, k.retrouvee ? 'Proposé par l’IA. Passage retrouvé dans l’offre : relisez-le.' : 'Proposé par l’IA, sans passage retrouvé : à vérifier.') : null,
-    champ(k, 'constat', 'Ce que dit l’offre', { lignes: 3, apres: modifie }), caseACocher('L’offre n’en parle pas', k.absent, x => { k.absent = x; k.valide = false; if (x && !k.constat.trim()) k.constat = 'L’offre n’en parle pas.'; dessiner(); }),
-    k.absent ? null : el('div', {}, champ(k, 'citation', 'Passage de l’offre', { lignes: 4, apres: modifie }), el('div', { class: 'duo' }, champ(k, 'document', 'Document', { choix: docs, apres: modifie }), champ(k, 'page', 'Page', { type: 'number', apres: modifie }))),
+    champ(k, 'constat', 'Ce que dit l’offre', { exemple: AJ.exemples.CONSTAT.constat, lignes: 3, apres: modifie }), caseACocher('L’offre n’en parle pas', k.absent, x => { k.absent = x; k.valide = false; if (x && !k.constat.trim()) k.constat = 'L’offre n’en parle pas.'; dessiner(); }),
+    k.absent ? null : el('div', {}, champ(k, 'citation', 'Passage de l’offre', { exemple: AJ.exemples.CONSTAT.citation, lignes: 4, apres: modifie }), el('div', { class: 'duo' }, champ(k, 'document', 'Document', { choix: docs, apres: modifie }), champ(k, 'page', 'Page', { exemple: AJ.exemples.CONSTAT.page, type: 'number', apres: modifie }))),
     avis, el('button', { type: 'button', class: 'bouton', onclick: valider }, 'Valider'));
 }
 
@@ -170,7 +171,13 @@ function delegation() {
   if (x && x.type === 'groupement') return ['SMO', 'POLEM', 'EPT'].includes(x.nature) ? ['La personne qui signe en a le droit (délégation ou délibération ; voir aussi les statuts)', 'L. 5211-10'] : ['La personne qui signe en a le droit (délégation ou délibération de l’organe délibérant)', 'L. 5211-10'];
   return ['La personne qui signe en a le droit (délégation ou délibération du conseil municipal)', 'L. 2122-22'];
 }
-const verificationsDuChoix = () => [...(etat.achat.nature === 'travaux' && etat.achat.abords === 'oui' ? [['L’autorisation liée au patrimoine protégé est obtenue, ou le début des travaux l’attend', 'L. 621-32']] : []), delegation(), ['Les crédits sont inscrits au budget', delegation()[1]], ['Le marché est écrit s’il atteint 25 000 € HT', 'R. 2112-1'], ['Les attestations de l’entreprise retenue sont demandées', 'D. 8222-5'], ['Aucun recours en cours n’empêche de signer', 'L. 551-4']];
+/* Tout ce qui se vérifie AVANT l'accord. Une preuve demandée après la signature ne protège plus. */
+const verificationsDuChoix = () => { const a = etat.achat, travaux = a.nature === 'travaux', consultation = a.type === 'consultation'; return [
+  ...(a.subvention === 'oui' ? [['Subvention : la demande est reçue, ou le financeur a écrit que l’on peut commencer', 'R. 2334-24']] : []),
+  ['Les attestations sociales et l’immatriculation de l’entreprise retenue sont arrivées et vérifiées', 'D. 8222-5'], ...(consultation ? [['Le certificat montrant que ses impôts sont à jour est arrivé', 'R. 2143-7']] : []), ...(travaux ? [['Son assurance décennale couvre bien ces travaux, si elle est exigée', 'L. 241-1']] : []),
+  ...(!consultation ? [['Le devis est relu en entier, verso compris : ni acompte à la commande, ni conditions contraires à la demande', '']] : [['Les autres entreprises sont prévenues d’abord, puis quelques jours passent avant de signer', 'R. 2181-1']]),
+  ...(travaux && a.amiante === 'a-faire' ? [['La recherche d’amiante est faite, si l’ouvrage peut en contenir', 'L. 4412-2']] : []), ...(travaux ? [['Plusieurs entreprises sur le chantier : la personne qui coordonne la sécurité est désignée', 'L. 4532-2'], ['L’aspect extérieur change : la déclaration préalable a été acceptée', 'R. 421-17']] : []), ...(a.famille === 'voirie' ? [['La déclaration de projet de travaux a moins de trois mois', 'R. 554-22']] : []),
+  ...(etat.achat.nature === 'travaux' && etat.achat.public === 'oui' ? [['L’autorisation de travaux dans un bâtiment ouvert au public est obtenue, ou le début des travaux l’attend', 'L. 122-3']] : []), ...(etat.achat.nature === 'travaux' && etat.achat.abords === 'oui' ? [['L’autorisation liée au patrimoine protégé est obtenue, ou le début des travaux l’attend', 'L. 621-32']] : []), delegation(), ['La délibération ou la décision est transmise à la préfecture et publiée avant la signature', 'L. 2131-1'], ['Les crédits sont inscrits au budget', delegation()[1]], ['Le marché est écrit s’il atteint 25 000 € HT', 'R. 2112-1'], ['Aucun recours en cours n’empêche de signer', 'L. 551-4']]; };
 function ecranChoix(m) {
   const c = comp(), a = etat.achat;
   m.append(el('h1', {}, 'Choisir et garder la trace'));
@@ -180,18 +187,23 @@ function ecranChoix(m) {
   const restants = c.entreprises.flatMap(e => criteresAnnonces().filter(x => !x.prix && !constatDe(e, x.nom).valide).map(x => nomEntreprise(e) + ' : ' + x.nom)), docs = el('div');
   const maj = () => { vider(docs).append(el('h2', {}, 'Les documents'), zoneDocuments(documentsDuChoix())); };
   if (restants.length) m.append(el('div', { class: 'message' }, el('strong', {}, 'Constats non validés'), el('ul', {}, restants.map(x => el('li', {}, x))), 'La note de choix les indiquera comme non validés.'));
-  m.append(el('p', { class: 'chapo' }, 'La décision revient à la collectivité. L’outil garde seulement ce qui permettra de l’expliquer.'),
+  if (c.choix && etat.suivi.entreprise && etat.suivi.entreprise !== c.choix && !etat.suivi.notification) etat.suivi.entreprise = etat.suivi.montant = '';
+  if (a.direct == null) a.direct = '';
+  mettre(m, el('p', { class: 'chapo' }, 'La décision revient à la collectivité. L’outil garde seulement ce qui permettra de l’expliquer.'),
     champ(c, 'choix', 'Entreprise retenue', { choix: [['', 'Choisir…']].concat(c.entreprises.map(e => [nomEntreprise(e), nomEntreprise(e)])), apres: () => afficherEtape(false) }),
-    champ(c, 'raisons', 'Pourquoi elle, au regard des critères annoncés', { lignes: 4 }), ...c.entreprises.filter(e => c.choix && nomEntreprise(e) !== c.choix).map(e => el('div', { 'data-cle': c.motifs[e.code] ? null : 'motif' }, champ(c.motifs, e.code, 'Pourquoi pas ' + nomEntreprise(e), { lignes: 2 }))), ...[
+    champ(c, 'raisons', 'Pourquoi elle, au regard des critères annoncés', { exemple: AJ.exemples.CHOIX.raisons, lignes: 4 }), ...c.entreprises.filter(e => c.choix && nomEntreprise(e) !== c.choix).map(e => el('div', { 'data-cle': c.motifs[e.code] ? null : 'motif' }, champ(c.motifs, e.code, 'Pourquoi pas ' + nomEntreprise(e), { exemple: AJ.exemples.CHOIX.motif, lignes: 2 }))), ...[
     a.signataire ? null : champ(a, 'signataire', 'Signataire'), a.type === 'consultation' && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : null].filter(Boolean),
-    el('h2', {}, 'Avant de donner l’accord'), el('p', {}, 'Un devis accepté, même par courriel, engage la collectivité. À vérifier d’abord :'),
-    el('div', { 'data-tuto': 'verifications', 'data-cle': 'verifications' }, verificationsDuChoix().map(([t, r]) => el('div', { class: 'verif' }, caseACocher(t, c.verifications.includes(t), x => { c.verifications = x ? c.verifications.concat(t) : c.verifications.filter(y => y !== t); }), refBouton(r)))),
-    el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: () => { maj(); docs.scrollIntoView(); } }, 'Préparer les documents')), docs);
+    a.type === 'consultation' ? boutonsRadio(a, 'direct', 'Comment ce marché est-il conclu ?', [['', 'Après la mise en concurrence'], ['sans-offre', 'Directement : aucune offre n’était arrivée'], ['urgence', 'Directement : urgence imprévisible']], () => afficherEtape(false)) : null, a.type === 'consultation' && a.direct === 'urgence' ? champ(a, 'urgence', 'Quel événement extérieur et imprévisible ?', { lignes: 2 }) : null, a.type === 'consultation' && a.direct ? el('p', { class: 'aide' }, 'La délibération et la décision citeront ce texte. ', refBouton(a.direct === 'urgence' ? 'R. 2122-1' : 'R. 2122-2')) : null,
+    el('h2', {}, 'Avant de donner l’accord'), el('p', {}, 'Un devis accepté, même par courriel, engage la collectivité. À vérifier d’abord, car après la signature il est trop tard pour changer d’entreprise :'), champ(c, 'preuvesAvant', 'Preuves de l’entreprise retenue attendues avant le', { type: 'date', aide: 'La lettre est prête dans les documents : « Demande de preuves avant signature ».' }),
+    el('div', { 'data-tuto': 'verifications', 'data-cle': 'verifications' }, verificationsDuChoix().map(([t, r]) => el('div', { class: 'verif' }, caseACocher(t, c.verifications.includes(t), x => { c.verifications = x ? c.verifications.concat(t) : c.verifications.filter(y => y !== t); }), r ? refBouton(r) : null))),
+    el('h2', {}, 'La décision'), blocDecideur(() => afficherEtape(false)), a.decideur && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : '',
+    el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: () => { maj(); docs.scrollIntoView(); } }, 'Préparer les documents'), c.choix ? el('button', { type: 'button', class: 'second', onclick: () => allerA('suivre', 0) }, 'Contrat signé : passer au suivi') : null), docs);
 }
 function documentsDuChoix() {
   const c = comp(), a = etat.achat, entreprises = c.entreprises.map(e => ({ ...e, nom: nomEntreprise(e) })), R = AJ.trace;
   const x = { ...c, entreprises, liens: c.liens === 'lien' ? c.liensNote : c.liens }, bas = AJ.prix.prixAExpliquer(entreprises.map(e => e.prix));
-  return [R.noteDeChoix(a, x, 'interne'), R.noteDeChoix(a, x, 'communicable'), R.courrierAccord(a, x), ...entreprises.filter(e => c.choix && e.nom !== c.choix).map(e => R.courrierRefus(a, x, e)), ...entreprises.filter((e, i) => bas[i]).map(e => R.demandeExplications(a, e)),
+  const v = verificationsDuChoix().map(y => y[0]), Q = AJ.deliberation, decision = { apres: [Q.deliberationApres(a, x)], avant: [], delegation: [Q.decision(a, x)] }[a.decideur] || [];
+  return [Q.pageDecider(a, x, { restantes: v.filter(t => !c.verifications.includes(t)) }), ...decision, R.noteDeChoix(a, x, 'interne'), R.noteDeChoix(a, x, 'communicable'), R.courrierPressenti(a, x), ...(a.type === 'consultation' ? [] : [R.courrierAccord(a, x)]), ...entreprises.filter(e => c.choix && e.nom !== c.choix).map(e => R.courrierRefus(a, x, e)), ...entreprises.filter((e, i) => bas[i]).map(e => R.demandeExplications(a, e)),
     // RG-33 : seuils de publication de l'article R. 2196-1
-    ...(a.total >= 40000 || (a.type === 'devis' && a.total >= 25000) ? [AJ.donnees.donneesEssentielles(a, x)] : [])];
+    ...(a.total >= AJ.regles.n('donnees') || (a.type === 'devis' && a.total >= AJ.regles.n('donneesSansConcurrence')) ? [AJ.donnees.donneesEssentielles(a, x)] : [])];
 }

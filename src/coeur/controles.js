@@ -2,6 +2,7 @@
    Ces contrôles alertent, ils ne corrigent rien à la place de l'agent. */
 (function (racine) {
   'use strict';
+  const G = typeof require === 'function' && typeof module !== 'undefined' ? require('./regles.js') : racine.AJ.regles;
   const MARQUES = ['velux', 'tyvek', 'karcher', 'kärcher', 'placo', 'sika', 'weber', 'grohe', 'legrand', 'schneider', 'dell', 'hp', 'lenovo', 'microsoft', 'apple', 'samsung', 'renault', 'peugeot', 'citroën', 'kubota', 'john deere', 'stihl', 'husqvarna', 'kompan', 'proludic', 'philips', 'bosch', 'makita', 'hilti', 'tarkett', 'gerflor', 'daikin', 'atlantic', 'viessmann'];
   const extrait = (texte, i, n) => texte.slice(Math.max(0, i - 25), Math.min(texte.length, i + n + 35)).replace(/\s+/g, ' ').trim();
   const echappe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -62,7 +63,18 @@
     return resultat;
   }
 
-  const api = { alertesMarque, alertesLocal, alertesProcedure, contradictions, duree };
+  /* Avance et retenue hors des bornes du code (R. 2191-7, R. 2191-33). Les bornes changent pour une petite ou moyenne entreprise si la collectivité dépasse 60 millions d'euros. */
+  const pourcent = t => { const m = String(t == null ? '' : t).replace(',', '.').match(/(\d+(?:\.\d+)?)\s*%/) || String(t == null ? '' : t).trim().replace(',', '.').match(/^(\d+(?:\.\d+)?)$/); return m ? Number(m[1]) : null; };
+  function taux(a) {
+    const r = [], v = pourcent(a.avance), g = pourcent(a.retenue), grande = a.grande === 'oui';
+    if (v != null && v < G.n('avanceMin')) r.push({ cle: 'avance', regle: 'avanceMin', texte: 'L’avance est d’au moins 5 %.' });
+    else if (v != null && v > G.n('avanceMax')) r.push({ cle: 'avance', regle: 'avanceMax', texte: 'Au-delà de 30 %, d’autres règles s’ajoutent : à faire vérifier.' });
+    else if (v != null && grande && v < G.n('avanceMinPme')) r.push({ cle: 'avance', regle: 'avanceMinPme', texte: 'Pour une petite ou moyenne entreprise, l’avance est ici d’au moins 10 %.' });
+    if (g != null && g > G.n('retenueMax')) r.push({ cle: 'retenue', regle: 'retenueMax', texte: 'La retenue est de 5 % au plus.' });
+    else if (g != null && grande && g > G.n('retenueMaxPme')) r.push({ cle: 'retenue', regle: 'retenueMaxPme', texte: 'Pour une petite ou moyenne entreprise, la retenue est ici de 3 % au plus.' });
+    return r;
+  }
+  const api = { taux, alertesMarque, alertesLocal, alertesProcedure, contradictions, duree };
   racine.AJ = Object.assign(racine.AJ || {}, { controles: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

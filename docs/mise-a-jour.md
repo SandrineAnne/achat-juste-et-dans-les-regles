@@ -1,6 +1,6 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.4.1
+Version documentée : 0.5.0
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
@@ -13,13 +13,31 @@ Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
 Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 jours avant, puis refuse de proposer une démarche.
 
+## Accepter une proposition, ou revenir en arrière
+Toute modification passe par une proposition (« pull request »). GitHub rejoue alors les contrôles de la publication (`verifier.yml`).
+
+| En bas de la proposition | Ce que cela veut dire |
+|---|---|
+| Coche verte, « Vérifier la proposition » | Les contrôles passent. Lire la description, puis « Merge pull request » : le site est refait en quelques minutes |
+| Croix rouge | Ne pas accepter en l'état. Une phrase, un passage ou un calcul ne correspond plus |
+
+**Revenir à la version d'avant** : ouvrir la proposition acceptée, cliquer sur « Revert », puis accepter la proposition que GitHub prépare. Le site et les outils installés reprennent la version d'avant au démarrage suivant. Aucun travail enregistré n'est touché.
+
 ## Quand un signalement « Textes officiels à relire » arrive
 1. Lire chaque texte cité sur Légifrance, et les textes récents du Journal officiel : une loi peut créer un seuil sans modifier l'article du code.
 2. Dire si une règle change. Si oui : SPEC, puis `seuils.js`, `familles.js` ou `trames.js`, puis un test.
 3. Faire valider par un juriste ou un acheteur nommé.
-4. Accepter la proposition préparée (lien en bas du signalement) : le site est refait tout seul.
+4. Ouvrir la proposition préparée (lien en bas du signalement). Elle porte souvent une croix rouge : les phrases qui s'appuyaient sur l'ancien passage sont à corriger d'abord. Une fois la coche verte, l'accepter : le site est refait tout seul.
 
-La surveillance cherche les articles par leur numéro officiel et les nouveaux textes par leur titre : elle peut en oublier. La relecture complète ci-dessous reste utile une fois par an, en décembre.
+La surveillance cherche les articles par leur numéro officiel et les nouveaux textes par leur titre : elle peut en oublier. Elle suit aussi les trois CCAG, dont l'outil garde des extraits : un extrait changé se reprend avec `build/extraire_sources.py`. Elle ne suit pas le règlement européen sur les données personnelles ni les décisions de justice. La relecture complète ci-dessous reste utile une fois par an, en décembre.
+
+## Après un changement : refaire la preuve
+
+1. `node build/affirmations.js "R. 2192-10"` donne les phrases qui s'appuient sur ce texte. Le signalement hebdomadaire les liste aussi.
+2. Mettre la base à jour avec `build/extraire_sources.py`, jamais à la main. Les passages qui ont changé font échouer `tests/test_preuves.js`.
+3. Corriger la phrase **et** son passage. Un délai ou un montant se change dans `src/coeur/regles.js`.
+4. `node build/relire.js` écrit ce qui reste à relire. Après lecture : `node build/relire.js --par ia AAAA-MM-JJ`. Pour un juriste : `node build/relire.js --par juriste AAAA-MM-JJ fichier.json`, avec le fichier que le carnet lui permet d'enregistrer.
+5. `node build/carnet.js` fabrique le carnet de relecture. Il est aussi publié avec le site.
 
 ## Relecture complète, à la main
 1. Relire à la source (Libre justice ou Légifrance) chaque texte de `src/coeur/textes.js`. Un article réécrit change d'identifiant LEGIARTI.
@@ -28,6 +46,9 @@ La surveillance cherche les articles par leur numéro officiel et les nouveaux t
 4. Comparer l'ancienne et la nouvelle base : `python3 build/comparer_sources.py <ancien textes.js> <nouveau textes.js>`.
 5. **Faire valider les changements par un juriste ou un acheteur nommé.** Rien n'entre dans l'outil sans cet accord.
 6. Adapter `seuils.js` ou les trames, ajouter un test, changer le numéro de version, publier à la même adresse.
+
+## Les guides des bonnes pratiques
+Une fois par an, chercher une nouvelle édition des cinq guides de `src/coeur/pratiques.js`. Pour chaque conseil : ouvrir la page citée, vérifier que le conseil y est toujours, changer la page, la date du guide et `LU_LE`. Le conseil reste écrit avec les mots de l'outil. Première chose à faire : lire l'édition de décembre 2025 du guide du sourçage.
 
 ## Les listes embarquées (communes, adresses, codes, achats publiés)
 GitHub s'en charge chaque mois. À faire à la main en janvier, quand l'Insee publie la nouvelle liste des communes : tant que `MILLESIME` n'est pas changé, le contrôle échoue et les anciennes listes restent en ligne.
@@ -59,6 +80,8 @@ Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de
 | 01/01/2027 | Nouvelle liste des communes (fusions) : l'outil garde celle du 1er janvier 2026 jusqu'à la version suivante |
 | 31/12/2026 | Fin du seuil temporaire pour les pompes à chaleur (décret n° 2026-792) |
 | 01/01/2027 | Travaux : 140 000 € HT (loi n° 2026-403, art. 13) ; nouvel avis sur les seuils |
+| Fin janvier 2027 | Deux décisions récentes à revoir : tribunal administratif de Clermont-Ferrand, 17/11/2026, n° 2301083 (appel possible) et cour administrative d'appel de Paris, 06/11/2026, n° 24PA02603 (cassation possible) |
+| À surveiller | Texte fixant les documents à demander à un sous-traitant (L. 8222-1-1 du code du travail) ; décret sur la déclaration pour les établissements de moins de 300 m² (L. 122-3 du code de la construction) |
 | 31/12/2027 | Date limite de vérification de tous les seuils de l'outil |
 
 Validation des changements : personne à désigner.

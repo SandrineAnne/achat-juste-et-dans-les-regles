@@ -2,6 +2,63 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.5.0] — 2026-12-23
+### Ajouté
+- **Une phrase suffit pour commencer.** On écrit l'achat ou le problème avec ses mots. L'outil montre ce qu'il a compris, et ne pose que les questions qui manquent. Sans IA, sans envoi.
+- **Une grande balance à l'accueil** : elle pèse l'achat face au seuil du jour et donne la réponse. Elle prévient si un seuil va bientôt changer.
+- **Annuler l'effacement**, pendant une minute.
+- **Données personnelles** : une question, et l'article qui manque souvent dans les contrats.
+- **« Dépenser moins »** : huit questions avant d'acheter (réparer, partager, prendre d'occasion, réduire…), un essai des points pour voir ce qu'ils valent en euros, et le coût complet sur toute la durée d'usage. Le coût complet peut aussi servir à juger les offres : l'outil l'annonce alors dans le dossier.
+- **Réemploi et recyclé** : dans les achats de l'année, la part atteinte et ce qui manque, pour les dix-sept sortes de produits du décret du 21 février 2024. Les parts changent le 1er janvier 2027.
+- **Une preuve sous chaque règle** : le passage officiel est recopié mot à mot, et surligné dans le texte complet. Une case l'affiche sous chaque étape.
+- **Un contrôle qui bloque la publication** : phrase sans texte, passage qui a changé, chiffre absent du passage, durée écrite en dur, phrase jamais relue.
+- **Un carnet de relecture** pour un juriste volontaire : chaque phrase, son passage, trois cases.
+- **Solde d'un chantier** : dates pour répondre au décompte, et décompte général à remplir. Sans réponse à temps, celui de l'entreprise devient définitif.
+- **Contrat avec un devis** : proposé dès 25 000 € HT, conseillé pour des travaux.
+- **Subvention, amiante, réseaux enterrés, durée totale du contrat** : quatre questions posées avant qu'il soit trop tard.
+- Lettres nouvelles : preuves avant signature, avant des pénalités, invitation à négocier, réserves non corrigées, réponse à une déclaration de sous-traitance, avis de conclusion du contrat, texte pour publier l'avis.
+- **« Que faire si… ? »** : 36 situations courantes, de « Aucune entreprise ne répond » à « Un défaut apparaît après les travaux ». Quoi faire, quoi éviter, le texte officiel, quand demander de l'aide, et une lettre qui s'écrit à côté.
+- **Suivre le contrat signé** : notification, ordre de commencer, modification avec sa limite, réception des travaux ou vérification d'une prestation, date limite de paiement, garanties.
+- **Le calendrier à l'envers** : partir du jour où tout doit être prêt, remonter jusqu'au jour où commencer. Conseil municipal, convocation, urbanisme et vacances compris.
+- **Dates pour l'agenda** : un fichier à ouvrir, et les échéances sont dans l'agenda de l'ordinateur.
+- **La décision** : délibération avant ou après l'achat, décision par délégation, et une page pour le maire ou le président.
+- **Les achats de l'année** : regroupements face aux seuils, contrats qui se terminent, reprise des achats déjà publiés par la collectivité, export pour un tableur.
+- **Être guidé, une question à la fois** : dix questions, un exemple inventé à côté.
+- **Un exemple dans chaque case vide**, adapté au type d'achat : toit, voirie, cantine, ménage, espaces verts, mobilier, étude. Il s'efface à la première lettre, se revoit d'un clic, et n'entre jamais dans un document.
+- **Un bouton « Bonnes pratiques »** : 37 conseils de cinq guides publics, sous les cases, au fil de la saisie, avec le guide et la page. L'outil dit aussi ce qu'il repère : une exigence qui se mesure, une date en plein été, un prix à plus de 60 points. À côté, ce que d'autres ont publié au BOAMP.
+- **Trois cahiers officiels au lieu de deux** : le CCAG des prestations intellectuelles est lu. L'outil demande lequel le contrat cite.
+- 165 textes officiels et 14 décisions de justice de plus : 286 textes et 37 décisions.
+### Corrigé avant publication (deux relectures contradictoires, l'une en juriste, l'autre en acheteur)
+- Attestations sociales et fiscales : demandées **avant** la signature. Après, on ne peut plus passer à l'entreprise suivante.
+- Travaux de 100 000 à 140 000 € HT en 2027 : les actes citent la loi du 26 mai 2026, et non l'article R. 2122-8. La liste annuelle n'y remplace pas la publication.
+- Permis de construire pour un bâtiment ouvert au public : cinq mois, et non trois.
+- Réception des travaux : c'est l'arrivée de la décision chez l'entreprise qui compte, pas son envoi.
+- Garantie de dix ans : une lettre n'arrête pas le délai.
+- Repas de cantine : la part de 30 % manquait. Prix révisable proposé d'office.
+- Lots : ne pas découper n'est permis que pour des raisons limitées.
+- Recours contre un contrat signé : le délai ne part que d'un avis complet.
+- Plusieurs résumés de décisions allaient plus loin que la décision.
+### Corrigé après la relecture du carnet (chaque point vérifié à la source)
+- **Sous-traitant accepté** : dès 5 000 € HT, la collectivité vérifie qu'il est en règle, puis recommence. C'est obligatoire pour les opérations engagées à compter du 25 décembre 2026.
+- **Étude ou conseil** : deux mois pour vérifier, et non quinze jours, quand le contrat cite le CCAG des prestations intellectuelles.
+- **Avance et retenue** : bornes propres aux collectivités de plus de 60 millions d'euros de dépenses de fonctionnement (10 % au moins et 3 % au plus pour une petite ou moyenne entreprise).
+- **Budget non voté** : l'investissement s'arrête au vote du budget, ou au 15 avril.
+- **Recours après signature** : trente et un jours seulement après un avis au Journal officiel de l'Union européenne ; six mois sinon.
+- **Travaux en plus** : le seuil européen est dit à côté des 10 et 15 % ; 50 % s'entend pour chaque modification.
+- **Acomptes** : la phrase dit qu'elle ne vaut que pour les fournitures et les services. Pour des travaux, le paiement reste mensuel.
+- **Convocation** : l'article qui impose cinq jours francs aux intercommunalités est cité. Pour un syndicat mixte ouvert, l'outil renvoie aux statuts.
+- **Références** : quatre numéros du CCAG corrigés, textes récents ajoutés, liens vers les versions consolidées, nom du code à côté de chaque numéro.
+- Formules plus prudentes quand une seule décision de justice est citée.
+- Surveillance des textes : les changements des CCAG n'étaient plus vus, et les fichiers officiels du lundi soir étaient sautés.
+- Contrat : la garantie d'un an cite l'article du cahier choisi.
+### Modifié
+- **L'accueil s'ouvre directement**, sans fenêtre à fermer. La visite de trois minutes reste proposée. Le champ « Que se passe-t-il ? » est passé en haut de la page ; il cherchait seulement les problèmes, il comprend maintenant aussi les achats.
+- **Des menus bien visibles** : grands onglets avec une icône, menu ouvert en bleu nuit. Préparer, Comparer et Suivre se tiennent, dans l'ordre d'un achat. Sur téléphone, les six menus se voient d'un coup d'œil ; avant, il fallait les faire glisser.
+- L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé.
+- Le fichier de travail garde aussi le suivi et le calendrier. Les anciens fichiers se rouvrent.
+- À chaque nouvelle étape, le document revient à droite ; avant, les textes officiels restaient affichés après une lecture.
+- Les montants avec centimes s'écrivent avec deux chiffres.
+
 ## [0.4.1] — 2026-12-22
 ### Corrigé
 - Vacances des élèves : quand les dates embarquées sont épuisées, l’outil le dit. Avant, le repère disparaissait sans un mot. La date de fin est celle de l'académie : la Martinique s'arrête au 1er avril 2027, la métropole au printemps 2028.

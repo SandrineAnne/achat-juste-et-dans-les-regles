@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — Achat juste
 
-Version documentée : 0.4.1
+Version documentée : 0.5.0
 
 Une ligne par question, écrite comme un agent la taperait, puis le début du titre de la réponse attendue. Questions écrites par nous : à remplacer par celles des communes pendant les essais.
 
@@ -46,3 +46,22 @@ Une ligne par question, écrite comme un agent la taperait, puis le début du ti
 - quelle est la météo demain → aucune
 - comment faire un gâteau au chocolat → aucune
 - quel est le salaire du référent → aucune
+- on a eu aucun devis → Aucune entreprise n
+- quand payer la facture → Quand faut-il payer une facture
+- faire un avenant → Peut-on ajouter des travaux
+- pv de réception → Comment recevoir des travaux
+- la garantie decennale c'est combien → Combien de temps durent les garanties
+- c'est quoi un ccag → Que veut dire CCAG
+- faire un retroplanning → Quand lancer l
+- faut passer au conseil municipal ? → Faut-il une délibération
+- mettre les dates dans outlook → Comment ajouter les dates
+- contrats qui se terminent → Comment suivre les achats de l
+- jamais fait de marché public → C
+- je ne sais pas quoi écrire → Que mettre dans une case ?
+- comment commencer → Que peut-on écrire dans la première case ?
+- il n'a pas compris ma phrase → L’outil n’a pas compris la phrase
+- est ce que mes phrases sont envoyées → Une IA lit-elle ce que j’écris ?
+- à quoi sert la balance → Que montre la balance ?
+- j'ai tout effacé → J’ai tout effacé par erreur
+- c'est écrit trop petit → Le texte est trop petit
+- où sont les conseils des guides → Où trouver les bonnes pratiques ?

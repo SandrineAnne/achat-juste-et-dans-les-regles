@@ -1,8 +1,8 @@
-[![Achat juste, et dans les règles. Une demande de devis se remplit toute seule pendant qu'on décrit l'achat ; ce qui manque reste en jaune.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
+[![L'écran d'accueil. On écrit « refaire le toit de l'école, environ 160 000 € » : une grande balance pèse l'achat, indique qu'il faut une consultation, et la lettre commence à s'écrire. Puis on écrit « l'entreprise ne vient plus » : la mise en demeure apparaît.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
 
 # Achat juste, et dans les règles
 
-**Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre, écrit les documents, puis aide à comparer les offres et à garder la trace du choix.
+**Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre et écrit les documents. Il aide à comparer les offres, à décider, puis à suivre le contrat jusqu'à la fin des garanties.
 
 Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoyé, rien n'est gardé.**
 
@@ -13,9 +13,23 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 >
 > **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
 
-**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
+**Sur cette page :** [une phrase suffit](#une-phrase-suffit) · [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
 > **Prototype à essayer.** Les modèles n'ont pas encore été relus par un juriste. Pour une vraie consultation, les faire relire avant envoi.
+
+---
+
+## Une phrase suffit
+
+![« Refaire le toit de l'école, environ 45 000 €, avant septembre. » L'outil montre ce qu'il a compris : travaux, bâtiment, montant, date. La balance indique que des devis suffisent.](images/17-une-phrase.webp)
+
+Écrire l'achat, ou le problème, avec des mots ordinaires :
+
+- « **Refaire le toit de l'école, 45 000 €** » : la balance compare l'achat au seuil du jour et donne la réponse.
+- « **L'entreprise ne vient plus** » : la marche à suivre et la lettre.
+- « **J'ai reçu trois devis** » : place à la comparaison.
+
+L'outil montre ce qu'il a compris, et chaque élément se retire. Il ne pose ensuite que les questions qui manquent. **Pas d'IA, rien d'envoyé** : des listes de mots, dans la page. S'il ne comprend pas, il le dit.
 
 ---
 
@@ -25,7 +39,42 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 
 L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndicats de France. Ensuite, quatre questions suffisent pour connaître la démarche.
 
-**Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, courriers aux entreprises, données à publier.
+**Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, délibération ou décision, page pour le maire, courriers aux entreprises, données à publier.
+
+**C'est la première fois ?** Écrire l'achat en une phrase, puis « Commencer ». Une question à la fois, dix au plus, un exemple à côté. « Je ne sais pas encore » est une réponse acceptée.
+
+---
+
+## Quoi écrire dans les cases ?
+
+![Jamais seul devant une case vide. À gauche, un exemple de cantine montre quoi écrire. À droite, les lignes sont écrites et un conseil s'affiche dessous : trois lignes se mesurent déjà.](images/16-remplir.webp)
+
+- **Un exemple en gris dans chaque case**, adapté à l'achat : un toit, une rue, une cantine, du ménage… Il s'efface à la première lettre et n'entre jamais dans le document.
+- **Un bouton « Bonnes pratiques »** : des conseils courts apparaissent sous les cases, pendant la saisie. Ils viennent de cinq guides publics, avec le nom et la page.
+- **Une case peut rester vide.** Rien n'est bloqué : ce qui manque apparaît en jaune.
+
+---
+
+## Quelque chose coince ?
+
+![« L'entreprise ne vient plus. » Que faire ? L'écran donne les étapes, chacune avec son texte officiel, et la mise en demeure s'écrit à côté.](images/11-que-faire-si.webp)
+
+Écrire ce qui se passe, avec des mots simples : « facture fausse », « personne ne répond », « chantier en retard ». L'outil connaît **36 situations** et donne pour chacune :
+
+- **quoi faire**, étape par étape, avec le texte officiel ;
+- **quoi éviter**, avec parfois une vraie décision de justice ;
+- **une lettre** à compléter ;
+- **quand appeler un juriste**.
+
+Une étape sans texte de loi est marquée « Conseil pratique ». Et quand l'outil n'a pas trouvé de règle, il l'écrit.
+
+---
+
+## Quand commencer ?
+
+![L'école doit être prête le 1er septembre. Le calendrier à l'envers remonte le temps : début des travaux le 18 mai, conseil municipal au plus tard le 3 mai, convocation le 27 avril, premier jour utile le 25 février.](images/10-calendrier.webp)
+
+Donner le jour où tout doit être prêt. Le calendrier remonte jusqu'au jour où il faut commencer, en comptant le conseil municipal, l'urbanisme et les jours fériés. Il signale les vacances scolaires.
 
 ---
 
@@ -55,6 +104,20 @@ Chaque règle s'ouvre avec son texte officiel, en entier, et un lien vers Légif
 - Le montant estimé ne sert jamais à trier. Sinon, l'outil ne montrerait que des prix qui donnent raison à l'estimation.
 
 **À lire avec prudence :** les quantités ne sont pas publiées. Un petit toit et un grand toit portent le même nom.
+
+---
+
+## Dépenser moins, sans acheter moins bien
+
+![Trois leviers. Acheter autrement : réparer, partager, prendre d'occasion. Régler les points : voir ce qu'ils valent en euros. Compter jusqu'au bout : énergie, entretien, fin de vie.](images/14-depenser-moins.webp)
+
+Quand le budget est serré, l'essentiel se joue **avant** la consultation. « Dépenser moins » tient en trois étapes :
+
+- **Une autre solution ?** Réparer, emprunter, louer, prendre d'occasion, acheter à plusieurs. Huit questions, et une page à montrer aux élus.
+- **Ce que valent les points.** On déplace un curseur : l'outil montre combien la commune accepte de payer en plus pour une meilleure offre.
+- **Le coût complet.** L'appareil le moins cher à l'achat peut coûter plus cher en dix ans. L'outil fait le calcul, année par année.
+
+**Le savez-vous ?** Chaque année, une part des achats de mobilier, d'informatique, de papier ou de véhicules doit venir du réemploi ou contenir des matières recyclées. « Achats de l'année » dit où vous en êtes, et ce qui manque.
 
 ---
 
@@ -89,6 +152,36 @@ Il ne note pas, ne classe pas et n'écarte personne. Une pièce scannée, qu'il 
 
 ---
 
+## Une fois le contrat signé
+
+![Une date oubliée, une garantie perdue. Réception des travaux le 27 août 2027, puis trois garanties : un an, deux ans et dix ans.](images/12-garanties.webp)
+
+| Le moment | Ce que l'outil apporte |
+|---|---|
+| **Lancer** | La lettre à l'entreprise, l'ordre de commencer, les attestations à réunir |
+| **Modifier** | La limite à ne pas dépasser, et l'avenant |
+| **Recevoir** | La fiche de visite à imprimer, puis la décision, avec ou sans réserves |
+| **Payer** | La date limite, et la lettre si la facture est fausse |
+| **Garantir** | Les fins de garantie et la retenue à rendre |
+
+**Toutes les dates partent dans l'agenda** : un clic, un petit fichier à ouvrir.
+
+**Une question revient : « le contrat cite-t-il un CCAG ? »** C'est un cahier de règles écrit par l'État. Il ne s'applique que si le contrat signé le cite. La réponse change les délais.
+
+---
+
+## Les achats de l'année
+
+![Deux petits achats semblables font un grand achat. La tonte, 31 000 euros, et les haies, 22 500 euros : il reste 6 500 euros avant le seuil de 60 000 euros.](images/13-annee.webp)
+
+- **Regrouper** ce qui se ressemble, et voir ce qui reste avant le seuil.
+- **Reprendre d'un clic** les achats que la collectivité a déjà publiés.
+- **Voir venir les fins de contrat**, et calculer quand lancer le suivant.
+
+La liste se garde dans un petit fichier, à enregistrer sur l'ordinateur.
+
+---
+
 ## Et l'IA ?
 
 L'outil n'en contient pas et n'en appelle aucune. Deux aides sont possibles, **facultatives** :
@@ -109,6 +202,21 @@ L'IA relève aussi les contradictions d'une offre et les questions à poser. L'o
 ## Trois règles à retenir
 
 ![Une zone jaune : l'information manque. Un article cité : ouvrir, lire, vérifier. Un choix : la collectivité décide, jamais l'outil.](images/9-trois-regles.webp)
+
+---
+
+## Comment savoir si l'outil dit vrai ?
+
+![Une phrase de l'outil, le passage officiel qui la fonde, et le contrôle automatique qui compare les deux avant chaque publication.](images/15-preuves.webp)
+
+Une IA a écrit cet outil, et une IA peut se tromper. Voici ce qui l'en empêche :
+
+1. **Chaque règle montre sa preuve.** Le passage officiel est recopié mot à mot. Un clic ouvre le texte complet, passage surligné.
+2. **Un programme contrôle tout avant chaque publication.** Un mot changé dans un passage, un délai absent du texte, une règle sans source : la publication s'arrête.
+3. **Trois relectures contradictoires** ont cherché les fautes, avec l'œil d'un juriste puis d'un acheteur. Elles ont été faites avec une IA. Les erreurs trouvées ont été vérifiées dans les textes, puis corrigées ; les plus graves ont un essai qui les empêche de revenir.
+4. **Sans texte, c'est un conseil.** L'outil écrit alors « Conseil pratique ».
+
+**Ce que cela ne garantit pas.** Le contrôle vérifie que le passage existe et que les chiffres correspondent. Il ne juge pas si l'interprétation est la bonne. **Aucun juriste n'a encore relu l'outil.** Vous l'êtes, ou vous en connaissez un ? [Le carnet de relecture](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/Carnet-de-relecture.html) présente chaque phrase avec son texte, et trois cases à cocher.
 
 ---
 
@@ -136,7 +244,7 @@ Nulle part. Elles restent dans la page, sur l'ordinateur, et disparaissent à sa
 
 <details><summary><b>Est-ce que cela remplace un juriste ?</b></summary>
 
-Non. L'outil aide à démarrer et à ne rien oublier. Les procédures formalisées et la maîtrise d'œuvre n'y sont pas : il le dit et s'arrête.
+Non. L'outil aide à démarrer et à ne rien oublier. En cas de recours, de résiliation ou de faillite d'une entreprise, un juriste reste indispensable : l'outil le rappelle. Les procédures formalisées et la maîtrise d'œuvre n'y sont pas : il le dit et s'arrête.
 </details>
 
 <details><summary><b>Que se passe-t-il si la loi change ?</b></summary>
@@ -158,7 +266,7 @@ Oui. La licence le permet : copier, adapter, redistribuer, en gardant la même l
 
 ## D'où viennent les données
 
-Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 22 décembre 2026.
+Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 23 décembre 2026.
 
 | Données | Producteur |
 |---|---|
@@ -168,10 +276,11 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | 122 132 achats publiés | Ministère de l'Économie |
 | 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
 | Vacances scolaires | Ministère de l'Éducation nationale |
+| 37 conseils tirés de cinq guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État |
 | 9 454 codes d'achat | Union européenne |
-| 121 textes officiels, 23 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
+| 286 textes officiels, 37 décisions de justice | Légifrance, justice administrative et droit européen, lus avec Libre justice |
 
-**Rien n'est inventé.** Une information absente reste à compléter. Un texte absent de la base ne peut pas être cité : un essai automatique le refuse. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
+**Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 
 ---
 
@@ -180,7 +289,7 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 - **Une page HTML, sans serveur ni dépendance à l'exécution.** Règle de sécurité : `connect-src 'none'`. La version en ligne ajoute un seul fichier, `sw.js`, qui garde la page hors ligne et prend la suivante.
 - **Fabriquer la page** : `python3 build/assembler.py`, puis `python3 build/publier.py` pour le site.
 - **Essais** : `for t in tests/test_*.js; do node "$t"; done; python3 tests/test_surveillance.py`
-- **Automatismes** (`.github/workflows/`) : publication à chaque changement, listes reprises et contrôlées chaque mois, textes officiels comparés chaque semaine.
+- **Automatismes** (`.github/workflows/`) : contrôle de chaque proposition, publication après acceptation, listes reprises et contrôlées chaque mois, textes officiels comparés chaque semaine.
 - **Pour comprendre** : [les règles de l'outil](SPEC.md) · [les décisions techniques](docs/decisions.md) · [les mises à jour](docs/mise-a-jour.md) · [les composants](docs/composants.md) · [les nouveautés](CHANGELOG.md)
 - **Accessibilité : non conforme.** Aucun audit n'a encore été fait. L'outil est conçu pour le clavier et les lecteurs d'écran ; un blocage se [signale ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose).
 

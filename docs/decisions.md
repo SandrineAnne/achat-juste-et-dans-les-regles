@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.4.1
+Version documentée : 0.5.0
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -26,3 +26,31 @@ Version documentée : 0.4.1
 | 22/12/2026 | Surveillance des textes par les fichiers ouverts de la DILA, chaque semaine | Sans compte ni clé ; la DILA retire les fichiers quotidiens à chaque nouvelle base complète, un passage mensuel pourrait en manquer |
 | 22/12/2026 | Listes publiées sans relecture humaine, textes jamais | Une liste se contrôle par programme ; une règle de droit se lit |
 | 22/12/2026 | Présentation propre à l'outil, sans charte de collectivité | Demande de l'autrice : outil public, générique |
+| 22/12/2026 | Délais des CCAG donnés seulement si le contrat y renvoie | Ces cahiers ne valent que par la volonté des parties ; un simple devis n'en relève pas |
+| 22/12/2026 | Articles 18.1.1 et 50.2.1 du CCAG-Travaux absents de la base | Modifiés par l'arrêté du 29 décembre 2022 : la version publiée en 2021 serait fausse. Les autres extraits cités ne sont touchés par aucun des trois arrêtés modificatifs |
+| 22/12/2026 | Aucune durée proposée dans le calendrier, sauf celles d'un texte ou des avis publiés | Aucun texte ne dit combien de temps prend une analyse ou un chantier |
+| 22/12/2026 | Pas de calcul des intérêts de retard | Il demande le taux de la Banque centrale européenne du semestre : le comptable le connaît, l'outil hors ligne non |
+| 22/12/2026 | Une étape sans texte s'affiche « Conseil pratique » | L'agent doit pouvoir distinguer une règle d'un bon réflexe |
+| 22/12/2026 | Achats de l'année dans un fichier à part | Il se garde toute l'année, un achat se referme |
+| 23/12/2026 | Une preuve recopiée par affirmation, contrôlée par programme | Une référence juste peut accompagner une phrase fausse : c'est arrivé. Le passage oblige à relire |
+| 23/12/2026 | Une seule table pour les délais, seuils et taux | Un même délai écrit à trois endroits finit par différer |
+| 23/12/2026 | Relecture par une IA et par un juriste comptées à part | Ne jamais laisser croire qu'un juriste a relu |
+| 23/12/2026 | CCAG lus dans leur version consolidée, article par article | Remplace la lecture du Journal officiel de 2021, corrigée à la main. Quatre passages étaient rattachés au mauvais numéro : le découpage se fait maintenant sur les numéros publiés |
+| 23/12/2026 | Texte visé dans les actes choisi d'après le montant | De 100 000 à 140 000 € de travaux, l'article R. 2122-8 n'autorise rien |
+| 23/12/2026 | Contrat proposé avec un devis dès 25 000 € | Un devis seul ne prévoit ni retard, ni réception, ni ordre des documents |
+| 23/12/2026 | Coût complet sans taux d'actualisation | Un taux caché changerait le résultat sans que l'agent le voie |
+| 23/12/2026 | Essai des points sur des offres inventées seulement | Régler les points après l'ouverture des offres serait une faute |
+| 23/12/2026 | Un travail par lot | Gérer plusieurs contrats dans un écran perdrait le débutant ; l'outil le dit et garde le montant total |
+| 23/12/2026 | Trois cahiers (travaux, services, prestations intellectuelles), et une question quand le doute existe | Une étude recevait le délai des services : quinze jours au lieu de deux mois |
+| 23/12/2026 | Vérification du sous-traitant : « opérations engagées à compter du 25 décembre 2026 » | Le décret n° 2026-1213 (article 5) parle d'opérations pour ce seuil ; la note de l'article R. 8222-1-1 parle de contrôles. Le texte publié au Journal officiel est retenu. Aucun texte trouvé pour la liste des documents : l'outil le dit |
+| 23/12/2026 | Nom du code affiché à côté de chaque numéro | L. 2131-1 existe dans deux codes |
+| 23/12/2026 | Exemples inventés dans les cases, sans modèle à recopier | Montrer la forme et le niveau de détail. Un modèle prérempli finirait dans un vrai dossier |
+| 23/12/2026 | Bonnes pratiques paraphrasées, jamais recopiées, à part des règles de droit | Un guide conseille, un texte oblige. Les mélanger ferait croire à des obligations |
+| 23/12/2026 | BOAMP montré comme un usage | Un avis publié n'est ni vérifié, ni exemplaire |
+| 23/12/2026 | Guide du sourçage : édition de mars 2019 | L'édition de décembre 2025 n'a pas pu être ouverte. L'outil écrit qu'une version plus récente existe |
+| 23/12/2026 | Menus en onglets de dossier, avec icône ; les trois temps d'un achat reliés | Demande de l'autrice : menus trop discrets. L'ordre se voit sans explication |
+| 23/12/2026 | Une phrase libre à l'accueil, lue par des listes de mots | Le débutant ne sait pas quel menu choisir. Une IA demanderait d'envoyer la phrase ; des listes de mots se relisent et se testent |
+| 23/12/2026 | Balance : l'achat face au seuil | C'est la première question de tout achat. Une image la fait comprendre sans vocabulaire |
+| 23/12/2026 | Pas de fenêtre de bienvenue à l'ouverture | Elle cachait l'outil au premier regard. La visite est un lien visible |
+| 23/12/2026 | Contrôle automatique de chaque proposition avant acceptation | La publication s'arrêtait après la fusion : l'erreur se découvrait trop tard |
+| 23/12/2026 | Article sur les données personnelles ajouté au contrat, à faire relire | Le règlement européen exige un contrat ; l'outil n'en disait rien |

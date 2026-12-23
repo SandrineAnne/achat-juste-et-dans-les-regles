@@ -14,7 +14,7 @@ function ecranImport(m) {
     a.objet ? el('p', { class: 'info' }, 'Achat : ' + a.objet + '. Critères annoncés : ' + criteresAnnonces().map(x => x.nom).join(', ') + '.')
       : el('div', { class: 'info' }, el('p', {}, 'Achat préparé avec l’outil ? Rouvrir le fichier de travail fait revenir les critères annoncés.'), el('label', { for: 'f-travail', class: 'lien', tabindex: '0', onkeydown: ev => { if (ev.key === 'Enter') choixTravail.click(); } }, 'Ouvrir le fichier de travail'), choixTravail, champ(a, 'objet', 'Ou indiquez l’objet de l’achat')),
     el('h2', {}, 'Avant d’ouvrir les offres'), boutonsRadio(c, 'liens', 'Existe-t-il un lien avec une entreprise qui a répondu ?', [['Aucun lien déclaré par la personne qui analyse les offres.', 'Non'], ['lien', 'Oui, ou doute']], () => afficherEtape(false)));
-  if (c.liens === 'lien') m.append(el('div', { class: 'message' }, el('p', {}, 'Parlez-en avant d’aller plus loin : une autre personne doit sans doute analyser les offres. ', refBouton('L. 2141-10'), ' ', refBouton('432-12')), petiteCommune(), champ(c, 'liensNote', 'Ce qui a été décidé, et par qui', { apres: () => { zone.hidden = !c.liensNote.trim(); } })));
+  if (c.liens === 'lien') m.append(el('div', { class: 'message' }, el('p', {}, 'Parlez-en avant d’aller plus loin : une autre personne doit sans doute analyser les offres. ', refBouton('L. 2141-10'), ' ', refBouton('432-12')), petiteCommune(), champ(c, 'liensNote', 'Ce qui a été décidé, et par qui', { exemple: AJ.exemples.CHOIX.liensNote, apres: () => { zone.hidden = !c.liensNote.trim(); } })));
   const zone = zoneDepot(avis, () => afficherEtape(false));
   zone.hidden = !c.liens || (c.liens === 'lien' && !c.liensNote.trim());
   m.append(zone, avis, liste);
@@ -22,7 +22,7 @@ function ecranImport(m) {
   textesDeLEtape(['L. 2132-1', 'L. 2141-10', '432-12', '432-14', 'L. 311-6']);
 }
 // Population municipale publiée par l'Insee ; le texte officiel dit dans quels cas l'exception joue.
-function petiteCommune() { const x = acheteurChoisi(); return x && x.type === 'commune' && x.population <= 3500 ? el('p', {}, 'La commune compte ' + nombre(x.population) + ' habitants. L’article 432-12 prévoit des exceptions limitées pour les communes de 3 500 habitants au plus : faites-les vérifier avant de vous en servir.') : null; }
+function petiteCommune() { const x = acheteurChoisi(); return x && x.type === 'commune' && x.population <= AJ.regles.n('habitants') ? el('p', {}, 'La commune compte ' + nombre(x.population) + ' habitants. L’article 432-12 prévoit des exceptions limitées pour les communes de 3 500 habitants au plus : faites-les vérifier avant de vous en servir.') : null; }
 function zoneDepot(avis, fini) {
   const entree = el('input', { type: 'file', id: 'f-offres', multiple: true, accept: '.zip,.pdf,.docx,.txt,.md,.csv,.jpg,.jpeg,.png,.tif,.tiff' });
   const recevoir = async fichiers => {
@@ -55,11 +55,11 @@ function siretDans(documents) {
 }
 function zoneSiret(e) {
   const avis = el('div'), maj = () => { const n = String(e.siret || '').replace(/\D/g, ''); vider(avis); if (!n) return; avis.append(AJ.ref.siretValide(n) ? el('p', { class: 'meta' }, el('a', { href: 'https://annuaire-entreprises.data.gouv.fr/entreprise/' + n.slice(0, 9), target: '_blank', rel: 'noopener noreferrer' }, 'Vérifier cette entreprise sur l’annuaire officiel'), ' (ouvre Internet)') : el('p', { class: 'aide ko' }, 'Ce numéro n’est pas un SIRET valide : vérifiez les 14 chiffres.')); };
-  maj(); return el('div', {}, champ(e, 'siret', 'SIRET', { aide: 'Repris de l’offre s’il y figure.', apres: maj }), avis);
+  maj(); return el('div', {}, champ(e, 'siret', 'SIRET', { exemple: AJ.exemples.OFFRE.siret, aide: 'Repris de l’offre s’il y figure.', apres: maj }), avis);
 }
 function carteEntreprise(e) {
   const c = comp();
-  return el('section', { class: 'carte' }, el('h3', {}, 'Entreprise ' + e.code), champ(e, 'nom', 'Nom de l’entreprise', { apres: () => { analyserTout(); } }), zoneSiret(e), el('ul', { class: 'liste-simple' }, e.documents.map(d => el('li', {}, el('strong', {}, d.nom), el('br'), el('span', { class: 'etat ' + (d.etat === 'lu' ? 'ok' : 'ko') }, MESSAGES_DOC[d.etat]), d.etat === 'lu' && !d.sansPages ? ', ' + d.nbPages + (d.nbPages > 1 ? ' pages' : ' page') : '', d.etat === 'lu' && d.pagesVides.length ? el('span', { class: 'etat ko' }, '. Sans texte : page ' + d.pagesVides.join(', ')) : ''))),
+  return el('section', { class: 'carte' }, el('h3', {}, 'Entreprise ' + e.code), champ(e, 'nom', 'Nom de l’entreprise', { exemple: AJ.exemples.OFFRE.nom, apres: () => { analyserTout(); } }), zoneSiret(e), el('ul', { class: 'liste-simple' }, e.documents.map(d => el('li', {}, el('strong', {}, d.nom), el('br'), el('span', { class: 'etat ' + (d.etat === 'lu' ? 'ok' : 'ko') }, MESSAGES_DOC[d.etat]), d.etat === 'lu' && !d.sansPages ? ', ' + d.nbPages + (d.nbPages > 1 ? ' pages' : ' page') : '', d.etat === 'lu' && d.pagesVides.length ? el('span', { class: 'etat ko' }, '. Sans texte : page ' + d.pagesVides.join(', ')) : ''))),
     el('button', { type: 'button', class: 'lien', onclick: () => { c.entreprises.splice(c.entreprises.indexOf(e), 1); afficherEtape(false); } }, 'Retirer cette entreprise'));
 }
 
