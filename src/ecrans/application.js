@@ -98,7 +98,7 @@ function tableauSeuils() {
   if (!S.length) return null;
   const nom = s => (s.cas ? 'Pompes à chaleur et réseau de chaleur' : s.nature === 'travaux' ? 'Travaux' : 'Fournitures et services');
   const quand = s => (s.du > j ? 'À partir du ' + AJ.trames.dateFr(s.du) : S.some(x => x.nature === s.nature && x.du > s.au) ? 'Jusqu’au ' + AJ.trames.dateFr(s.au) : 'En ce moment');
-  return el('section', {}, el('h2', {}, 'Sous ces montants, des devis suffisent'), el('div', { class: 'tableau seuils' }, el('table', {}, el('thead', {}, el('tr', {}, ['Achat', 'Montant hors taxes', 'Quand', 'Texte officiel'].map(x => el('th', { scope: 'col' }, x)))), el('tbody', {}, S.map(s => el('tr', {}, el('th', { scope: 'row' }, nom(s)), el('td', {}, el('strong', {}, e(s.montant))), el('td', {}, quand(s)), el('td', {}, refBouton(s.source))))))));
+  return el('section', {}, el('h2', {}, 'Sous ces montants, des devis suffisent'), el('div', { class: 'tableau seuils', tabindex: '0', role: 'region', 'aria-label': 'Tableau des seuils' }, el('table', {}, el('thead', {}, el('tr', {}, ['Achat', 'Montant hors taxes', 'Quand', 'Texte officiel'].map(x => el('th', { scope: 'col' }, x)))), el('tbody', {}, S.map(s => el('tr', {}, el('th', { scope: 'row' }, nom(s)), el('td', {}, el('strong', {}, e(s.montant))), el('td', {}, quand(s)), el('td', {}, refBouton(s.source))))))));
 }
 // RG-61 : ce qui a été vérifié, par qui, et ce qui ne l'a pas été. Dit simplement.
 function commentVerifie() {
