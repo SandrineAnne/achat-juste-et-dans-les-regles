@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Construit src/referentiels/referentiels.zip : communes, groupements, adresses, services de l'État, codes d'achat, index de prix, marchés et avis publiés, monuments protégés, vacances scolaires.
+"""Construit src/referentiels/referentiels.zip : communes, groupements, adresses, services de l'État, codes d'achat, index de prix, marchés et avis publiés, monuments protégés, vacances scolaires, comptes des collectivités.
 Tout vient de fichiers officiels. Une donnée absente reste vide ; un recoupement qui échoue arrête la fabrication.
 Usage : python3 build/referentiels.py telecharger <dossier>          (environ 6 Go, connexion nécessaire)
         python3 build/referentiels.py construire <dossier> <AAAA-MM-JJ de téléchargement>
+        python3 build/referentiels.py comptes <dossier>               (refait seulement les comptes, environ 110 Mo)
 Dépendance de fabrication : duckdb (lecture des fichiers Sirene)."""
 import collections, csv, datetime, glob, html, json, os, re, subprocess, sys, unicodedata, urllib.parse, xml.etree.ElementTree as ET, zipfile, zoneinfo
 csv.field_size_limit(10 ** 8)
@@ -24,6 +25,10 @@ SOURCES = {
 }
 BOAMP = 'https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/jsonl?'
 MOIS_AVIS = 15  # avis des quinze derniers mois
+OFGL = 'https://data.ofgl.fr/api/explore/v2.1/catalog/datasets/'
+# Comptes du budget principal : le jeu, et la colonne qui désigne la collectivité. « com_code » suit les fusions de communes.
+COMPTES = {'ofgl-base-communes': 'com_code', 'ofgl-base-gfp': 'siren', 'ofgl-base-syndicats': 'siren', 'ofgl-base-ccas-cias': 'siren'}
+RF, DF, EB, REMB, DETTE, FDR, EQUIP = AGREGATS = ['Recettes de fonctionnement', 'Dépenses de fonctionnement', 'Epargne brute', "Remboursements d'emprunts hors GAD", 'Encours de dette', 'Fonds de roulement', "Dépenses d'équipement"]
 # Jeux dont l'adresse change à chaque mise à jour : retrouvés par leur titre dans le catalogue data.gouv.fr.
 CATALOGUE = {'base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret': [(r'^Sirene : Fichier StockUniteLegale - .*parquet', 'unites.parquet'), (r'^Sirene : Fichier StockEtablissement - .*parquet', 'etablissements.parquet')],
              '5cd57bf68b4c4179299eb0e9': [(rf'^decp-{a}\.json$', f'decp-{a}.json') for a in (MILLESIME - 1, MILLESIME)]}
@@ -38,8 +43,14 @@ def luhn(n): return sum(sum(divmod(int(c) * (1 + i % 2), 10)) for i, c in enumer
 def telephone(x):
     n = re.sub(r'\D', '', net(x)); return ' '.join(re.findall('..', n)) if len(n) == 10 else net(x) if n else ''
 
+def telecharger_comptes(d):
+    os.makedirs(os.path.join(d, 'comptes'), exist_ok=True)
+    for jeu, cle in COMPTES.items():
+        q = {'delimiter': ';', 'select': f'exer,{cle} as qui,agregat,montant', 'where': f"exer>=date'{MILLESIME - 5}' and type_de_budget=\"Budget principal\" and agregat in (" + ','.join(f'"{a}"' for a in AGREGATS) + ')'}
+        subprocess.run(['curl', '-sfL', '--compressed', '--retry', '3', '-o', os.path.join(d, 'comptes', jeu + '.csv'), OFGL + jeu + '/exports/csv?' + urllib.parse.urlencode(q)], check=True)
+
 def telecharger(d):
-    os.makedirs(d, exist_ok=True)
+    os.makedirs(d, exist_ok=True); telecharger_comptes(d)
     prendre = lambda u, f, *o: subprocess.run(['curl', '-sfL', '--compressed', '--retry', '3', *o, '-o', os.path.join(d, f), u], check=True)
     for f, u in SOURCES.items(): prendre(u, f, *(['-H', 'Accept: application/xhtml+xml', '-H', 'Accept-Language: fra'] if 'europa' in u else []))
     for jeu, attendus in CATALOGUE.items():
@@ -251,6 +262,50 @@ def avis(d, acheteurs, geo, no_com, codes):
     if len(r) < 10000: arret('trop peu d’avis')
     return r
 
+def comptes(d, communes, groupements):
+    """Une ligne par acheteur : recettes, épargne brute de trois années, emprunts remboursés, dette, réserves, équipement moyen, nombre d'années de la moyenne.
+    L'exercice retenu est le dernier dont presque toutes les communes sont publiées. Un compte absent n'a pas de ligne : l'outil le dit et demande les chiffres."""
+    lus = {}
+    for jeu in COMPTES:
+        x = lus[jeu] = collections.defaultdict(dict)
+        with open(os.path.join(d, 'comptes', jeu + '.csv'), encoding='utf-8-sig', newline='') as f:
+            for r in csv.DictReader(f, delimiter=';'):
+                k = (int(r['exer'][:4]), r['agregat']); x[r['qui']][k] = x[r['qui']].get(k, 0) + float(r['montant'] or 0)
+    nb = {a: sum(1 for x in lus['ofgl-base-communes'].values() if (a, RF) in x) for a in range(MILLESIME - 5, MILLESIME + 1)}
+    complets = [a for a, n in nb.items() if n >= .97 * len(communes)]
+    if not complets: arret(f'comptes : aucune année complète ({nb})')
+    y = max(complets); entier = lambda v: str(round(v)); sortie, refus = [], []
+    def ligne(qui, x):
+        if (y, RF) not in x or (y, FDR) not in x: return
+        if abs(x[y, RF] - x[y, DF] - x[y, EB]) > 1: refus.append(qui)  # recettes moins dépenses : l'épargne publiée doit s'y retrouver
+        equip = [x[a, EQUIP] for a in range(y - 4, y + 1) if (a, EQUIP) in x]
+        sortie.append([qui, entier(x[y, RF]), *(entier(x[a, EB]) if (a, EB) in x else '' for a in (y - 2, y - 1, y)), entier(x[y, REMB]), entier(x[y, DETTE]), entier(x[y, FDR]), entier(sum(equip) / len(equip)), str(len(equip))])
+    ens = {**lus['ofgl-base-syndicats'], **lus['ofgl-base-gfp']}
+    for i, c in enumerate(communes): ligne(str(i), lus['ofgl-base-communes'].get(c[0], {}))
+    n_com = len(sortie)
+    for i, g in enumerate(groupements): ligne('g' + str(i), ens.get(g[0], {}))
+    n_gro = len(sortie) - n_com
+    for i, c in enumerate(communes):
+        if c[15]: ligne('a' + str(i), lus['ofgl-base-ccas-cias'].get(c[15][:9], {}))
+    if refus: arret(f'comptes : épargne incohérente pour {refus[:5]}')
+    if n_com < .97 * len(communes) or n_gro < .9 * len(groupements): arret(f'comptes : {n_com} communes et {n_gro} groupements seulement')
+    return sortie, {'comptes': y, 'comptesCommunes': n_com, 'comptesGroupements': n_gro, 'comptesCcas': len(sortie) - n_com - n_gro}
+
+EN_COLONNES = ('marches', 'avis', 'monuments', 'comptes')
+def ecrire(nom, t): return ('\x1e'.join('\n'.join(l[k] for l in t) for k in range(len(t[0]))) if nom in EN_COLONNES else '\n'.join('\t'.join(l) for l in t)).encode()
+def enfermer(fichiers):
+    with zipfile.ZipFile('src/referentiels/referentiels.zip', 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for n, t in fichiers.items(): i = zipfile.ZipInfo(n, (1980, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; z.writestr(i, t, compresslevel=9)
+
+def seulement_comptes(d):
+    """Refait les comptes sans toucher aux autres listes."""
+    telecharger_comptes(d)
+    with zipfile.ZipFile('src/referentiels/referentiels.zip') as z: f = {n: z.read(n) for n in z.namelist()}
+    lignes = lambda n: [l.split('\t') for l in f[n].decode().split('\n')]
+    c, bilan = comptes(d, lignes('communes'), lignes('groupements')); f['comptes'] = ecrire('comptes', c); enfermer(f)
+    etat = json.load(open('src/referentiels/etat.json', encoding='utf8')); etat.update(bilan, comptesLe=str(datetime.date.today()))
+    json.dump(etat, open('src/referentiels/etat.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1); print(bilan, os.path.getsize('src/referentiels/referentiels.zip') // 1024, 'Ko')
+
 def construire(d, date):
     geo = sorted((c for c in json.load(open(d + '/communes_geoapi.json', encoding='utf8')) if c['zone'] != 'com'), key=lambda c: c['code'])
     cog = list(csv.DictReader(open(f'{d}/v_commune_{MILLESIME}.csv', encoding='utf-8-sig')))
@@ -322,11 +377,10 @@ def construire(d, date):
     fichiers = {'communes': communes, 'anciens': anciens, 'departements': deps, 'services': utiles, 'groupements': groupements, 'competences': [[n] for n in noms_comp], 'cpv': cpv, 'index': index, 'monuments': mh, 'vacances': conges}
     interdits = [(n, l) for n, t in {**fichiers, 'marches': m, 'avis': a}.items() for l in t for x in l if '\t' in x or '\n' in x or '\x1e' in x]
     if interdits: arret(f'caractère interdit : {interdits[0]}')
+    cp, bilan = comptes(d, communes, groupements)
     # Une colonne après l'autre : le fichier se comprime beaucoup mieux.
-    with zipfile.ZipFile('src/referentiels/referentiels.zip', 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        def poser(n, t): i = zipfile.ZipInfo(n, (1980, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; z.writestr(i, t.encode(), compresslevel=9)
-        for n, t in {**fichiers, 'marches': m, 'avis': a}.items(): poser(n, '\x1e'.join('\n'.join(l[k] for l in t) for k in range(len(t[0]))) if n in ('marches', 'avis', 'monuments') else '\n'.join('\t'.join(l) for l in t))
-    etat = {'date': date, 'millesime': MILLESIME, 'communes': len(communes), 'groupements': len(groupements), 'fiscalitePropre': sum(1 for g in groupements if g[3] in ('CC', 'CA', 'CU', 'METRO', 'MET69')), 'services': len(utiles), 'cpv': len(cpv), 'index': len(index), 'marches': len(m), 'monuments': len(mh), 'sites': len(sites), 'vacancesAu': calendrier_connu(conges), 'avis': len(a), 'avisCriteres': sum(1 for x in a if x[7]), 'avisDu': '20' + '-'.join(re.findall('..', min(x[2] for x in a))), 'avisAu': '20' + '-'.join(re.findall('..', max(x[2] for x in a))), 'marchesDu': '20' + '-'.join(re.findall('..', min(x[3] for x in m))), 'marchesAu': '20' + '-'.join(re.findall('..', max(x[3] for x in m)))}
+    enfermer({n: ecrire(n, x) for n, x in {**fichiers, 'marches': m, 'avis': a, 'comptes': cp}.items()})
+    etat = {'date': date, 'millesime': MILLESIME, 'communes': len(communes), 'groupements': len(groupements), 'fiscalitePropre': sum(1 for g in groupements if g[3] in ('CC', 'CA', 'CU', 'METRO', 'MET69')), 'services': len(utiles), 'cpv': len(cpv), 'index': len(index), 'marches': len(m), 'monuments': len(mh), 'sites': len(sites), 'vacancesAu': calendrier_connu(conges), 'avis': len(a), 'avisCriteres': sum(1 for x in a if x[7]), 'avisDu': '20' + '-'.join(re.findall('..', min(x[2] for x in a))), 'avisAu': '20' + '-'.join(re.findall('..', max(x[2] for x in a))), 'marchesDu': '20' + '-'.join(re.findall('..', min(x[3] for x in m))), 'marchesAu': '20' + '-'.join(re.findall('..', max(x[3] for x in m))), **bilan, 'comptesLe': date}
     json.dump(etat, open('src/referentiels/etat.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(etat, os.path.getsize('src/referentiels/referentiels.zip') // 1024, 'Ko'); print('sans mairie dans l’annuaire :', sans_mairie)
     vide = lambda t, k: sum(1 for l in t if not l[k])
@@ -335,5 +389,6 @@ def construire(d, date):
 
 if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == 'telecharger': telecharger(sys.argv[2])
+    elif len(sys.argv) == 3 and sys.argv[1] == 'comptes': seulement_comptes(sys.argv[2])
     elif len(sys.argv) == 4 and sys.argv[1] == 'construire': construire(sys.argv[2], sys.argv[3])
     else: sys.exit(__doc__)

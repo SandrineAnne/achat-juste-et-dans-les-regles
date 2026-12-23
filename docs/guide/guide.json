@@ -9,5 +9,6 @@
  {"id": "suivre", "ou": "Suivre", "titre": "Les garanties ne dorment plus au fond d’un classeur.", "texte": "Lancer, modifier, recevoir, payer, garantir : chaque moment a sa lettre, et les dates partent dans l’agenda.", "image": "12-garanties.webp"},
  {"id": "que-faire", "ou": "Que faire si… ?", "titre": "L’entreprise ne vient plus. On sait quoi lui écrire.", "texte": "36 situations courantes, avec les étapes, le texte officiel, une lettre à relire et le moment d’appeler un juriste.", "image": "11-que-faire-si.webp"},
  {"id": "depenser-moins", "ou": "Dépenser moins", "titre": "On dépense mieux, et on peut l’expliquer.", "texte": "Réparer, partager, compter l’énergie et l’entretien : le moins cher à l’achat n’est pas toujours le moins cher.", "image": "14-depenser-moins.webp"},
+ {"id": "se-le-permettre", "ou": "Dépenser moins", "titre": "On sait ce que ça pèse, avant de signer.", "texte": "Les comptes de la commune sont déjà là. L’outil montre ce que l’achat représente, qui paie, et ce qu’il coûtera chaque année. La décision reste au conseil.", "image": "18-se-le-permettre.webp"},
  {"id": "annee", "ou": "Achats de l’année", "titre": "On voit le seuil arriver.", "texte": "Deux petits achats semblables s’additionnent. L’outil montre ce qu’il reste, et les contrats qui finissent.", "image": "13-annee.webp"}
 ]

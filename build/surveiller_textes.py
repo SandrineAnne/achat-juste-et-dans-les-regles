@@ -7,7 +7,7 @@ Codes de sortie : 0 rien à signaler, 3 quelque chose à lire, 1 surveillance im
 import datetime, html, io, json, os, re, subprocess, sys, tarfile
 
 BASE, SUIVI, TEXTES = os.environ.get('SOURCE_DILA', 'https://echanges.dila.gouv.fr/OPENDATA/'), 'docs/sources/surveillance.json', 'src/coeur/textes.js'
-SUJET = re.compile(r'march[ée]s?\s+publics?|commande publique|seuils? de proc[ée]dure|proc[ée]dures? formalis[ée]e|donn[ée]es essentielles|cahiers? des clauses administratives g[ée]n[ée]rales|r[ée]cip[ée]rocit[ée]|contrats? de concession', re.I)
+SUJET = re.compile(r'march[ée]s?\s+publics?|commande publique|seuils? de proc[ée]dure|proc[ée]dures? formalis[ée]e|donn[ée]es essentielles|cahiers? des clauses administratives g[ée]n[ée]rales|r[ée]cip[ée]rocit[ée]|contrats? de concession|^loi.{0,40}de finances pour \d{4}', re.I)
 NATURES = {'LOI', 'ORDONNANCE', 'DECRET', 'DECRET_LOI', 'ARRETE', 'AVIS', 'CIRCULAIRE', 'RAPPORT'}
 def arret(m): print('SURVEILLANCE IMPOSSIBLE :', m); sys.exit(1)
 def prendre(u):

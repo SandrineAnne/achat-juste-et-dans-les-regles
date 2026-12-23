@@ -2,6 +2,16 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.7.0] — 2026-12-23
+### Ajouté
+- **Peut-on se le permettre ?** Une étape nouvelle dans « Dépenser moins ». Elle montre ce que l'achat pèse dans le budget, qui paie, et ce qu'il coûtera chaque année. Aucun feu vert, aucun feu rouge : la collectivité décide.
+- **Les comptes 2025 sont déjà là** : 34 873 communes, 9 075 intercommunalités et syndicats, 10 298 CCAS. Des chiffres plus récents se saisissent d'un clic.
+- **À l'étape « L'achat »**, une ligne prévient quand l'achat compte vraiment dans le budget. Elle reste cachée pour les petits achats.
+- **L'étude d'impact** : l'outil prévient quand la loi en demande une avant un gros investissement.
+- **Le plan de financement** a sa page Word. Il s'ajoute à la page pour le maire et, si on le demande, à la délibération.
+### À savoir
+- Le taux de la TVA rendue par l'État (FCTVA) baisse avec le budget 2027, adopté mais pas encore publié. L'outil compte au plus bas, le dit, et laisse choisir.
+
 ## [0.6.1] — 2026-12-23
 ### Corrigé
 - **À l'accueil**, la lettre montrée pendant la saisie d'une phrase disait « la achat fixe les modalités » au lieu de « la commune ». Les documents à télécharger n'étaient pas touchés.

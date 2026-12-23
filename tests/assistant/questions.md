@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — Achat juste
 
-Version documentée : 0.6.1
+Version documentée : 0.7.0
 
 Une ligne par question, écrite comme un agent la taperait, puis le début du titre de la réponse attendue. Questions écrites par nous : à remplacer par celles des communes pendant les essais.
 
@@ -71,3 +71,6 @@ Une ligne par question, écrite comme un agent la taperait, puis le début du ti
 - sauvegarder la comparaison des offres → Comment garder les codes en attendant l’IA ?
 - j'ai un zip avec tous les plis → Un seul ZIP contient toutes les offres
 - le nom de l'entreprise est introuvable → L’outil dit que le nom n’est pas dans l’offre
+- est-ce que la commune peut se payer ces travaux → Peut-on se permettre cet achat
+- comment recuperer la tva → Peut-on se permettre cet achat
+- faire un plan de financement → Peut-on se permettre cet achat

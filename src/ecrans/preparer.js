@@ -38,13 +38,14 @@ function ecranAchat(m) {
   const questions = ['Qui achète ?', 'Quel est l’achat ?', 'Combien cela coûte-t-il ?', 'La démarche à suivre'].map(t => el('section', { class: 'question' }, el('h2', {}, t)));
   const pret = etat.toutMontrer ? [true, () => true, () => true, () => true] : [true, () => a.commune || a.objet, () => a.objet && a.famille && a.nature, () => a.montant > 0 && a.objet && a.famille && a.nature];
   const devoiler = () => questions.forEach((q, i) => { const voir = i === 0 || Boolean(pret[i]()); if (voir && q.hidden) { q.hidden = false; q.classList.add('devoile'); if (i === 2) comparables.actualiser(); } });
+  const poids = el('div', { 'aria-live': 'polite' });
   const remplacer = (n, x) => { vider(n); if (x) n.append(x); };
   const maj = () => {
     vider(chaleur);
     if (a.nature === 'travaux' && AJ.seuils.SEUILS_DISPENSE.some(s => s.cas === 'chaleur' && a.date >= s.du && a.date <= s.au)) chaleur.append(caseACocher('Il s’agit d’installer une pompe à chaleur ou de raccorder un bâtiment au réseau de chaleur urbain', a.cas === 'chaleur', x => { a.cas = x ? 'chaleur' : ''; maj(); }));
     else a.cas = '';
     regle.maj({ nature: a.nature, date: a.date, cas: a.cas, montant: AJ.seuils.montantEntier(a.montant, a.autres) });
-    vider(zone).append(resultatDemarche()); remplacer(deja, avisDejaAchete()); remplacer(competence, avisCompetence()); devoiler(); majFeuille();
+    vider(zone).append(resultatDemarche()); remplacer(deja, avisDejaAchete()); remplacer(competence, avisCompetence()); remplacer(poids, avisPoids()); devoiler(); majFeuille();
   };
   const chercheComparables = differer(() => { if (!questions[2].hidden) comparables.actualiser(); }, 300), proposeCodes = differer(() => codes.actualiser(), 300);
   const choisirFamille = k => { const f = AJ.familles.FAMILLES[k]; a.famille = k; if (f.nature) a.nature = f.nature; a.conditionEnv = ''; a.criteres = null; dessinerNature(); codes.actualiser(); maj(); };
@@ -54,6 +55,7 @@ function ecranAchat(m) {
   questions[1].append(champ(a, 'objet', 'L’achat en une phrase', { aide: 'Comme pour l’expliquer à un voisin.', apres: () => { devoiler(); proposeCodes(); chercheComparables(); } }), tuilesFamille(choisirFamille), naturez, competence, codes);
   questions[2].append(el('div', {}, annees, champ(a, 'montant', 'Estimation, hors taxes', { type: 'montant', grand: true, tuto: 'montant', apres: maj, aide: 'Montant inconnu ? Ce que d’autres ont payé s’affiche plus bas.' }), regle, champ(a, 'autres', 'Achats liés, hors taxes', { type: 'montant', apres: maj, aide: 'Les autres travaux de la même opération, ou les achats semblables de l’année. Laissez vide s’il n’y en a pas.' }), el('p', { class: 'aide' }, 'Découper un achat pour rester sous un seuil est interdit. ', refBouton('R. 2121-4'))), deja, comparables,
     champ(a, 'justification', 'Pourquoi cette estimation ?', { lignes: 3, aide: 'Devis précédent, achat comparable… Cette note reste dans le fichier de travail.' }));
+  questions[2].append(poids);
   questions[3].append(el('div', { class: 'duo' }, champ(a, 'date', 'Date de lancement prévue', { type: 'date', apres: maj })), chaleur, aide, zone);
   dessinerAide();
   m.append(el('h1', {}, 'Parlons de l’achat'), el('p', { class: 'chapo' }, 'Quatre questions suffisent pour connaître la démarche. Pendant ce temps, le document s’écrit tout seul.'), ...questions);
@@ -237,7 +239,7 @@ const CLES_ACHAT = ['decideur', 'delegation', 'chapitre', 'seance', 'acheteurId'
 const CLES_SUIVI = [...new Set(['entreprise', 'montant', 'cahier', 'lequel', 'demarche', 'notification', 'debut', 'fin', 'avis', 'pv', 'reception', 'reserves', 'listeReserves', 'finReserves', 'livraison', 'issue', 'baissePrix', 'admission', 'recue', 'executee', 'factureFausse', 'interrompue', 'completee', 'solde', 'decompte', 'decompteFinal', 'projetGeneral', 'litigesDecompte', 'serviceConsultation', 'editionCahier', 'retenue', ...Object.keys(AJ.courriers.DOCS).flatMap(k => AJ.courriers.champsDe(k).map(c => c.cle))])];
 const choisirCles = (x, cles) => Object.fromEntries(cles.filter(k => x && x[k] != null && x[k] !== '').map(k => [k, x[k]]));
 function travailEnObjet() {
-  const a = etat.achat; return { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees }, mieux: etat.mieux ? { pistes: etat.mieux.pistes, categorie: etat.mieux.categorie, options: etat.mieux.options, reglage: etat.mieux.reglage } : null };
+  const a = etat.achat; return { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres, budget: a.budget }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees }, mieux: etat.mieux ? { pistes: etat.mieux.pistes, categorie: etat.mieux.categorie, options: etat.mieux.options, reglage: etat.mieux.reglage } : null };
 }
 function enregistrerTravail() {
   const a = etat.achat; telecharger(BIB.strToU8(JSON.stringify(travailEnObjet(), null, 1)), AJ.word.nomFichier('Achat juste - ' + (a.objet || 'achat')) + '.json', 'application/json');
@@ -251,6 +253,7 @@ function lireTravail(texte) {
   for (const k of CLES_ACHAT) if (k in x.achat) a[k] = simple(x.achat[k]);
   const rangs = (l, cles) => (Array.isArray(l) ? l.slice(0, 200).map(r => Object.fromEntries(cles.map(k => [k, typeof r[k] === 'boolean' ? r[k] : simple(r[k])]))) : null);
   a.quantites = rangs(x.achat.quantites, ['designation', 'unite', 'quantite']);
+  const b = x.achat.budget; if (b && typeof b === 'object') { a.budget = {}; for (const k of AJ.soutenir.CLES) if (k in b) a.budget[k] = simple(b[k]); a.budget.aides = (rangs(b.aides, ['nom', 'montant', 'etat']) || []).slice(0, 8); }
   a.criteres = rangs(x.achat.criteres, ['nom', 'points', 'sous', 'prix', 'env']);
   // L'acheteur est relu dans la liste officielle : un fichier modifié à la main ne peut pas en inventer un.
   const qui = a.acheteurId ? AJ.ref.acheteur(a.acheteurId) : null; if (qui) a.genre = qui.genre; else a.acheteurId = '';

@@ -61,6 +61,16 @@
     abords: r(1, 'mois', 'R. 423-24', "est majoré d'un mois : […] c) Lorsque le projet est situé dans le périmètre d'un site patrimonial remarquable ou dans les abords des monuments historiques"),
     permisPublic: r(5, 'mois', 'R. 423-28', "b) Cinq mois lorsqu'un permis de construire porte sur des travaux relatifs à un établissement recevant du public"),
     autorisationPublic: r(4, 'mois', 'R. 122-16', "Le délai d'instruction de la demande d'autorisation est de quatre mois à compter du dépôt du dossier."),
+    // Financer et tenir dans la durée (RG-88 à RG-90)
+    fctva: r(16.404, '%', 'L. 1615-6', "Le taux de compensation forfaitaire est fixé à 16,404 % pour les dépenses éligibles réalisées à compter du 1er janvier 2015."),
+    participation: r(20, '%', 'L. 1111-10', "cette participation minimale du maître d'ouvrage est de 20 % du montant total des financements apportés par des personnes publiques à ce projet"),
+    avanceDetr: r(30, '%', 'R. 2334-30', 'Une avance représentant 30 % du montant prévisionnel de la subvention peut être versée'),
+    acomptesDetr: r(80, '%', 'R. 2334-30', "Des acomptes, n'excédant pas au total 80 % du montant prévisionnel de la subvention, peuvent être versés"),
+    etude1: r(150, '%', 'D. 1611-35', 'dont la population est inférieure à 5 000 habitants, le seuil est fixé à 150 % des recettes réelles de fonctionnement'),
+    etude2: r(100, '%', 'D. 1611-35', 'dont la population est comprise entre 5 000 et 14 999 habitants, le seuil est fixé à 100 % des recettes réelles de fonctionnement'),
+    etude3: r(75, '%', 'D. 1611-35', 'dont la population est comprise entre 15 000 et 49 999 habitants, le seuil est fixé à 75 % des recettes réelles de fonctionnement'),
+    etude4: r(50, '%', 'D. 1611-35', "dont la population est comprise entre 50 000 et 400 000 habitants, le seuil est fixé à 50 % des recettes réelles de fonctionnement ou à 50 millions d'euros"),
+    etude5: r(25, '%', 'D. 1611-35', "dont la population est supérieure à 400 000 habitants, le seuil est fixé à 25 % des recettes réelles de fonctionnement ou à 100 millions d'euros"),
     preparation: r(2, 'mois', T + '28.1', "Cette période est incluse dans le délai d'exécution du marché. Elle est, sauf stipulation contraire dans les documents particuliers du marché, fixée à une durée de deux mois."),
   };
   // Sous ce total, les CCAG n'appliquent aucune pénalité de retard (19.2.1 et 14.1.3).

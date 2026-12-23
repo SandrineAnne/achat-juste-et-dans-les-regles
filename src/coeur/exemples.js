@@ -83,13 +83,16 @@
   const CONSTAT = { constat: 'Bâche les classes chaque soir et finit en huit semaines.', citation: 'Une bâche protège les classes chaque soir jusqu’à la fin de la couverture.', page: '4' };
   const CHOIX = { raisons: 'Offre la mieux classée, avec 84 points sur 100. Le délai est de huit semaines et les classes sont protégées chaque soir.', motif: 'Offre classée deuxième : délai de douze semaines, protection des classes non décrite.', liensNote: 'Un élu a un lien avec une entreprise : il ne participe pas à cet achat. Décidé par le maire le 3 mars.' };
   const CRITERE = { nom: 'Délai', sous: 'Nombre de semaines proposé', points: '10' };
+  // Commune inventée d'environ 640 habitants.
+  const COMPTES = { recettes: '610 000', epargne: '92 000', rembourse: '31 000', equipement: '118 000', reserves: '145 000', dette: '240 000' }, AIDE = { nom: 'Département' };
+  const BUDGET = { cout: '45 000', emprunt: '40 000', taux: '3,5', duree: '12', entretien: '600', personnel: '0', economies: '2 500', avant: '9 800' };
 
   const famille = a => FAMILLES[a && a.famille] || FAMILLES.batiment;
   const achat = (cle, a) => famille(a)[cle] || ACHAT[cle] || '';
   const suivi = (cle, a) => (cle === 'listeReserves' ? (a && a.nature && a.nature !== 'travaux' ? RESERVES.autre : RESERVES.travaux) : SUIVI[cle] || '');
   const lettre = (doc, cle, a) => (LETTRES[doc] || {})[cle] || suivi(cle, a);
   const quantites = (a, i) => famille(a).quantites[i] || null;
-  const api = { FAMILLES, SANS, LETTRES, MODIFICATION, ANNEE, OPTION, REGLAGE, PISTES, OFFRE, CONSTAT, CHOIX, CRITERE, achat, suivi, lettre, quantites, tous: () => [FAMILLES, ACHAT, SUIVI, RESERVES, LETTRES, MODIFICATION, ANNEE, OPTION, REGLAGE, PISTES, OFFRE, CONSTAT, CHOIX, CRITERE].flatMap(function plat(x) { return typeof x === 'string' ? [x] : Object.values(x).flatMap(plat); }) };
+  const api = { FAMILLES, SANS, LETTRES, MODIFICATION, ANNEE, OPTION, REGLAGE, PISTES, OFFRE, CONSTAT, CHOIX, CRITERE, COMPTES, AIDE, BUDGET, achat, suivi, lettre, quantites, tous: () => [FAMILLES, ACHAT, SUIVI, RESERVES, LETTRES, MODIFICATION, ANNEE, OPTION, REGLAGE, PISTES, OFFRE, CONSTAT, CHOIX, CRITERE, COMPTES, AIDE, BUDGET].flatMap(function plat(x) { return typeof x === 'string' ? [x] : Object.values(x).flatMap(plat); }) };
   racine.AJ = Object.assign(racine.AJ || {}, { exemples: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
