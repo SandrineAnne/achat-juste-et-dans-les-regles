@@ -48,3 +48,4 @@ Version documentée : 0.5.0
 | 23/12/2026 | Bonnes pratiques paraphrasées, jamais recopiées, à part des règles de droit | Un guide conseille, un texte oblige. Les mélanger ferait croire à des obligations |
 | 23/12/2026 | BOAMP montré comme un usage | Un avis publié n'est ni vérifié, ni exemplaire |
 | 23/12/2026 | Guide du sourçage : édition de mars 2019 | L'édition de décembre 2025 n'a pas pu être ouverte. L'outil écrit qu'une version plus récente existe |
+| 23/12/2026 | Menus en onglets de dossier, avec icône ; les trois temps d'un achat reliés | Demande de l'autrice : menus trop discrets. L'ordre se voit sans explication |

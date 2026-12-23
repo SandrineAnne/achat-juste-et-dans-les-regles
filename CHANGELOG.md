@@ -46,6 +46,7 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - **Références** : quatre numéros du CCAG corrigés, textes récents ajoutés, liens vers les versions consolidées, nom du code à côté de chaque numéro.
 - Formules plus prudentes quand une seule décision de justice est citée.
 ### Modifié
+- **Des menus bien visibles** : grands onglets avec une icône, menu ouvert en bleu nuit. Préparer, Comparer et Suivre se tiennent, dans l'ordre d'un achat. Sur téléphone, les six menus se voient d'un coup d'œil ; avant, il fallait les faire glisser.
 - L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé.
 - Le fichier de travail garde aussi le suivi et le calendrier. Les anciens fichiers se rouvrent.
 - À chaque nouvelle étape, le document revient à droite ; avant, les textes officiels restaient affichés après une lecture.
