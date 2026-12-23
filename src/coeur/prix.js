@@ -44,9 +44,16 @@
     });
   }
   /* Totaux écrits en toutes lettres dans une offre (« Total HT : 98 450,00 € »). Un montant sans le mot « total » n'est jamais proposé :
-     dans un tableau, une quantité peut se coller au prix et former un faux nombre. */
+     dans un tableau, une quantité peut se coller au prix et former un faux nombre. Sans signe €, la ligne ne doit porter qu'un seul nombre.
+     « ttc » : le total comprend la TVA, il ne se compare pas. La ligne de TVA n'est pas un total. */
   function totauxEcrits(texte) {
-    return String(texte).split('\n').map(l => l.trim()).filter(l => /total|montant/i.test(l)).map(l => { const m = /(?<![\d,])(\d{1,3}(?:[ \u00a0\u202f.]?\d{3})*(?:[.,]\d{1,2})?)\s?(?:€|euros?|EUR)/i.exec(l); return m ? { ligne: l.slice(0, 90), montant: lireMontant(m[1]) } : null; }).filter(x => x && x.montant);
+    const N = '(\\d{1,3}(?:[ \u00a0\u202f.,]?\\d{3})*(?:[.,]\\d{1,2})?)';
+    return String(texte).split('\n').map(l => l.trim()).filter(l => /total|montant/i.test(l)).map(l => {
+      const ttc = /t\.?t\.?c|toutes taxes/i.test(l), ht = /(?<!\p{L})h\.?t(?!\p{L})|hors[ \u00a0]*tax/iu.test(l); if (!ttc && !ht && /tva|remise|acompte|avance|assur|garanti/i.test(l)) return null; if (/tva/i.test(l) && !ttc && !/total[^|]{0,12}h\.?t/i.test(l)) return null;
+      const u = '\\s?(?:€|euros?|EUR|E(?!\\p{L}))', avecSigne = [...l.matchAll(new RegExp('(?<![\\d,.])' + N + u, 'giu'))], apres = /(?:€|EUR)\s?(\d[\d \u00a0\u202f.]*(?:,\d{1,2})?)/i.exec(l), nus = l.match(new RegExp('(?<![\\d,.])' + N + '(?![\\d%]|[ \u00a0]?(?:%|m²|m2|ml|jours?|ans?))', 'gu')) || [];
+      const x = avecSigne.length ? avecSigne[avecSigne.length - 1][1] : apres ? apres[1] : nus.length === 1 && /[.,]\d{2}$|\d{3}/.test(nus[0]) ? nus[0] : null;
+      return x ? { ligne: l.replace(/[ \u00a0]+/g, ' ').slice(0, 90), montant: lireMontant(x.replace(/,(?=\d{3})/g, '')), ttc: ttc && !ht, ht } : null;
+    }).filter(x => x && x.montant);
   }
   const api = { totauxEcrits, lireMontant, afficher, proportionnelle, verifierFormule, notesPrix, prixAExpliquer, REPERE_ECART };
   racine.AJ = Object.assign(racine.AJ || {}, { prix: api });

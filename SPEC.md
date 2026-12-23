@@ -117,6 +117,16 @@ Ouverture :
 - RG-77 — Un effacement s'annule pendant une minute. Ensuite, plus rien n'existe.
 - RG-78 — Si l'entreprise reçoit des données sur des personnes, le contrat contient un article à compléter et à faire relire par le délégué à la protection des données.
 
+Comparer, masquer, remettre les noms :
+- RG-79 — Les personnes sont reconnues par la civilité, le métier ou un prénom de l'Insee. Un nom appris sur une page est masqué dans toute l'offre. Dans le doute (prénom seul, nom qui est aussi un mot), l'agent décide. Ce que la collectivité a publié elle-même (lieu, objet, commune) reste lisible.
+- RG-80 — Une seconde liste, indépendante, montre les mots à majuscule qui ne sont pas des mots ordinaires. Elle informe, elle ne bloque pas.
+- RG-81 — Un mot se masque par sélection, au clavier ou d'un clic. L'outil dit à combien d'endroits il l'a masqué, ou qu'il n'y est pas.
+- RG-82 — Un code donné ne change jamais de sens. Au retour, les codes abîmés sont reconnus, les codes inconnus sont signalés et laissés tels quels. Le passage affiché est celui de l'offre, lettre pour lettre.
+- RG-83 — Une réponse abîmée ou coupée est reprise dans ce qu'elle a de lisible. Un nombre du résumé absent du passage est signalé. Une réponse portant la référence d'un autre dossier est refusée.
+- RG-84 — Dans un tableur, un nombre d'une colonne de prix, ou d'une colonne sans titre clair, est masqué comme un prix.
+- RG-85 — Un ZIP qui contient plusieurs dossiers fait poser la question : une entreprise par dossier ? La lettre d'une entreprise retirée n'est jamais redonnée. Un nom absent de l'offre est signalé.
+- RG-86 — La comparaison s'enregistre dans un nouveau fichier, avec les offres et les codes. À la réouverture, un document reste « relu » seulement si son texte masqué est identique.
+
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
 - Données embarquées : fichiers publics (Insee, DILA, DGCL, Union européenne, ministères de l'Économie, de la Culture et de l'Éducation nationale), voir `docs/mise-a-jour.md`
@@ -158,6 +168,11 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-21 (RG-73) — « L'entreprise ne vient plus » mène à la mise en demeure ; les titres des 36 situations sont tous reconnus.
 - CA-22 (RG-74) — « Des chaises, 4 000 euros TTC » ne remplit aucun montant.
 - CA-23 (RG-76) — Le 31 décembre 2026, 120 000 € de travaux donnent « consultation » et annoncent le changement du lendemain ; le 1er janvier 2027, « des devis suffisent ».
+- CA-24 (RG-79) — « Paul Durand, gérant » page 1, « Durand » page 2 : aucun des deux ne sort.
+- CA-25 (RG-82) — « [personne a 1] » et « [Personne A1] » rendent le même nom ; « [Personne A9] », inconnu, reste tel quel et il est signalé.
+- CA-26 (RG-83) — Résumé « 6 semaines », passage « 8 semaines » : le 6 est signalé.
+- CA-27 (RG-85) — Entreprises A, B, C ; B est retirée, une autre est ajoutée : elle reçoit D.
+- CA-28 (RG-86) — Comparaison enregistrée puis rouverte : les codes rendent les mêmes noms.
 - CA-20 (RG-72) — Prix à 61 points sur 100 : « À regarder ». À 60 : rien à signaler.
 
 ## 9. Hors périmètre

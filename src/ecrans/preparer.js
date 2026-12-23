@@ -236,9 +236,11 @@ const CLES_ACHAT = ['decideur', 'delegation', 'chapitre', 'seance', 'acheteurId'
 // RG-57 : le suivi et le calendrier voyagent avec l'achat. Mêmes précautions à la lecture : clés connues, texte ou nombre.
 const CLES_SUIVI = [...new Set(['entreprise', 'montant', 'cahier', 'lequel', 'demarche', 'notification', 'debut', 'fin', 'avis', 'pv', 'reception', 'reserves', 'listeReserves', 'finReserves', 'livraison', 'issue', 'baissePrix', 'admission', 'recue', 'executee', 'factureFausse', 'interrompue', 'completee', 'solde', 'decompte', 'decompteFinal', 'projetGeneral', 'litigesDecompte', 'serviceConsultation', 'editionCahier', 'retenue', ...Object.keys(AJ.courriers.DOCS).flatMap(k => AJ.courriers.champsDe(k).map(c => c.cle))])];
 const choisirCles = (x, cles) => Object.fromEntries(cles.filter(k => x && x[k] != null && x[k] !== '').map(k => [k, x[k]]));
+function travailEnObjet() {
+  const a = etat.achat; return { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees }, mieux: etat.mieux ? { pistes: etat.mieux.pistes, categorie: etat.mieux.categorie, options: etat.mieux.options, reglage: etat.mieux.reglage } : null };
+}
 function enregistrerTravail() {
-  const a = etat.achat, sortie = { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees }, mieux: etat.mieux ? { pistes: etat.mieux.pistes, categorie: etat.mieux.categorie, options: etat.mieux.options, reglage: etat.mieux.reglage } : null };
-  telecharger(BIB.strToU8(JSON.stringify(sortie, null, 1)), AJ.word.nomFichier('Achat juste - ' + (a.objet || 'achat')) + '.json', 'application/json');
+  const a = etat.achat; telecharger(BIB.strToU8(JSON.stringify(travailEnObjet(), null, 1)), AJ.word.nomFichier('Achat juste - ' + (a.objet || 'achat')) + '.json', 'application/json');
   etat.enregistre = true;
 }
 // Seules les clés connues sont reprises, sous forme de texte ou de nombre.
@@ -264,7 +266,8 @@ function lireSuite(x, simple, rangs) {
   return { suivi: s, cal: c, mieux: { pistes, categorie: simple(k.categorie), options: (rangs(k.options, ['nom', 'achat', 'energie', 'entretien', 'fin']) || []).slice(0, 4), reglage: net(k.reglage, ['annees', 'kwh', 'hausse']) } };
 }
 async function ouvrirTravail(fichier) {
-  const texte = fichier && fichier.size < 5e6 ? await fichier.text() : ''; if (AJ.annee.lire(texte)) { ouvrirAnnee(texte); return; }
+  const texte = fichier && fichier.size < 2e8 ? await fichier.text() : ''; if (AJ.annee.lire(texte)) { ouvrirAnnee(texte); return; }
+  const x = lireComparaison(texte); if (x) { reprendreComparaison(x); return; }
   const a = lireTravail(texte);
   if (!a) { annoncer('Ce fichier n’est pas un travail enregistré par Achat juste (E-TRAVAIL-01).'); return; }
   reprendreTravail(a); etat.exemple = false; etat.enregistre = true; annoncer('Travail rouvert.'); allerA(['comparer', 'suivre', 'calendrier'].includes(etat.parcours) ? etat.parcours : 'preparer', etat.parcours === 'comparer' ? etat.etape : 0);

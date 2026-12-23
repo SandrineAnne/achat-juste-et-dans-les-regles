@@ -2,6 +2,18 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.6.0] — 2026-12-23
+### Corrigé
+- **Masquage** : des noms passaient sans alerte (« Paul Durand, gérant », un nom repris seul à la page suivante, un sous-traitant cité deux fois), ainsi que des prix écrits « 98 450.00 » ou « € 98 450 ».
+- **Comparer** : après le retrait d'une entreprise, la suivante pouvait recevoir une lettre déjà prise. Deux « Devis.pdf » dans la même offre se confondaient.
+- **Comparer** : le total TVA comprise n'est plus proposé comme total à reprendre. « 5 jours » n'est plus retrouvé dans « 15 jours ».
+- **Réponse de l'IA** : une phrase avant, une virgule en trop ou une fin coupée faisaient tout refuser.
+### Ajouté
+- **Comparer : tous les plis d'un coup.** Un seul ZIP suffit, l'outil propose de séparer les entreprises. Les dossiers se glissent aussi. Excel et LibreOffice sont lus.
+- **Remettre les vrais noms** : la réponse de l'IA revient avec les vrais noms et le passage exact de l'offre. Un autre texte peut aussi être collé. Codes inconnus, nombres absents du passage et réponse d'un autre dossier sont signalés.
+- **Enregistrer la comparaison**, pour reprendre plus tard sans perdre les offres, les codes ni les constats.
+- **« Encore visibles »** : les mots inhabituels qui restent dans un document masqué, à masquer d'un clic. « Voir ce que l'IA recevra » montre le texte tel qu'il partira.
+
 ## [0.5.0] — 2026-12-23
 ### Ajouté
 - **Une phrase suffit pour commencer.** On écrit l'achat ou le problème avec ses mots. L'outil montre ce qu'il a compris, et ne pose que les questions qui manquent. Sans IA, sans envoi.

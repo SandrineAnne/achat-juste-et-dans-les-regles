@@ -9,7 +9,7 @@ body:
     validations: { required: true }
   - type: input
     id: version
-    attributes: { label: "Version écrite en bas de l'outil", placeholder: "v0.5.0, listes du 22/12/2026" }
+    attributes: { label: "Version écrite en bas de l'outil", placeholder: "v0.6.0, listes du 22/12/2026" }
   - type: input
     id: source
     attributes: { label: "Lien vers le bon texte ou la bonne donnée, si connu" }

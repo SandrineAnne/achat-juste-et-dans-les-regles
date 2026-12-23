@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.5.0
+Version documentée : 0.6.0
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -54,3 +54,8 @@ Version documentée : 0.5.0
 | 23/12/2026 | Pas de fenêtre de bienvenue à l'ouverture | Elle cachait l'outil au premier regard. La visite est un lien visible |
 | 23/12/2026 | Contrôle automatique de chaque proposition avant acceptation | La publication s'arrêtait après la fusion : l'erreur se découvrait trop tard |
 | 23/12/2026 | Article sur les données personnelles ajouté au contrat, à faire relire | Le règlement européen exige un contrat ; l'outil n'en disait rien |
+| 23/12/2026 | Reconnaître les personnes avec les prénoms de l'Insee, en plus des tournures | Les tournures seules laissaient passer « Paul Durand, gérant ». Mesuré sur 20 000 intitulés publiés : 2 % contiennent un nom masqué, presque toujours une personne qui a donné son nom à un lieu |
+| 23/12/2026 | Montrer les mots inhabituels encore visibles | Aucun repérage n'est parfait. Une seconde liste, construite autrement, aide la relecture au lieu de la remplacer |
+| 23/12/2026 | Enregistrer la comparaison, offres comprises | Sans la table des codes, la réponse arrivée le lendemain était inutilisable. Le fichier le dit : à garder comme les offres |
+| 23/12/2026 | Une référence dans chaque dossier masqué | Deux achats ont tous deux une « Entreprise A ». Sans référence, l'outil pouvait remettre les noms d'un autre achat |
+| 23/12/2026 | Tableurs : masquer dans le doute | Un nombre sans signe € dans une cellule est souvent un prix |
