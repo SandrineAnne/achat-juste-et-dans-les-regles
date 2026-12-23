@@ -3,7 +3,7 @@
   'use strict';
   const nodeReq = typeof require === 'function' && typeof module !== 'undefined';
   const D = nodeReq ? require('./dates.js') : racine.AJ.dates, S = nodeReq ? require('./seuils.js') : racine.AJ.seuils, G = nodeReq ? require('./regles.js') : racine.AJ.regles;
-  const NATURES = ['travaux', 'fournitures', 'services'], CLES = ['objet', 'nature', 'groupe', 'montant', 'date', 'entreprise', 'fin', 'avance', 'concurrence'];
+  const NATURES = ['travaux', 'fournitures', 'services'], CLES = ['objet', 'nature', 'groupe', 'montant', 'date', 'entreprise', 'fin', 'avance', 'concurrence', 'categorie', 'reemploi', 'recycle'];
   const plie = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const arrondi = n => Math.round(n * 100) / 100;
 
@@ -11,7 +11,7 @@
   function propre(x) {
     const r = {}; for (const k of CLES) r[k] = String(x && x[k] != null ? x[k] : '').slice(0, 300);
     r.montant = Number(String(r.montant).replace(',', '.')) || 0; r.avance = Math.min(24, Math.max(0, Math.round(Number(r.avance) || 0)));
-    if (!NATURES.includes(r.nature)) r.nature = ''; r.concurrence = r.concurrence === 'oui' ? 'oui' : ''; for (const k of ['date', 'fin']) if (!D.bonne(r[k])) r[k] = ''; return r;
+    if (!NATURES.includes(r.nature)) r.nature = ''; r.concurrence = r.concurrence === 'oui' ? 'oui' : ''; for (const k of ['reemploi', 'recycle']) r[k] = Math.max(0, Number(String(r[k]).replace(',', '.')) || 0); if (!/^(?:\d|1[0-6])$/.test(r.categorie)) r.categorie = ''; for (const k of ['date', 'fin']) if (!D.bonne(r[k])) r[k] = ''; return r;
   }
   /* Un groupe = une opération pour les travaux (R. 2121-5), un ensemble homogène pour le reste (R. 2121-6).
      Le classement revient à l'agent : l'outil additionne ce qui porte le même nom de groupe, et la même nature de seuil. */

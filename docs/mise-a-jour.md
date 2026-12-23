@@ -21,6 +21,14 @@ Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 j
 
 La surveillance cherche les articles par leur numéro officiel et les nouveaux textes par leur titre : elle peut en oublier. La relecture complète ci-dessous reste utile une fois par an, en décembre.
 
+## Après un changement : refaire la preuve
+
+1. `node build/affirmations.js "R. 2192-10"` donne les phrases qui s'appuient sur ce texte. Le signalement hebdomadaire les liste aussi.
+2. Mettre la base à jour avec `build/extraire_sources.py`, jamais à la main. Les passages qui ont changé font échouer `tests/test_preuves.js`.
+3. Corriger la phrase **et** son passage. Un délai ou un montant se change dans `src/coeur/regles.js`.
+4. `node build/relire.js` écrit ce qui reste à relire. Après lecture : `node build/relire.js --par ia AAAA-MM-JJ`. Pour un juriste : `node build/relire.js --par juriste AAAA-MM-JJ fichier.json`, avec le fichier que le carnet lui permet d'enregistrer.
+5. `node build/carnet.js` fabrique le carnet de relecture. Il est aussi publié avec le site.
+
 ## Relecture complète, à la main
 1. Relire à la source (Libre justice ou Légifrance) chaque texte de `src/coeur/textes.js`. Un article réécrit change d'identifiant LEGIARTI.
 2. Chercher au Journal officiel les lois, décrets, arrêtés et avis récents sur la commande publique. C'est indispensable : une loi peut créer un seuil sans modifier l'article du code (c'est le cas en 2026).

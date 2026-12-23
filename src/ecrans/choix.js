@@ -43,17 +43,18 @@ function barresPrix(c) {
   return el('section', { class: 'barres', 'aria-label': 'Prix à l’échelle, dans l’ordre de dépôt' }, l.map(x => barre(x)), estime ? barre(['Estimation', estime], 'estime') : null);
 }
 function vuePrix(critere, dessiner) {
-  const c = comp(), P = AJ.prix, prix = c.entreprises.map(e => e.prix), bas = P.prixAExpliquer(prix), notes = Number(critere.points) > 0 ? P.notesPrix(prix, Number(critere.points)) : null;
+  const c = comp(), P = AJ.prix, complet = etat.achat.coutComplet === 'oui', cout = e => (e.prix == null ? null : Math.round(AJ.mieux.coutComplet({ achat: e.prix / 100, energie: e.energie, entretien: e.entretien, fin: e.fin }, { annees: etat.achat.coutAnnees, kwh: etat.achat.coutKwh }).total * 100)), prix = c.entreprises.map(e => e.prix), bas = P.prixAExpliquer(prix), notes = Number(critere.points) > 0 ? P.notesPrix(complet ? c.entreprises.map(cout) : prix, Number(critere.points)) : null;
   const carte = (e, i) => {
     const poser = texte => { e.prixTexte = texte; e.prix = P.lireMontant(texte); }, reperes = montantsReperes(e);
     const libelle = champ(e, 'prixTexte', 'Total HT', { apres: () => { e.prix = P.lireMontant(e.prixTexte); } });
     libelle.querySelector('input').addEventListener('change', dessiner);
     return el('section', { class: 'carte' }, el('h3', {}, nomEntreprise(e)), libelle, e.prixTexte && e.prix == null ? el('p', { class: 'message' }, 'Montant illisible. Exemple attendu : 98 450,00') : null,
       reperes.length ? el('div', {}, el('span', { class: 'aide' }, 'Totaux trouvés dans l’offre. Prenez le total hors taxes :'), el('ul', { class: 'liste-simple' }, reperes.map(x => el('li', {}, el('button', { type: 'button', class: 'lien', onclick: () => { poser(P.afficher(x.montant)); dessiner(); } }, x.ligne), el('span', { class: 'meta' }, ' ' + x.ou))))) : null,
+      complet ? el('div', {}, el('span', { class: 'aide' }, 'Coût complet, annoncé dans le dossier :'), champ(e, 'energie', 'Énergie par an, en kWh', { type: 'number', apres: differer(dessiner, 900) }), champ(e, 'entretien', 'Entretien et consommables par an', { type: 'number', apres: differer(dessiner, 900) }), champ(e, 'fin', 'Reprise ou élimination à la fin', { type: 'number', apres: differer(dessiner, 900) }), e.prix != null ? el('p', {}, 'Coût sur ' + (etat.achat.coutAnnees || '…') + ' ans : ', el('strong', {}, P.afficher(cout(e)))) : null) : null,
       notes && notes[i] != null ? el('p', {}, el('strong', {}, notes[i].toLocaleString('fr-FR') + ' points sur ' + critere.points)) : null,
       bas[i] ? el('div', { class: 'message' }, el('p', {}, 'Prix inférieur de ' + bas[i].ecart + ' % à celui des autres. Un écart ne suffit pas à écarter une offre : demandez des explications. ', refBouton('L. 2152-6')), champ(e, 'explications', 'Réponse de l’entreprise', { lignes: 2 })) : null);
   };
-  return [el('p', {}, RAPPEL_PRIX + (notes ? ' La note suit la formule annoncée : (prix le plus bas ÷ prix de l’offre) × ' + critere.points + '.' : '')), barresPrix(c), el('div', { class: 'colonnes', 'data-tuto': 'comparaison' }, c.entreprises.map(carte)),
+  return [el('p', {}, RAPPEL_PRIX + (notes ? (complet ? ' La note suit la formule annoncée : (coût complet le plus bas ÷ coût complet de l’offre) × ' : ' La note suit la formule annoncée : (prix le plus bas ÷ prix de l’offre) × ') + critere.points + '.' : '')), barresPrix(c), el('div', { class: 'colonnes', 'data-tuto': 'comparaison' }, c.entreprises.map(carte)),
     el('p', { class: 'meta' }, 'Le repère de 30 % utilisé pour signaler un prix bas est un choix de l’outil, pas un seuil légal.')].filter(Boolean);
 }
 

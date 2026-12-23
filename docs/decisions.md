@@ -32,3 +32,12 @@ Version documentée : 0.5.0
 | 22/12/2026 | Pas de calcul des intérêts de retard | Il demande le taux de la Banque centrale européenne du semestre : le comptable le connaît, l'outil hors ligne non |
 | 22/12/2026 | Une étape sans texte s'affiche « Conseil pratique » | L'agent doit pouvoir distinguer une règle d'un bon réflexe |
 | 22/12/2026 | Achats de l'année dans un fichier à part | Il se garde toute l'année, un achat se referme |
+| 23/12/2026 | Une preuve recopiée par affirmation, contrôlée par programme | Une référence juste peut accompagner une phrase fausse : c'est arrivé. Le passage oblige à relire |
+| 23/12/2026 | Une seule table pour les délais, seuils et taux | Un même délai écrit à trois endroits finit par différer |
+| 23/12/2026 | Relecture par une IA et par un juriste comptées à part | Ne jamais laisser croire qu'un juriste a relu |
+| 23/12/2026 | Article 12.4.3 du CCAG-Travaux : modification de 2021 reportée dans le texte | Seul extrait cité touché par un arrêté modificatif ; la note du texte le dit |
+| 23/12/2026 | Texte visé dans les actes choisi d'après le montant | De 100 000 à 140 000 € de travaux, l'article R. 2122-8 n'autorise rien |
+| 23/12/2026 | Contrat proposé avec un devis dès 25 000 € | Un devis seul ne prévoit ni retard, ni réception, ni ordre des documents |
+| 23/12/2026 | Coût complet sans taux d'actualisation | Un taux caché changerait le résultat sans que l'agent le voie |
+| 23/12/2026 | Essai des points sur des offres inventées seulement | Régler les points après l'ouverture des offres serait une faute |
+| 23/12/2026 | Un travail par lot | Gérer plusieurs contrats dans un écran perdrait le débutant ; l'outil le dit et garde le montant total |

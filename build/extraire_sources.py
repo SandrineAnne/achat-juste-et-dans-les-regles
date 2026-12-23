@@ -19,6 +19,10 @@ CCAG = {'JORFTEXT000043310421': ('CCAG-Travaux', [('1.1', '1.1. Les stipulations
         'JORFTEXT000043310341': ('CCAG-Fournitures et services', [('1.1', '1.1. Les stipulations du présent', '\n1.2.'), ('1.2', '1.2. Ces marchés', '\n\n'), ('3.1.1', '3.1.1. La notification', '\n3.1.2.'), ('4.1', '4.1. Ordre de priorité', '\n4.2.'), ('9', '9.1. Le titulaire', '\nArticle 10'), ('10.1.1', '10.1.1. Les prix', '\n10.1.2'), ('14.1', '14.1. Pénalités pour retard', '\n14.2.'), ('33', '33.1. Les prestations', '\n33.3'),
         ('13.3', '13.3. Prolongation du délai', '\n\nArticle 14'), ('23.2', '23.2. Lorsque le marché', '\n23.4.'), ('28.2', '28.2. Les opérations de vérification autres', '\n28.3.'), ('30.1', '30.1. Admission', '\n30.2.'), ('30.2', '30.2. Ajournement', '\n30.3.'), ('30.3', '30.3. Réfaction', '\n30.5.'), ('39.2', '39.2. Sauvegarde', '\n39.3.'), ('41.2', '41.2. Sauf dans les cas', '\n41.3.'), ('45.1', '45.1. L\'acheteur peut', '\n45.2.')]),
         'JORFTEXT000043310613': ('CCAG-Prestations intellectuelles', [('1.1', '1.1. Les stipulations du présent', '\n1.2.'), ('1.2', '1.2. Ces marchés', '\n\n'), ('4.1', '4.1. Ordre de priorité', '\n4.2.'), ('14.1', '14.1. Pénalités pour retard', '\n14.2.')])}
+# Décrets non codifiés, lus dans leur version consolidée (réponse entière) : articles repris, par leur début.
+DECRETS = {'LEGITEXT000049185983': ('Décret n° 2024-134', 'relatif aux achats issus du réemploi ou du recyclage', [('art. 2', 'Les catégories de produits et proportions'), ('annexe', 'ANNEXE\nLISTE DES CATÉGORIES')]),
+           'LEGITEXT000041554509': ('Loi n° 2020-105', 'du 10 février 2020, contre le gaspillage', [('art. 58', 'I. - A compter du 1er janvier 2021, les biens acquis annuellement')])}
+RECTIFIES = {('CCAG-Travaux', '12.4.3'): ('représentant du pouvoir adjudicateur', 'maître d\'ouvrage', 'Texte publié en 2021. Les mots « maître d\'ouvrage » du quatrième alinéa viennent de l\'arrêté du 30 septembre 2021, article 1, 5°.')}
 CODE_PUBLIE = ('JORFTEXT000037696277', 'JORFTEXT000037695219')
 
 def nu(s): return re.sub(r'[\W_]+', ' ', s.replace('œ', 'oe').lower()).strip()
@@ -29,12 +33,13 @@ def nom_loi(titre): return next((v for k, v in LOIS.items() if titre.replace('n�
 def arret(message): sys.exit('REFUSÉ : ' + message)
 
 def lire(dossier):
-    r = {'articles': {}, 'jo': {}, 'decisions': {}, 'citations': [], 'publie': '', 'ccag': {}}
+    r = {'decrets': {}, 'articles': {}, 'jo': {}, 'decisions': {}, 'citations': [], 'publie': '', 'ccag': {}}
     for f in glob.glob(os.path.join(dossier, '*.txt')):
         try: d = json.load(open(f, encoding='utf8'))
         except ValueError: continue
         if not isinstance(d, dict): continue
         if d.get('legiarti') and d.get('texte') and d.get('etat') == 'VIGUEUR': r['articles'][d['legiarti']] = d
+        elif d.get('legitext') in DECRETS and isinstance(d.get('articles'), list) and 'derniere_modification' in d: r['decrets'][d['legitext']] = d
         elif d.get('id') in CODE_PUBLIE: r['publie'] += d['texte']
         elif d.get('id') in CCAG and d.get('pagination'): r['ccag'].setdefault(d['id'], {})[d['pagination']['offset']] = d['texte']
         elif d.get('id') in JOURNAL: r['jo'][d['id']] = d
@@ -58,12 +63,20 @@ def textes(r):
         decret = d['nature'] == 'DECRET'
         sortie.append({'ref': ('Décret n° 2026-792, art. 1' if decret else 'Arrêté du 22/12/2022, art. 1' if d['nature'] == 'ARRETE' else 'Avis sur les seuils du ' + '/'.join(reversed(d['date_publi'].split('-')))), 'code': 'Journal officiel', 'id': i,
                        'depuis': d['date_publi'], 'lien': d['source_url'], 'texte': d['articles'][0]['texte'].strip(), 'nota': 'Les arrêtés du 22 décembre 2023 et du 18 mars 2024 ont précisé cet arrêté sans changer la liste des informations.' if d['nature'] == 'ARRETE' else ''})
+    for i, (nom, sujet, parties) in DECRETS.items():
+        d = r['decrets'].get(i) or arret(nom + ' : réponse absente')
+        for num, debut in parties:
+            x = next((k for k in d['articles'] if k.get('etat') == 'VIGUEUR' and k['texte'].strip().startswith(debut)), None) or arret(f'{nom}, {num} : introuvable ou plus en vigueur')
+            sortie.append({'ref': f'{nom}, {num}', 'code': f'{nom}, {sujet}', 'id': x['legiarti'], 'depuis': x['date_debut'], 'lien': f'https://www.legifrance.gouv.fr/loda/id/{i}', 'texte': x['texte'].strip(), 'nota': ''})
     for i, (nom, morceaux) in CCAG.items():
         t = ''.join(r['ccag'][i][k] for k in sorted(r['ccag'][i]))
         for num, debut, fin in morceaux:
             a = t.find(debut); b = t.find(fin, a)
             if a < 0 or b < 0 or b - a > 6000: arret(f'{nom}, art. {num} : extrait introuvable')
-            sortie.append({'ref': f'{nom}, art. {num}', 'code': 'Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)', 'id': f'{i}#{num}', 'depuis': '2021-04-01', 'lien': f'https://www.legifrance.gouv.fr/jorf/id/{i}', 'texte': t[a:b].strip(), 'nota': 'Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article.'})
+            corps, nota = t[a:b].strip(), 'Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article.'
+            if (nom, num) in RECTIFIES:  # modification reportée ici, avec l'arrêté qui l'a faite
+                avant, apres, nota = RECTIFIES[(nom, num)]; corps.count(avant) == 1 or arret(f'{nom}, art. {num} : mots à remplacer introuvables'); corps = corps.replace(avant, apres)
+            sortie.append({'ref': f'{nom}, art. {num}', 'code': 'Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)', 'id': f'{i}#{num}', 'depuis': '2021-04-01', 'lien': f'https://www.legifrance.gouv.fr/jorf/id/{i}', 'texte': corps, 'nota': nota})
     vus = [x['id'] for x in sortie]
     if len(vus) != len(set(vus)): arret('un texte est présent deux fois')
     return sorted(sortie, key=lambda x: (x['code'] != NOMS['CCP'], x['code'], x['ref']))

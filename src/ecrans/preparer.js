@@ -57,6 +57,7 @@ function ecranAchat(m) {
   questions[3].append(el('div', { class: 'duo' }, champ(a, 'date', 'Date de lancement prévue', { type: 'date', apres: maj })), chaleur, aide, zone);
   dessinerAide();
   m.append(el('h1', {}, 'Parlons de l’achat'), el('p', { class: 'chapo' }, 'Quatre questions suffisent pour connaître la démarche. Pendant ce temps, le document s’écrit tout seul.'), ...questions);
+  questions[3].append(el('p', { class: 'info' }, 'Budget serré ? ', el('button', { type: 'button', class: 'lien', onclick: () => allerA('mieux', 0) }, 'Regarder d’abord les autres solutions'), ' : réparer, partager, prendre d’occasion, réduire.'));
   questions.forEach((q, i) => { q.hidden = i > 0 && !pret[i](); });
   dessinerNature(); if (!questions[2].hidden) comparables.actualiser();
   textesDeLEtape(['L. 3', 'R. 2111-1', 'R. 2121-1', 'R. 2121-3', 'R. 2121-4', 'R. 2121-5', 'R. 2121-6', 'R. 2121-7', 'R. 2122-8', 'Loi n° 2026-403, art. 13', 'R. 2131-12', 'L. 5211-17', 'L. 5212-16']);
@@ -137,7 +138,7 @@ function ecranRegles(m) {
   const consultation = d.type === 'consultation', avis = el('div', { 'aria-live': 'polite' });
   const relire = () => { const x = listeAlertes(AJ.controles.alertesLocal((a.capacites || '') + '\n' + (a.piecesExigees || '')).concat(consultation ? [] : AJ.controles.alertesProcedure(a.piecesExigees))); vider(avis); if (x) avis.append(x); };
   m.append(el('h1', {}, 'Les règles du jeu'), el('p', { class: 'chapo' }, 'Le choix s’annonce à l’avance. Seul ce qui est annoncé pourra être regardé.'),
-    el('h2', {}, 'Comment se fera le choix'), el('p', {}, 'Ces critères sont une proposition. Ils s’adaptent à chaque achat. ', refBouton('R. 2152-11')), tableauCriteres(a), blocAvis(),
+    el('h2', {}, 'Comment se fera le choix'), el('p', {}, 'Ces critères sont une proposition. Ils s’adaptent à chaque achat. ', refBouton('R. 2152-11')), tableauCriteres(a), el('p', {}, el('button', { type: 'button', class: 'lien', onclick: () => { mieux().points = null; allerA('mieux', 1); } }, 'Voir ce que ces points valent en euros'), a.nature === 'travaux' && a.famille !== 'batiment' ? null : [' ou ', el('button', { type: 'button', class: 'lien', onclick: () => allerA('mieux', 2) }, 'juger sur le coût complet')]), blocAvis(),
     el('h2', {}, 'Environnement'), consultation ? el('p', {}, 'Le contrat contient au moins une condition sur l’environnement, et le choix au moins un critère. ', refBouton('L. 2112-2'), ' ', refBouton('L. 2152-7')) : el('p', {}, 'Une condition sur l’environnement est à prévoir, même pour un devis. ', refBouton('L. 2112-2')),
     champ(a, 'conditionEnv', 'Condition demandée à l’entreprise', { lignes: 2, aide: 'Proposition à adapter.' }),
     el('h2', {}, 'La réponse des entreprises'), el('div', { class: 'duo' }, champ(a, 'dateLimite', 'Réponse attendue avant le', { type: 'date', aide: delaiDesAutres() || null }), consultation ? champ(a, 'heureLimite', 'Heure limite') : champ(a, 'courriel', 'Adresse courriel de réponse')),
@@ -215,12 +216,12 @@ function ecranDocuments(m) {
 }
 
 // ——— Fichier de travail ———
-const CLES_ACHAT = ['decideur', 'delegation', 'chapitre', 'seance', 'acheteurId', 'abords', 'public', 'siret', 'comptable', 'cpv', 'cpvNom', 'lieuInsee', 'lieuCommune', 'motsComparables', 'commune', 'adresse', 'objet', 'famille', 'nature', 'cas', 'montant', 'autres', 'date', 'justification', 'lieu', 'contexte', 'attendu', 'contraintes', 'delai', 'intervention', 'visite', 'conditionEnv', 'dateLimite', 'heureLimite', 'courriel', 'piecesExigees', 'signataire', 'contact', 'profil', 'dateQuestions', 'capacites', 'lots', 'raisonLots', 'negociation', 'tribunal', 'duree', 'formePrix', 'revision', 'indice', 'formuleRevision', 'delaiCourt', 'avance', 'retenue', 'penalite', 'pluriannuel', 'annuel', 'annees', 'subvention', 'amiante', 'visiteObligatoire', 'validite', 'contratDevis', 'casLots', 'variantes', 'preparation', 'moe', 'matieres', 'sansFranchise', 'servicePublic', 'sanctionLaicite', 'direct', 'urgence'];
+const CLES_ACHAT = ['decideur', 'delegation', 'chapitre', 'seance', 'acheteurId', 'abords', 'public', 'siret', 'comptable', 'cpv', 'cpvNom', 'lieuInsee', 'lieuCommune', 'motsComparables', 'commune', 'adresse', 'objet', 'famille', 'nature', 'cas', 'montant', 'autres', 'date', 'justification', 'lieu', 'contexte', 'attendu', 'contraintes', 'delai', 'intervention', 'visite', 'conditionEnv', 'dateLimite', 'heureLimite', 'courriel', 'piecesExigees', 'signataire', 'contact', 'profil', 'dateQuestions', 'capacites', 'lots', 'raisonLots', 'negociation', 'tribunal', 'duree', 'formePrix', 'revision', 'indice', 'formuleRevision', 'delaiCourt', 'avance', 'retenue', 'penalite', 'pluriannuel', 'annuel', 'annees', 'subvention', 'amiante', 'visiteObligatoire', 'validite', 'contratDevis', 'casLots', 'variantes', 'preparation', 'moe', 'matieres', 'sansFranchise', 'servicePublic', 'sanctionLaicite', 'direct', 'urgence', 'conclusionPistes', 'coutComplet', 'coutAnnees', 'coutKwh'];
 // RG-57 : le suivi et le calendrier voyagent avec l'achat. Mêmes précautions à la lecture : clés connues, texte ou nombre.
 const CLES_SUIVI = [...new Set(['entreprise', 'montant', 'cahier', 'demarche', 'notification', 'debut', 'fin', 'avis', 'pv', 'reception', 'reserves', 'listeReserves', 'finReserves', 'livraison', 'issue', 'baissePrix', 'admission', 'recue', 'executee', 'factureFausse', 'interrompue', 'completee', 'solde', 'decompte', 'decompteFinal', 'projetGeneral', 'litigesDecompte', 'serviceConsultation', 'editionCahier', 'retenue', ...Object.keys(AJ.courriers.DOCS).flatMap(k => AJ.courriers.champsDe(k).map(c => c.cle))])];
 const choisirCles = (x, cles) => Object.fromEntries(cles.filter(k => x && x[k] != null && x[k] !== '').map(k => [k, x[k]]));
 function enregistrerTravail() {
-  const a = etat.achat, sortie = { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees } };
+  const a = etat.achat, sortie = { format: 'achat-juste', version: 1, produit: mention(), achat: { ...Object.fromEntries(CLES_ACHAT.filter(k => a[k] != null).map(k => [k, a[k]])), quantites: a.quantites, criteres: a.criteres }, suivi: { ...choisirCles(etat.suivi, CLES_SUIVI), modifications: etat.suivi.modifications, faites: etat.suivi.faites }, calendrier: { ...choisirCles(etat.cal, ['objectif', 'type', 'autorisation']), durees: etat.cal.durees }, mieux: etat.mieux ? { pistes: etat.mieux.pistes, categorie: etat.mieux.categorie, options: etat.mieux.options, reglage: etat.mieux.reglage } : null };
   telecharger(BIB.strToU8(JSON.stringify(sortie, null, 1)), AJ.word.nomFichier('Achat juste - ' + (a.objet || 'achat')) + '.json', 'application/json');
   etat.enregistre = true;
 }
@@ -242,7 +243,9 @@ function lireTravail(texte) {
 function lireSuite(x, simple, rangs) {
   const net = (o, cles) => { const r = {}; if (o && typeof o === 'object') for (const k of cles) if (k in o) r[k] = simple(o[k]); return r; }, s = net(x.suivi, CLES_SUIVI), c = net(x.calendrier, ['objectif', 'type', 'autorisation']);
   s.modifications = rangs(x.suivi && x.suivi.modifications, ['nom', 'raison', 'montant', 'delai']) || []; s.faites = x.suivi && Array.isArray(x.suivi.faites) ? x.suivi.faites.slice(0, 20).map(simple) : [];
-  c.durees = net(x.calendrier && x.calendrier.durees, ['preparation', 'reponse', 'analyse', 'signature', 'travaux', 'reception']); return { suivi: s, cal: c };
+  c.durees = net(x.calendrier && x.calendrier.durees, ['preparation', 'reponse', 'analyse', 'signature', 'travaux', 'reception']); 
+  const k = x.mieux && typeof x.mieux === 'object' ? x.mieux : {}, pistes = {}; for (const q of AJ.mieux.PISTES) pistes[q.cle] = net(k.pistes && k.pistes[q.cle], ['r', 'note']);
+  return { suivi: s, cal: c, mieux: { pistes, categorie: simple(k.categorie), options: (rangs(k.options, ['nom', 'achat', 'energie', 'entretien', 'fin']) || []).slice(0, 4), reglage: net(k.reglage, ['annees', 'kwh', 'hausse']) } };
 }
 async function ouvrirTravail(fichier) {
   const texte = fichier && fichier.size < 5e6 ? await fichier.text() : ''; if (AJ.annee.lire(texte)) { ouvrirAnnee(texte); return; }
@@ -250,4 +253,4 @@ async function ouvrirTravail(fichier) {
   if (!a) { annoncer('Ce fichier n’est pas un travail enregistré par Achat juste (E-TRAVAIL-01).'); return; }
   reprendreTravail(a); etat.exemple = false; etat.enregistre = true; annoncer('Travail rouvert.'); allerA(['comparer', 'suivre', 'calendrier'].includes(etat.parcours) ? etat.parcours : 'preparer', etat.parcours === 'comparer' ? etat.etape : 0);
 }
-function reprendreTravail(a) { etat.suivi = a.suite.suivi; etat.cal = a.suite.cal; delete a.suite; etat.achat = a; etat.identiteOuverte = false; etat.modifVue = null; }
+function reprendreTravail(a) { etat.suivi = a.suite.suivi; etat.cal = a.suite.cal; etat.mieux = a.suite.mieux; delete a.suite; etat.achat = a; etat.identiteOuverte = false; etat.modifVue = null; }

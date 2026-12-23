@@ -6,6 +6,7 @@ const PARCOURS = {
   preparer: [['L’achat', ecranAchat], ['Le besoin', ecranBesoin], ['Les règles du jeu', ecranRegles], ['Les documents', ecranDocuments]],
   suivre: [['Lancer', ecranLancer], ['Modifier (si besoin)', ecranModifier], ['Recevoir', ecranRecevoir], ['Payer', ecranPayer], ['Garantir', ecranGaranties]],
   aider: [['Que faire si… ?', ecranSituations]], calendrier: [['Le calendrier', ecranCalendrier]], annee: [['Les achats de l’année', ecranAnnee]], premiere: PAS.map(p => [p.t, ecranPremiere]),
+  mieux: [['Une autre solution ?', ecranPistes], ['Ce que valent les points', ecranPoints], ['Le coût complet', ecranCout]],
   comparer: [['Importer', ecranImport], ['Les pièces', ecranPieces], ['Masquer (facultatif)', ecranMasquage], ['Comparer', ecranComparaison], ['Choisir', ecranChoix]],
 };
 
@@ -54,7 +55,7 @@ function ecranAccueil(m) {
   m.append(el('section', { class: 'hero' }, el('div', {}, el('div', {}, el('h1', {}, choisi ? 'Bienvenue. Quel achat aujourd’hui ?' : 'Achetez au juste prix, dans les règles'),
       choisi ? carteAcheteur(revenir) : [el('p', { class: 'chapo' }, 'Indiquer la collectivité suffit : l’outil connaît déjà son adresse, son tribunal et ce que d’autres ont payé pour des achats semblables, partout en France.'), rechercheAcheteur(() => { afficherEtape(false); $('contenu').querySelector('.entree .bouton').focus(); }, { libelle: 'Commune, intercommunalité ou syndicat' })],
       el('div', { class: 'liens' }, el('button', { type: 'button', class: 'lien', id: 'exemple', 'data-tuto': 'exemple', onclick: chargerExemple }, 'Essayer avec un exemple inventé'), el('label', { for: 'f-ouvrir', class: 'lien', tabindex: '0', onkeydown: ev => { if (ev.key === 'Enter') travail.click(); } }, 'Rouvrir un travail enregistré'), travail)), vitrine)),
-    blocMoments(), blocCoince(),
+    blocMoments(), blocCoince(), blocBudget(),
     blocRegle(),
     el('section', { class: 'bloc' }, el('div', {}, el('h2', {}, 'Trois engagements'), el('ul', { class: 'engagements' }, [['Rien n’est inventé', 'Ce qui manque apparaît en jaune. Chaque règle s’affiche avec son texte officiel.'], ['Rien ne sort', 'Tout reste sur l’ordinateur. L’outil n’envoie rien et ne garde rien.'], ['L’humain décide', 'L’outil ne note pas, ne classe pas et n’écarte aucune entreprise.']].map(([t, d]) => el('li', {}, el('strong', {}, t), d))),
       el('h3', {}, 'Ce qu’il ne fait pas'), el('p', {}, 'Il ne traite ni les procédures formalisées ni la maîtrise d’œuvre. Il ne lit pas les documents scannés : il vous les signale. Il ne couvre pas les collectivités d’outre-mer qui ont leurs propres règles d’achat, comme la Nouvelle-Calédonie ou la Polynésie française.'),
@@ -63,7 +64,7 @@ function ecranAccueil(m) {
 /* L'accueil suit la vie d'un achat : la bonne porte se trouve en se demandant où on en est (RG-44). */
 function blocMoments() {
   const lien = (t, f) => el('button', { type: 'button', class: 'lien', onclick: f }, t);
-  const L = [['Un besoin apparaît', 'Quatre questions donnent la démarche. Les documents s’écrivent en direct.', 'Préparer l’achat', () => allerA('preparer', 0), [lien('Être guidé, une question à la fois', () => allerA('premiere', 0)), lien('Partir de la date voulue', () => allerA('calendrier', 0))]],
+  const L = [['Un besoin apparaît', 'Quatre questions donnent la démarche. Les documents s’écrivent en direct.', 'Préparer l’achat', () => allerA('preparer', 0), [lien('Être guidé, une question à la fois', () => allerA('premiere', 0)), lien('Partir de la date voulue', () => allerA('calendrier', 0)), lien('Dépenser moins : une autre solution ?', () => allerA('mieux', 0))]],
     ['Les réponses arrivent', 'Toutes les offres d’un coup. L’outil retrouve ce que dit chacune et rédige la décision.', 'Comparer les offres', () => allerA('comparer', 0), [lien('Une seule entreprise répond', () => ouvrirSituation('une-offre')), lien('Un prix paraît trop bas', () => ouvrirSituation('prix-bas'))]],
     ['Le contrat est signé', 'Les lettres, les délais et les garanties, avec les dates pour l’agenda.', 'Suivre le contrat', () => allerA('suivre', 0), [lien('Payer une facture à temps', () => allerA('suivre', 3)), lien('Recevoir des travaux', () => allerA('suivre', 2))]]];
   return el('section', { class: 'bloc', 'data-tuto': 'moments' }, el('div', {}, el('h2', {}, 'Où en est l’achat ?'), el('ol', { class: 'entrees' }, L.map(([t, d, b, f, liens]) => el('li', { class: 'entree' }, el('strong', {}, t), el('span', {}, d), el('button', { type: 'button', class: 'bouton', onclick: f }, b), liens.length ? el('div', { class: 'autres' }, liens) : null)))));
@@ -72,6 +73,11 @@ function blocCoince() {
   const vues = ['aucune-offre', 'trop-cher', 'retard', 'en-plus', 'facture-fausse', 'conteste'];
   return el('section', { class: 'bloc coince' }, el('div', {}, el('div', {}, el('h2', {}, 'Quelque chose coince ?'), rechercheSituation('Que se passe-t-il ?'), el('div', { class: 'situations' }, vues.map(id => carteSituation(AJ.situations.parId(id)))), el('p', {}, el('button', { type: 'button', class: 'lien', onclick: () => { etat.situation = ''; allerA('aider', 0); } }, 'Voir les ' + AJ.situations.SITUATIONS.length + ' situations'))),
     el('div', { class: 'annee-porte' }, el('h3', {}, 'Et sur l’année ?'), el('p', {}, 'Achats semblables à additionner, seuils bientôt atteints, contrats qui se terminent.'), el('button', { type: 'button', class: 'second', onclick: () => allerA('annee', 0) }, 'Voir les achats de l’année'))));
+}
+/* Le budget se joue avant la consultation : trois leviers, chacun avec son écran (RG-64 à RG-66). */
+function blocBudget() {
+  const L = [['Acheter autrement', 'Réparer, partager, prendre d’occasion, réduire. Huit questions, une page pour garder la trace.', 'Regarder les autres solutions'], ['Régler les points', 'Voir combien une meilleure offre peut coûter de plus. Avant de publier, pas après.', 'Essayer les points'], ['Compter jusqu’au bout', 'Énergie, entretien, fin de vie : le moins cher à l’achat ne l’est pas toujours.', 'Calculer le coût complet']];
+  return el('section', { class: 'bloc budget', 'data-tuto': 'budget' }, el('div', {}, el('h2', {}, 'Le budget est serré ?'), el('ul', { class: 'leviers' }, L.map(([t, d, b], i) => el('li', {}, el('strong', {}, t), el('span', {}, d), el('button', { type: 'button', class: 'second', onclick: () => allerA('mieux', i) }, b))))));
 }
 /* La règle à manipuler : on déplace le montant, la réponse change tout de suite. */
 function blocRegle() {
@@ -128,7 +134,7 @@ async function chargerExemple() {
   ajouterEntreprises(r.recus); allerA('preparer', 0);
   annoncer('Exemple chargé : un achat et trois offres, entièrement inventés.');
 }
-function toutEffacer() { etat.exemple = false; etat.achat = {}; etat.comp = {}; etat.suivi = {}; etat.cal = {}; etat.annee = null; etat.situation = ''; etat.identiteOuverte = false; etat.modifVue = null; etat.parcours = ''; etat.etape = 0; etat.refs = []; vider($('texte')); afficherEtape(true); annoncer('Tout est effacé. Rien n’a été gardé.'); }
+function toutEffacer() { etat.exemple = false; etat.achat = {}; etat.comp = {}; etat.suivi = {}; etat.cal = {}; etat.mieux = null; etat.annee = null; etat.situation = ''; etat.identiteOuverte = false; etat.modifVue = null; etat.parcours = ''; etat.etape = 0; etat.refs = []; vider($('texte')); afficherEtape(true); annoncer('Tout est effacé. Rien n’a été gardé.'); }
 
 function verifierLaBase() {
   const b = AJ.seuils.etatDeLaBase(aujourdhui()), age = Math.floor((Date.parse(aujourdhui()) - Date.parse(AJ.textes.VERIFIE_LE)) / 2628e6);

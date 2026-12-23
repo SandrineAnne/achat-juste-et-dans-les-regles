@@ -661,6 +661,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2152-10",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730477",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730477/2019-04-01",
+  "texte": "Lorsque l'acheteur évalue les coûts selon une approche fondée sur le cycle de vie, il indique dans les documents de la consultation les données que doivent fournir les soumissionnaires et la méthode qu'il utilisera pour déterminer le coût du cycle de vie sur la base de ces données.\nLa méthode utilisée pour évaluer les coûts imputés aux externalités environnementales respecte l'ensemble des conditions suivantes :\na) Elle se fonde sur des critères non-discriminatoires et vérifiables de façon objective ;\nb) Elle est accessible à toutes les parties intéressées ;\nc) Elle implique que les données requises puissent être fournies moyennant un effort raisonnable consenti par des opérateurs économiques normalement diligents.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2152-11",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037730473",
@@ -704,6 +713,15 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587/2026-08-21",
   "texte": "Pour attribuer le marché au soumissionnaire ou, le cas échéant, aux soumissionnaires qui ont présenté l'offre économiquement la plus avantageuse, l'acheteur se fonde sur un ou plusieurs critères non discriminatoires et liés à l'objet du marché ou à ses conditions d'exécution qui peuvent être :\n1° Soit le critère unique du coût, déterminé selon une approche globale qui peut être fondée sur le coût du cycle de vie défini à l'article R. 2152-9 et qui prend en compte les caractéristiques environnementales de l'offre ;\n2° Soit une pluralité de critères parmi lesquels figurent le prix ou le coût. Au moins l'un d'entre eux prend en compte les caractéristiques environnementales de l'offre. Ces critères peuvent également comprendre des aspects qualitatifs ou sociaux.\nCes critères peuvent porter notamment sur les éléments suivants :\na) La qualité, y compris la valeur technique et les caractéristiques esthétiques ou fonctionnelles, l'accessibilité, l'apprentissage, la diversité, les conditions de production et de commercialisation, la garantie de la rémunération équitable des producteurs, le caractère innovant, les performances en matière de protection de l'environnement, de développement des approvisionnements directs de produits de l'agriculture, d'insertion professionnelle des publics en difficulté, la biodiversité, le bien-être animal ;\nb) Les délais d'exécution, les conditions de livraison, le service après-vente et l'assistance technique, la sécurité des approvisionnements, l'interopérabilité et les caractéristiques opérationnelles ;\nc) L'organisation, les qualifications et l'expérience du personnel assigné à l'exécution du marché lorsque la qualité du personnel assigné peut avoir une influence significative sur le niveau d'exécution du marché.\nD'autres critères peuvent être pris en compte s'ils sont justifiés par l'objet du marché ou ses conditions d'exécution.\nLes critères d'attribution retenus doivent pouvoir être appliqués tant aux variantes qu'aux offres de base.",
   "nota": "Conformément au troisième alinéa de l’article 11 du décret n° 2022-767 du 2 mai 2022, ces dispositions entrent en vigueur le 21 août 2026 et s'appliquent aux marchés et aux contrats de concession pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de cette date."
+ },
+ {
+  "ref": "R. 2152-9",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730479",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730479/2019-04-01",
+  "texte": "Le coût du cycle de vie couvre, dans la mesure où ils sont pertinents, tout ou partie des coûts suivants du cycle de vie d'un produit, d'un service ou d'un ouvrage :\n1° Les coûts supportés par l'acheteur ou par d'autres utilisateurs, tels que :\na) Les coûts liés à l'acquisition ;\nb) Les coûts liés à l'utilisation comme la consommation d'énergie et d'autres ressources ;\nc) Les frais de maintenance ;\nd) Les coûts liés à la fin de vie comme les coûts de collecte et de recyclage ;\n2° Les coûts imputés aux externalités environnementales et liés au produit, au service ou à l'ouvrage pendant son cycle de vie, à condition que leur valeur monétaire puisse être déterminée et vérifiée. Ces coûts peuvent inclure le coût des émissions de gaz à effet de serre et d'autres émissions polluantes ainsi que d'autres coûts d'atténuation du changement climatique.",
+  "nota": ""
  },
  {
   "ref": "R. 2162-13",
@@ -1305,8 +1323,8 @@
   "id": "JORFTEXT000043310421#12.4.3",
   "depuis": "2021-04-01",
   "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "12.4.3. Dans un délai de trente jours à compter de la date à laquelle ce décompte général lui a été notifié, le titulaire envoie au maître d'ouvrage, avec copie au maître d'œuvre, ce décompte revêtu de sa signature, avec ou sans réserves, ou fait connaître les motifs pour lesquels il refuse de le signer.\nSi la signature du décompte général est donnée sans réserve par le titulaire, il devient le décompte général et définitif du marché. La date de sa notification au maître d'ouvrage constitue le départ du délai de paiement.\nCe décompte lie définitivement les parties, sauf en ce qui concerne la mention prévue à l'article 12.4.2, les montants des révisions de prix et des intérêts moratoires afférents au solde.\nEn cas de contestation sur le montant des sommes dues, le représentant du pouvoir adjudicateur règle, dans un délai de trente jours à compter de la date de réception de la notification du décompte général assorti des réserves émises par le titulaire ou de la date de réception des motifs pour lesquels le titulaire refuse de signer, les sommes admises dans le décompte final. Après résolution du désaccord, il procède, le cas échéant, au paiement d'un complément, majoré, s'il y a lieu, des intérêts moratoires.\nCe désaccord est réglé dans les conditions mentionnées à l'article 55 du présent CCAG\nSi les réserves sont partielles, le titulaire est lié par son acceptation implicite des éléments du décompte général sur lesquels ses réserves ne portent pas.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "texte": "12.4.3. Dans un délai de trente jours à compter de la date à laquelle ce décompte général lui a été notifié, le titulaire envoie au maître d'ouvrage, avec copie au maître d'œuvre, ce décompte revêtu de sa signature, avec ou sans réserves, ou fait connaître les motifs pour lesquels il refuse de le signer.\nSi la signature du décompte général est donnée sans réserve par le titulaire, il devient le décompte général et définitif du marché. La date de sa notification au maître d'ouvrage constitue le départ du délai de paiement.\nCe décompte lie définitivement les parties, sauf en ce qui concerne la mention prévue à l'article 12.4.2, les montants des révisions de prix et des intérêts moratoires afférents au solde.\nEn cas de contestation sur le montant des sommes dues, le maître d'ouvrage règle, dans un délai de trente jours à compter de la date de réception de la notification du décompte général assorti des réserves émises par le titulaire ou de la date de réception des motifs pour lesquels le titulaire refuse de signer, les sommes admises dans le décompte final. Après résolution du désaccord, il procède, le cas échéant, au paiement d'un complément, majoré, s'il y a lieu, des intérêts moratoires.\nCe désaccord est réglé dans les conditions mentionnées à l'article 55 du présent CCAG\nSi les réserves sont partielles, le titulaire est lié par son acceptation implicite des éléments du décompte général sur lesquels ses réserves ne portent pas.",
+  "nota": "Texte publié en 2021. Les mots « maître d'ouvrage » du quatrième alinéa viennent de l'arrêté du 30 septembre 2021, article 1, 5°."
  },
  {
   "ref": "CCAG-Travaux, art. 12.4.4",
@@ -2191,6 +2209,24 @@
   "nota": "Aux termes du II de l'article 4 de la loi n° 2014-110 du 6 février 2014, modifié par le VII de l'article 68 de la loi n° 2015-992 du 17 août 2015, ces dispositions entrent en vigueur à compter du 1er janvier 2019."
  },
  {
+  "ref": "Décret n° 2024-134, annexe",
+  "code": "Décret n° 2024-134, relatif aux achats issus du réemploi ou du recyclage",
+  "id": "LEGIARTI000049186009",
+  "depuis": "2024-02-24",
+  "lien": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000049185983",
+  "texte": "ANNEXE\nLISTE DES CATÉGORIES DE PRODUITS POUR LESQUELS SONT FIXÉES DES PROPORTIONS MINIMALES DE MONTANT ANNUEL D'ACQUISITION DE BIENS ISSUS DU RÉEMPLOI OU DE LA RÉUTILISATION OU COMPORTANT DES MATIèRES RECYCLéES\nLes proportions minimales indiquées sont à respecter par ligne du tableau ci-dessous.\nLigne | Catégories de produits | % issu du réemploi ou de la réutilisation 2024 | % intégrant des matières recyclées 2024 | | % issu du réemploi ou de la réutilisation 2027 | % intégrant des matières recyclées 2027 | | % issu du réemploi ou de la réutilisation 2030 | % intégrant des matières recyclées 2030\n1 | Produits textiles à l'exception des équipements de protection individuels | 8 | 20 | | 15 | 25 | | 15 | 30\n2 | Matériel informatique et téléphonie | 20 | 20 | | 25 | 25 | | 30 | 30\n3 | Matériel de reprographie et d'impression | 20 | 20 | | 25 | 25 | | 25 | 30\n4 | Consommables d'impression | 20 | 20 | | 25 | 25 | | 30 | 30\n5 | Papier | 0 | 40 | | 0 | 40 | | 0 | 40\n6 | Fournitures de bureau | 0 | 30 | | 0 | 40 | | 0 | 50\n7 | Engins de transport et pièces détachées | 20 | 10 | | 20 | 10 | | 25 | 15\n8 | Véhicules et pièces détachées | 5 | 40 | | 10 | 50 | | 10 | 70\n9 | Mobilier et aménagement d'intérieur | 20 | 15 | | 20 | 20 | | 25 | 25\n10 | Mobilier urbain | 5 | 20 | | 5 | 30 | | 5 | 40\n11 | Equipements de collecte des déchets | 5 | 20 | | 10 | 25 | | 15 | 30\n12 | Bocaux et flacons | 10 | 10 | | 15 | 15 | | 20 | 20\n13 | Articles et équipement sportifs | 5 | 20 | | 10 | 25 | | 10 | 30\n14 | Matériel d'entretien des espaces verts | 10 | 10 | | 11 | 10 | | 17 | 15\n15 | Bâtiments modulaires ou préfabriqués | 20 | 20 | | 25 | 25 | | 30 | 30\n16 | Gros électroménager, y compris appareils professionnels | 20 | 20 | | 25 | 25 | | 30 | 30\n17 | Jeux et jouets | 5 | 20 | | 10 | 25 | | 15 | 30",
+  "nota": ""
+ },
+ {
+  "ref": "Décret n° 2024-134, art. 2",
+  "code": "Décret n° 2024-134, relatif aux achats issus du réemploi ou du recyclage",
+  "id": "LEGIARTI000049185997",
+  "depuis": "2024-02-24",
+  "lien": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000049185983",
+  "texte": "Les catégories de produits et proportions minimales de biens issus du réemploi ou de la réutilisation et les proportions minimales de biens intégrant des matières recyclées devant être acquis par les personnes publiques mentionnées à l'article 1er sont définies en annexe au présent décret. Ces proportions sont exprimées en pourcentage du montant annuel hors taxes de la dépense consacrée à l'achat de chaque catégorie de produits au cours d'une année civile. La liste détaillée des produits relevant de chaque catégorie mentionnée en annexe est précisée par arrêté du ministre chargé de l'économie et du ministre chargé de l'environnement.\nLa valorisation des dons est réalisée sur la base d'un barème prévu par arrêté du ministre chargé de l'économie et du ministre chargé de l'environnement.",
+  "nota": ""
+ },
+ {
   "ref": "Arrêté du 22/12/2022, art. 1",
   "code": "Journal officiel",
   "id": "JORFTEXT000046850496",
@@ -2260,6 +2296,15 @@
   "depuis": "2026-05-28",
   "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054133238/2026-05-28",
   "texte": "I. - L'acheteur peut passer un marché public sans publicité ni mise en concurrence préalables portant sur des travaux, des fournitures ou des services innovants, au sens du second alinéa de l'article L. 2172-3 du code de la commande publique, et répondant à un besoin dont la valeur estimée est inférieure au seuil européen applicable aux marchés de fournitures et de services passés par les autorités publiques centrales agissant en tant que pouvoirs adjudicateurs et qui figure dans un avis annexé au même code.\nLe premier alinéa du présent I est également applicable aux lots dont le montant est inférieur au seuil mentionné au même premier alinéa pour les marchés de travaux et à 80 000 euros hors taxes pour les marchés de services et de fournitures, à la condition que le montant cumulé de ces lots n'excède pas 20 % de la valeur totale estimée de tous les lots.\nLorsqu'il fait usage de cette faculté, l'acheteur veille à choisir une offre pertinente, à faire une bonne utilisation des deniers publics et à ne pas contracter systématiquement avec un même opérateur économique lorsqu'il existe une pluralité d'offres susceptibles de répondre au besoin.\nII. - Le I entre en vigueur le 1 er juillet 2026 et s'applique aux marchés publics pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de cette même date.\nIII. - Le présent article est applicable aux marchés publics conclus par l'Etat et ses établissements publics dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises.",
+  "nota": ""
+ },
+ {
+  "ref": "Loi n° 2020-105, art. 58",
+  "code": "Loi n° 2020-105, du 10 février 2020, contre le gaspillage",
+  "id": "LEGIARTI000041554728",
+  "depuis": "2020-02-12",
+  "lien": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000041554509",
+  "texte": "I. - A compter du 1er janvier 2021, les biens acquis annuellement par les services de l'Etat ainsi que par les collectivités territoriales et leurs groupements sont issus du réemploi ou de la réutilisation ou intègrent des matières recyclées dans des proportions de 20 % à 100 % selon le type de produit.\nII. - En cas de contrainte opérationnelle liée à la défense nationale ou de contrainte technique significative liée à la nature de la commande publique, le pouvoir adjudicateur n'est pas soumis à l'obligation prévue au I.\nIII. - Un décret en Conseil d'Etat fixe la liste des produits concernés et, pour chaque produit, les taux pouvant être issus du réemploi, de la réutilisation ou du recyclage correspondant à ces produits.",
   "nota": ""
  }
 ]; // nodate : textes officiels
@@ -2407,7 +2452,9 @@
   "dit": "Une formule qui écrase les écarts de prix est irrégulière",
   "regle": "RG-18",
   "extraits": [
-   "une telle méthode de notation avait pour effet de neutraliser les écarts entre les prix de sorte que les offres ne pouvaient être différenciées qu'au regard des autres critères de sélection et qu'elle était ainsi susceptible de conduire à ce que l'offre économiquement la plus avantageuse ne soit pas choisie"
+   "une telle méthode de notation avait pour effet de neutraliser les écarts entre les prix de sorte que les offres ne pouvaient être différenciées qu'au regard des autres critères de sélection et qu'elle était ainsi susceptible de conduire à ce que l'offre économiquement la plus avantageuse ne soit pas choisie",
+   "ces méthodes de notation sont entachées d'irrégularité si, en méconnaissance des principes fondamentaux d'égalité de traitement des candidats et de transparence des procédures, elles sont par elles-mêmes de nature à priver de leur portée les critères de sélection ou à neutraliser leur pondération",
+   "une telle méthode de notation avait pour effet de neutraliser les écarts entre les prix"
   ]
  },
  {
@@ -2643,6 +2690,16 @@
   "extraits": [
    "doit ainsi être regardé comme entrant dans le champ des marchés ayant pour objet des services sociaux et autres services spécifiques au sens des dispositions précitées de l'article R. 2123-1 du code de la commande publique",
    "inférieur au seuil européen de 750 000 euros soumettant à une procédure formalisée les contrats de la commande publique ayant pour objet de telles prestations"
+  ]
+ },
+ {
+  "sujet": "Comparer sur un scénario",
+  "decision": "Cour administrative d’appel de Paris, 13 mai 2026, n° 25PA03468",
+  "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054104645",
+  "dit": "Comparer les prix sur une simulation est possible, si elle colle au marché, n’avantage aucun aspect particulier et est la même pour tous",
+  "regle": "RG-66",
+  "extraits": [
+   "à la triple condition qu'elle corresponde à l'objet du marché, que le choix du contenu de la simulation n'ait pas pour effet d'en privilégier un aspect particulier de telle sorte que le critère du prix s'en trouverait dénaturé et que le montant des offres proposées par chaque candidat soit reconstitué en recourant à la même simulation"
   ]
  }
 ]; // nodate : décisions datées

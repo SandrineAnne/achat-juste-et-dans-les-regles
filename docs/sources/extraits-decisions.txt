@@ -32,6 +32,8 @@ pour juger insuffisant le délai laissé aux candidats pour présenter une offre
 les documents de la consultation recelaient des contradictions ne permettant pas aux candidats de connaître avec précision la durée d'exécution du marché
 @@ CETATEXT000029691320
 une telle méthode de notation avait pour effet de neutraliser les écarts entre les prix de sorte que les offres ne pouvaient être différenciées qu'au regard des autres critères de sélection et qu'elle était ainsi susceptible de conduire à ce que l'offre économiquement la plus avantageuse ne soit pas choisie
+ces méthodes de notation sont entachées d'irrégularité si, en méconnaissance des principes fondamentaux d'égalité de traitement des candidats et de transparence des procédures, elles sont par elles-mêmes de nature à priver de leur portée les critères de sélection ou à neutraliser leur pondération
+une telle méthode de notation avait pour effet de neutraliser les écarts entre les prix
 @@ CETATEXT000039417333
 Une méthode de notation des offres par laquelle le pouvoir adjudicateur laisse aux candidats le soin de fixer, pour l'un des critères ou sous-critères, la note qu'ils estiment devoir leur être attribuée est, par elle-même, de nature à priver de portée utile le critère ou sous-critère en cause si cette note ne peut donner lieu à vérification au stade de l'analyse des offres, quand bien même les documents de la consultation prévoiraient que le candidat attributaire qui ne respecterait pas, lors de l'exécution du marché, les engagements que cette note entend traduire pourrait, de ce fait, se voir infliger des pénalités.
 @@ CETATEXT000051847479
@@ -91,3 +93,5 @@ En règle générale et sauf circonstance particulière dont se prévaudrait le 
 @@ DTA_2300700_20231218
 doit ainsi être regardé comme entrant dans le champ des marchés ayant pour objet des services sociaux et autres services spécifiques au sens des dispositions précitées de l'article R. 2123-1 du code de la commande publique
 inférieur au seuil européen de 750 000 euros soumettant à une procédure formalisée les contrats de la commande publique ayant pour objet de telles prestations
+@@ CETATEXT000054104645
+à la triple condition qu'elle corresponde à l'objet du marché, que le choix du contenu de la simulation n'ait pas pour effet d'en privilégier un aspect particulier de telle sorte que le critère du prix s'en trouverait dénaturé et que le montant des offres proposées par chaque candidat soit reconstitué en recourant à la même simulation

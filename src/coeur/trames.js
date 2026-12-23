@@ -66,6 +66,7 @@
       ...(AMIANTE_JOINT(a).concat(RESEAUX_JOINTS(a), a.contratDevis === 'oui' ? ['Le contrat qui sera signé avec l’entreprise retenue'] : []).length ? [h('Documents joints'), l(AMIANTE_JOINT(a).concat(RESEAUX_JOINTS(a), a.contratDevis === 'oui' ? ['Le contrat qui sera signé avec l’entreprise retenue'] : []))] : []),
       h('Comment la commune choisira'),
       c.length ? l(c.map(x => x.nom + (x.points ? ' : ' + x.points + ' points' : '') + (x.sous ? ' (' + x.sous + ')' : ''))) : p(v('', 'critères de choix')),
+      ...(a.coutComplet === 'oui' ? [p(COUT_ANNONCE(a))] : []),
       h('Bon à savoir'),
       l(['Cette demande n’engage pas la commune. Seul un accord écrit de la commune vaut commande.', 'Les conditions de cette demande l’emportent sur les conditions générales de l’entreprise, même jointes au devis. Aucune somme n’est versée à la commande, sauf avance écrite.', 'Le paiement intervient sous trente jours (' + code('R. 2192-10') + ').', 'Les factures sont transmises sous forme électronique (' + code('L. 2192-1') + ')' + (a.siret ? ', au nom de l’acheteur, SIRET ' + ecrireSiret(a.siret) : '') + '.', a.total >= G.n('vigilance') ? 'Avant l’accord, l’entreprise retenue remet ' + attestations + '.' : '']),
       p('Cordialement,'), p(v(a.signataire, 'nom et fonction du signataire')),
@@ -90,13 +91,14 @@
       p(a.lots ? 'Le marché est découpé en lots : ' + a.lots : 'Le marché n’est pas découpé en lots. Raison : ' + (RAISONS_LOTS[a.casLots] || v('', 'raison prévue par la loi')) + '. ' + 'Dans les faits : ' + v(a.raisonLots, 'faits qui expliquent l’absence de lots') + ' ' + '(articles L. 2113-10 et L. 2113-11 du code de la commande publique).'),
       p(a.variantes === 'oui' ? 'Les variantes sont acceptées : l’entreprise peut proposer une autre solution, en plus de l’offre demandée.' : 'Les variantes ne sont pas acceptées (article R. 2151-8 du code de la commande publique).'),
       p('Chaque offre reste valable ' + validite(a) + ' après la date limite de réponse.'),
-      h('2. Les documents remis'), l(['La présente lettre', 'Le contrat, à compléter et à signer par l’entreprise retenue', 'La description du besoin', 'Le tableau de prix', 'Le cadre de réponse technique', ...AMIANTE_JOINT(a), ...RESEAUX_JOINTS(a)]),
+      h('2. Les documents remis'), l(['La présente lettre', 'Le contrat, à compléter et à signer par l’entreprise retenue', 'La description du besoin', 'Le tableau de prix', ...(a.coutComplet === 'oui' ? ['Les données de coût à remplir'] : []), 'Le cadre de réponse technique', ...AMIANTE_JOINT(a), ...RESEAUX_JOINTS(a)]),
       h('3. Ce que vous devez envoyer'),
       p('La réponse est envoyée par voie électronique (article R. 2132-7 du code de la commande publique).'),
-      l(['Une déclaration sur l’honneur indiquant que vous n’êtes dans aucun cas d’exclusion (article R. 2143-3 du code de la commande publique)', ...listeOuManque(a.capacites, 'renseignements utiles sur l’entreprise, ou « aucun »'), 'Le tableau de prix rempli', 'Le cadre de réponse technique rempli', ...(a.visiteObligatoire === 'oui' ? ['L’attestation de visite'] : []), ...lignes(a.piecesExigees)]),
+      l(['Une déclaration sur l’honneur indiquant que vous n’êtes dans aucun cas d’exclusion (article R. 2143-3 du code de la commande publique)', ...listeOuManque(a.capacites, 'renseignements utiles sur l’entreprise, ou « aucun »'), 'Le tableau de prix rempli', ...(a.coutComplet === 'oui' ? ['Les données de coût remplies, avec les justificatifs'] : []), 'Le cadre de réponse technique rempli', ...(a.visiteObligatoire === 'oui' ? ['L’attestation de visite'] : []), ...lignes(a.piecesExigees)]),
       p('Une pièce exigée qui manque peut faire rejeter l’offre. La commune peut demander à toutes les entreprises concernées de régulariser leur offre (article R. 2152-2 du code de la commande publique).'),
       h('4. Comment la commune choisira'), tableauCriteres(a),
-      p('Note de prix = (prix le plus bas ÷ prix de l’offre) × ' + (prix && prix.points ? prix.points : v('', 'points du critère prix')) + '.'),
+      ...(a.coutComplet === 'oui' ? [p(COUT_ANNONCE(a))] : []),
+      p((a.coutComplet === 'oui' ? 'Note de coût = (coût complet le plus bas ÷ coût complet de l’offre) × ' : 'Note de prix = (prix le plus bas ÷ prix de l’offre) × ') + (prix && prix.points ? prix.points : v('', 'points du critère prix')) + '.'),
       p('Un prix qui paraît anormalement bas donne lieu à une demande d’explications avant toute décision (article R. 2152-3 du code de la commande publique).'),
       h('5. Négociation'),
       p(a.negociation === 'oui' ? 'La commune peut négocier avec les entreprises, dans le respect de leur égalité. Elle se réserve la possibilité d’attribuer le marché sur la base des offres initiales, sans négociation (article R. 2123-5 du code de la commande publique).' : 'Il n’y aura pas de négociation.'),
@@ -160,7 +162,10 @@
   const accorder = (doc, genre) => copie(doc, t => t.split(/(\[À COMPLÉTER : [^\]]+\])/).map(m => (m.startsWith('[À COMPLÉTER') ? m : m.replace(/([Ll]a )commune(?![\p{L}])/gu, '$1' + genre))).join('').split(SIGNE).join(''));
   const selonAcheteur = f => (a, ...suite) => { if (!a.genre || a.genre === 'commune') return f(a, ...suite); const d = f(proteger(a), ...suite.map(proteger)); return Array.isArray(d) ? d.map(x => accorder(x, a.genre)) : accorder(d, a.genre); };
 
-  const documentsPour = selonAcheteur((a, type) => (type === 'devis' ? [demandeDevis(a), cadrePrix(a), ...(a.contratDevis === 'oui' ? [contrat(a)] : [])] : type === 'consultation' ? [lettreConsultation(a), contrat(a), description(a), cadrePrix(a), cadreReponse(a), avisPublicite(a)] : []));
+  // Le coût complet s'annonce dans le dossier : mêmes données et même méthode pour tous (R. 2152-10). Module chargé à l'appel : il dépend de celui-ci.
+  const coutDemande = a => (a.coutComplet === 'oui' ? [(nodeReq ? require('./mieux.js') : racine.AJ.mieux).cadreCout(a)] : []);
+  const COUT_ANNONCE = a => 'Le prix est jugé sur le coût complet : achat, énergie, entretien et fin de vie, pendant ' + v(a.coutAnnees, 'durée d’usage retenue, en années') + ' ans. La méthode et les données demandées figurent dans le document « Données de coût à remplir » (articles R. 2152-9 et R. 2152-10 du code de la commande publique).';
+  const documentsPour = selonAcheteur((a, type) => (type === 'devis' ? [demandeDevis(a), cadrePrix(a), ...coutDemande(a), ...(a.contratDevis === 'oui' ? [contrat(a)] : [])] : type === 'consultation' ? [lettreConsultation(a), contrat(a), description(a), cadrePrix(a), ...coutDemande(a), cadreReponse(a), avisPublicite(a)] : []));
 
   function texteDe(doc) {
     return doc.blocs.map(b => (b.t === 'l' ? b.x.map(x => '- ' + x).join('\n') : b.t === 'tab' ? [b.entetes, ...b.rangs].filter(r => r.length).map(r => r.join(' | ')).join('\n') : b.x)).join('\n');

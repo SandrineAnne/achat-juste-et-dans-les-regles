@@ -26,7 +26,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 6. Comparaison critère par critère, chaque constat avec son passage
 7. Choix, décision (délibération ou délégation), note, courriers
 8. Suivi du contrat : lancer, modifier, recevoir, payer, garantir ; dates pour l'agenda
-9. À tout moment : « Que faire si… ? », calendrier à l'envers, achats de l'année, parcours « première fois »
+9. À tout moment : « Que faire si… ? », calendrier à l'envers, achats de l'année, parcours « première fois », « Dépenser moins »
 
 ## 4. Règles de gestion
 - RG-01 — La démarche dépend de la nature, du montant et de la date ; chaque obligation renvoie à son texte.
@@ -86,7 +86,22 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-54 — Dans les achats de l'année, le regroupement appartient à l'agent ; l'outil additionne et compare au seuil de la date du dernier achat. Il ne qualifie pas une irrégularité.
 - RG-55 — L'export pour tableur neutralise les cellules qui commencent par un signe de calcul.
 - RG-56 — Le parcours « première fois » pose une question par écran, avec un exemple inventé, et remplit le même achat que le parcours complet. « Je ne sais pas encore » laisse la zone à compléter.
-- RG-57 — Le fichier de travail contient aussi le suivi et le calendrier ; à la lecture, seules les clés connues sont reprises, en texte ou en nombre.
+- RG-57 — Le fichier de travail contient aussi le suivi, le calendrier et « Dépenser moins » ; à la lecture, seules les clés connues sont reprises, en texte ou en nombre.
+
+Garde-fous contre l'invention :
+- RG-58 — Toute phrase qui fixe une obligation, un délai, un montant ou une interdiction porte une preuve : la référence et le passage recopié, retrouvé mot à mot dans la base officielle. Chaque chiffre de la phrase figure dans le passage.
+- RG-59 — Un délai, un seuil ou un taux fixé par un texte est écrit une seule fois, dans `src/coeur/regles.js`, avec son passage. Aucune durée légale n'est écrite ailleurs.
+- RG-60 — Un programme recense les phrases normatives des écrans, des lettres et de l'aide. Une phrase nouvelle ou changée sans preuve bloque la publication.
+- RG-61 — Chaque affirmation a un statut de relecture (IA, puis juriste), attaché à une empreinte de la phrase et de sa preuve. Si l'une change, la relecture est à refaire. L'outil affiche ce statut et n'écrit jamais « relu par un juriste » tant que ce n'est pas le cas.
+- RG-62 — Un carnet de relecture sort de la même liste. Quand un texte officiel change, le signalement hebdomadaire donne les phrases de l'outil à relire.
+- RG-63 — Une erreur de droit ou de calcul trouvée en relecture devient un essai (`tests/test_relecture.js`), les plus graves d'abord.
+
+Dépenser moins :
+- RG-64 — Huit autres solutions sont proposées avant l'achat neuf. L'agent conclut ; l'outil garde la trace.
+- RG-65 — L'essai des points utilise la formule annoncée dans les documents, avec des offres inventées. Il se fait avant de publier et ne lit jamais les offres reçues.
+- RG-66 — Le coût complet additionne achat, énergie, entretien et fin de vie. Aucune valeur n'est supposée ; durée, prix du kWh et hausse annuelle viennent de l'agent. Il ne sert à juger les offres que s'il est annoncé, avec les données et la méthode.
+- RG-67 — Les parts de réemploi et de recyclé sont celles du décret n° 2024-134, au palier de l'année (2024, 2027, 2030). Le bilan est en euros dépensés dans l'année, par sorte de produits.
+- RG-68 — Une question qui évite une faute vient avant le geste : durée totale du contrat avant le montant, subvention avant la démarche, amiante et réseaux avant l'envoi, preuves de l'entreprise avant la signature.
 
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
@@ -118,9 +133,14 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-11 (RG-50) — Sans durée d'analyse indiquée, aucune date antérieure au choix n'est affichée.
 - CA-12 (RG-51) — Pour une séance le 19 mars 2027, trois jours francs donnent un envoi au plus tard le 15 mars.
 - CA-04 (RG-04) — Une zone vide est annoncée avant le téléchargement.
+- CA-13 (RG-58) — Un mot changé dans un passage recopié fait échouer les essais.
+- CA-14 (RG-68) — Un ménage à 28 000 € par an pendant trois ans donne « consultation ».
+- CA-15 (RG-59) — Une école avec permis de construire : cinq mois d'instruction.
+- CA-16 (RG-67) — En 2027, 20 000 € d'informatique dont 2 000 € reconditionnés : il manque 3 000 €.
+- CA-17 (RG-65) — Prix sur 50 points : une offre 10 % plus chère perd 4,5 points.
 
 ## 9. Hors périmètre
-Procédures formalisées, maîtrise d'œuvre, dispense pour petits lots, collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, décompte général, lecture optique des scans, notation automatique.
+Procédures formalisées, maîtrise d'œuvre, dispense pour petits lots, collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, accord-cadre, plusieurs lots dans un même travail, lecture optique des scans, notation automatique.
 
 ## 10. À faire préciser
 - Qui relit les trames et valide les mises à jour (juriste ou acheteur) ?

@@ -274,3 +274,17 @@ Les accords-cadres peuvent être conclus :
 2° Soit avec seulement un maximum en valeur ou en quantité.
 @@ CCP|R2162-13|LEGIARTI000037730335|2019-04-01
 Les bons de commande sont des documents écrits adressés aux titulaires de l'accord-cadre qui précisent celles des prestations, décrites dans l'accord-cadre, dont l'exécution est demandée et en déterminent la quantité.
+@@ CCP|R2152-9|LEGIARTI000037730479|2019-04-01
+Le coût du cycle de vie couvre, dans la mesure où ils sont pertinents, tout ou partie des coûts suivants du cycle de vie d'un produit, d'un service ou d'un ouvrage :
+1° Les coûts supportés par l'acheteur ou par d'autres utilisateurs, tels que :
+a) Les coûts liés à l'acquisition ;
+b) Les coûts liés à l'utilisation comme la consommation d'énergie et d'autres ressources ;
+c) Les frais de maintenance ;
+d) Les coûts liés à la fin de vie comme les coûts de collecte et de recyclage ;
+2° Les coûts imputés aux externalités environnementales et liés au produit, au service ou à l'ouvrage pendant son cycle de vie, à condition que leur valeur monétaire puisse être déterminée et vérifiée. Ces coûts peuvent inclure le coût des émissions de gaz à effet de serre et d'autres émissions polluantes ainsi que d'autres coûts d'atténuation du changement climatique.
+@@ CCP|R2152-10|LEGIARTI000037730477|2019-04-01
+Lorsque l'acheteur évalue les coûts selon une approche fondée sur le cycle de vie, il indique dans les documents de la consultation les données que doivent fournir les soumissionnaires et la méthode qu'il utilisera pour déterminer le coût du cycle de vie sur la base de ces données.
+La méthode utilisée pour évaluer les coûts imputés aux externalités environnementales respecte l'ensemble des conditions suivantes :
+a) Elle se fonde sur des critères non-discriminatoires et vérifiables de façon objective ;
+b) Elle est accessible à toutes les parties intéressées ;
+c) Elle implique que les données requises puissent être fournies moyennant un effort raisonnable consenti par des opérateurs économiques normalement diligents.

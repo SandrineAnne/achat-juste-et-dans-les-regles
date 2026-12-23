@@ -35,7 +35,7 @@ L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndi
 
 ![« L'entreprise ne vient plus. » Que faire ? L'écran donne les étapes, chacune avec son texte officiel, et la mise en demeure s'écrit à côté.](images/11-que-faire-si.webp)
 
-Écrire ce qui se passe, avec des mots simples : « facture fausse », « personne ne répond », « chantier en retard ». L'outil connaît **27 situations** et donne pour chacune :
+Écrire ce qui se passe, avec des mots simples : « facture fausse », « personne ne répond », « chantier en retard ». L'outil connaît **36 situations** et donne pour chacune :
 
 - **quoi faire**, étape par étape, avec le texte officiel ;
 - **quoi éviter**, avec parfois une vraie décision de justice ;
@@ -80,6 +80,20 @@ Chaque règle s'ouvre avec son texte officiel, en entier, et un lien vers Légif
 - Le montant estimé ne sert jamais à trier. Sinon, l'outil ne montrerait que des prix qui donnent raison à l'estimation.
 
 **À lire avec prudence :** les quantités ne sont pas publiées. Un petit toit et un grand toit portent le même nom.
+
+---
+
+## Dépenser moins, sans acheter moins bien
+
+![Trois leviers. Acheter autrement : réparer, partager, prendre d'occasion. Régler les points : voir ce qu'ils valent en euros. Compter jusqu'au bout : énergie, entretien, fin de vie.](images/14-depenser-moins.webp)
+
+Quand le budget est serré, l'essentiel se joue **avant** la consultation. « Dépenser moins » tient en trois étapes :
+
+- **Une autre solution ?** Réparer, emprunter, louer, prendre d'occasion, acheter à plusieurs. Huit questions, et une page à montrer aux élus.
+- **Ce que valent les points.** On déplace un curseur : l'outil montre combien la commune accepte de payer en plus pour une meilleure offre.
+- **Le coût complet.** L'appareil le moins cher à l'achat peut coûter plus cher en dix ans. L'outil fait le calcul, année par année.
+
+**Le savez-vous ?** Chaque année, une part des achats de mobilier, d'informatique, de papier ou de véhicules doit venir du réemploi ou contenir des matières recyclées. « Achats de l'année » dit où vous en êtes, et ce qui manque.
 
 ---
 
@@ -167,6 +181,21 @@ L'IA relève aussi les contradictions d'une offre et les questions à poser. L'o
 
 ---
 
+## Comment savoir si l'outil dit vrai ?
+
+![Une phrase de l'outil, le passage officiel qui la fonde, et le contrôle automatique qui compare les deux avant chaque publication.](images/15-preuves.webp)
+
+Une IA a écrit cet outil, et une IA peut se tromper. Voici ce qui l'en empêche :
+
+1. **Chaque règle montre sa preuve.** Le passage officiel est recopié mot à mot. Un clic ouvre le texte complet, passage surligné.
+2. **Un programme contrôle tout avant chaque publication.** Un mot changé dans un passage, un délai absent du texte, une règle sans source : la publication s'arrête.
+3. **Deux relectures contradictoires** ont cherché les fautes, l'une avec l'œil d'un juriste, l'autre avec celui d'un acheteur. Elles ont été faites par une IA. Les erreurs trouvées ont été corrigées, et les plus graves ont un essai qui les empêche de revenir.
+4. **Sans texte, c'est un conseil.** L'outil écrit alors « Conseil pratique ».
+
+**Ce que cela ne garantit pas.** Le contrôle vérifie que le passage existe et que les chiffres correspondent. Il ne juge pas si l'interprétation est la bonne. **Aucun juriste n'a encore relu l'outil.** Vous l'êtes, ou vous en connaissez un ? [Le carnet de relecture](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/Carnet-de-relecture.html) présente chaque phrase avec son texte, et trois cases à cocher.
+
+---
+
 ## L'installer
 
 **Le plus simple : rien.** [L'outil s'ouvre dans le navigateur](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/).
@@ -213,7 +242,7 @@ Oui. La licence le permet : copier, adapter, redistribuer, en gardant la même l
 
 ## D'où viennent les données
 
-Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 22 décembre 2026.
+Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 23 décembre 2026.
 
 | Données | Producteur |
 |---|---|
@@ -224,9 +253,9 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
 | Vacances scolaires | Ministère de l'Éducation nationale |
 | 9 454 codes d'achat | Union européenne |
-| 205 textes officiels, 30 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
+| 256 textes officiels, 37 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
 
-**Rien n'est inventé.** Une information absente reste à compléter. Un texte absent de la base ne peut pas être cité : un essai automatique le refuse. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
+**Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 
 ---
 
