@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path'), crypto = require('crypto'), R = path.join(__dirname, '..'), c = f => require('../src/coeur/' + f + '.js');
 const { recenser } = require('./phrases.js'), G = c('regles'), S = c('situations'), U = c('seuils'), { FAMILLES } = c('familles');
 const PHRASES = path.join(R, 'docs/relecture/phrases.json'), REGISTRE = path.join(R, 'docs/relecture/registre.json');
-const CAS = { travaux: 'travaux', services: 'fournitures ou services', devis: 'demande de devis', consultation: 'consultation', 'cahier-travaux': 'travaux, contrat citant le CCAG', 'cahier-services': 'fournitures ou services, contrat citant le CCAG', 'sans-cahier': 'contrat sans CCAG' };
+const CAS = { travaux: 'travaux', services: 'fournitures ou services', devis: 'demande de devis', consultation: 'consultation', 'cahier-travaux': 'contrat citant le CCAG-Travaux', 'cahier-services': 'contrat citant le CCAG-Fournitures et services', 'cahier-etudes': 'contrat citant le CCAG-Prestations intellectuelles', 'sans-cahier': 'contrat sans CCAG' };
 function liste() {
   const l = [], ajoute = (lieu, phrase, preuves, plus) => l.push({ lieu, phrase, preuves: preuves || {}, ...plus });
   for (const s of S.SITUATIONS) {
@@ -19,10 +19,11 @@ function liste() {
   for (const f of [(t, s) => U.obligationsDevis(t, s, 'R. 2122-8'), (t, s) => U.obligationsDevis(t, s, 'autre'), U.obligationsConsultation, (t, s) => U.obligationsCommunes(t, '', s)]) for (const total of [1, 6000, 30000, 45000, 70000, 95000, 300000]) for (const o of f(total, /obligationsDevis/.test(String(f)) ? U.SEUILS_DISPENSE[0] : U.SEUILS_FORMALISES[1])) if (!vues.has(o.texte)) { vues.add(o.texte); ajoute('Obligations selon le montant', o.texte, o.p); }
   for (const f of Object.values(FAMILLES)) for (const r of f.regles) if (!vues.has(r.texte)) { vues.add(r.texte); ajoute('Règles propres à un achat — ' + f.nom, r.texte, { [r.source]: r.preuve }); }
   for (const x of c('mieux').PISTES) ajoute('Acheter autrement', x.nom + ' : ' + x.aide, x.p || {});
+  for (const x of c('pratiques').LISTE) ajoute('Bonnes pratiques tirées de guides publics', x.t, {}, { guide: { ...c('pratiques').GUIDES[x.g], page: x.p } });
   for (const [cle, x] of Object.entries(G.REGLES)) ajoute('Règles chiffrées', cle + ' = ' + x.n.toLocaleString('fr-FR') + ' ' + x.u, { [x.ref]: x.citation }, { regle: x });
   const connues = new Map(JSON.parse(fs.readFileSync(PHRASES, 'utf8')).map(x => [x.phrase, x]));
-  for (const { phrase, ou } of recenser()) { const x = connues.get(phrase); ajoute('Écrans, lettres et actes — ' + ou.join(', '), phrase, !x ? {} : x.preuve || (x.regles ? G.preuve(...x.regles) : {}), { inconnue: !x, sans: x && x.sans, somme: x && x.somme }); }
-  return l.map(x => ({ ...x, id: crypto.createHash('sha256').update(JSON.stringify([x.lieu, x.role || '', x.cas || '', x.phrase, x.preuves])).digest('hex').slice(0, 16) }));
+  for (const { phrase, ou } of recenser()) { const x = connues.get(phrase); ajoute('Écrans, lettres et actes — ' + ou.join(', '), phrase, !x ? {} : x.preuve || (x.regles ? G.preuve(...x.regles) : {}), { inconnue: !x, sans: x && x.sans, somme: x && x.somme, cas: x && x.quand }); }
+  return l.map(x => ({ ...x, id: crypto.createHash('sha256').update(JSON.stringify([x.lieu, x.role || '', x.cas || '', x.phrase, x.preuves].concat(x.guide ? [x.guide.nom, x.guide.page] : []))).digest('hex').slice(0, 16) }));
 }
 const registre = () => (fs.existsSync(REGISTRE) ? JSON.parse(fs.readFileSync(REGISTRE, 'utf8')) : { relues: {} });
 module.exports = { liste, registre, REGISTRE, PHRASES };

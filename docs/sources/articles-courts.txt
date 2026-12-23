@@ -288,3 +288,23 @@ La méthode utilisée pour évaluer les coûts imputés aux externalités enviro
 a) Elle se fonde sur des critères non-discriminatoires et vérifiables de façon objective ;
 b) Elle est accessible à toutes les parties intéressées ;
 c) Elle implique que les données requises puissent être fournies moyennant un effort raisonnable consenti par des opérateurs économiques normalement diligents.
+@@ CCP|R2194-10|LEGIARTI000037729535|2019-04-01
+Dans les cas prévus aux articles R. 2194-2 et R. 2194-5, lorsque le marché a été passé selon une procédure formalisée, l'acheteur publie un avis de modification.
+Cet avis est publié au Journal officiel de l'Union européenne dans les conditions fixées aux articles R. 2131-19 et R. 2131-20, conformément au modèle fixé par le règlement de la Commission européenne établissant les formulaires standards pour la publication d'avis dans le cadre de la passation de marchés.
+@@ CCP|R2181-3|LEGIARTI000038327414|2019-04-01
+La notification prévue à l'article R. 2181-1 mentionne les motifs du rejet de la candidature ou de l'offre.
+Lorsque la notification de rejet intervient après l'attribution du marché, l'acheteur communique en outre :
+1° Le nom de l'attributaire ainsi que les motifs qui ont conduit au choix de son offre ;
+2° La date à compter de laquelle il est susceptible de signer le marché dans le respect des dispositions de l'article R. 2182-1.
+@@ CCP|R2182-1|LEGIARTI000037729989|2019-04-01
+Pour les marchés passés selon une procédure formalisée, un délai minimal de onze jours est respecté entre la date d'envoi de la notification prévue aux articles R. 2181-1 et R. 2181-3 et la date de signature du marché par l'acheteur.
+Ce délai minimal est porté à seize jours lorsque cette notification n'a pas été transmise par voie électronique.
+@@ CCP|L2151-2|LEGIARTI000054136465|2026-05-28
+Pour les marchés passés selon une procédure formalisée, la présentation des variantes est autorisée sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt. Pour les marchés passés selon une procédure adaptée, la présentation des variantes est autorisée sauf mention contraire dans les documents de la consultation.
+@@ C.com|L631-21|LEGIARTI000006238342|2006-01-01
+Les dispositions du chapitre VII du titre II sont applicables au plan de redressement.
+Pendant la période d'observation, l'activité est poursuivie par le débiteur qui exerce les prérogatives dévolues à l'administrateur par l'article L. 631-17 et procède aux notifications prévues au second alinéa du II de l'article L. 631-19.
+Le mandataire judiciaire exerce les fonctions dévolues à l'administrateur par les deuxième et troisième alinéas de l'article L. 631-10.
+@@ CT|L4412-2|LEGIARTI000033013763|2016-08-10
+En vue de renforcer le rôle de surveillance dévolu aux agents de contrôle de l'inspection du travail, le donneur d'ordre, le maître d'ouvrage ou le propriétaire d'immeubles par nature ou par destination, d'équipements, de matériels ou d'articles y font rechercher la présence d'amiante préalablement à toute opération comportant des risques d'exposition des travailleurs à l'amiante. Cette recherche donne lieu à un document mentionnant, le cas échéant, la présence, la nature et la localisation de matériaux ou de produits contenant de l'amiante. Ce document est joint aux documents de la consultation remis aux entreprises candidates ou transmis aux entreprises envisageant de réaliser l'opération.
+Les conditions d'application ou d'exemption, selon la nature de l'opération envisagée, du présent article sont déterminées par décret en Conseil d'Etat.

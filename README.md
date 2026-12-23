@@ -13,7 +13,7 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 >
 > **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
 
-**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
+**Sur cette page :** [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
 > **Prototype à essayer.** Les modèles n'ont pas encore été relus par un juriste. Pour une vraie consultation, les faire relire avant envoi.
 
@@ -28,6 +28,16 @@ L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndi
 **Les documents préparés :** demande de devis, lettre de consultation, contrat, tableau de prix, cadre de réponse, note de choix, délibération ou décision, page pour le maire, courriers aux entreprises, données à publier.
 
 **C'est la première fois ?** Choisir « Être guidé, une question à la fois » sur l'accueil. Dix questions, un exemple à côté. « Je ne sais pas encore » est une réponse acceptée.
+
+---
+
+## Quoi écrire dans les cases ?
+
+![Jamais seul devant une case vide. À gauche, un exemple de cantine montre quoi écrire. À droite, les lignes sont écrites et un conseil s'affiche dessous : trois lignes se mesurent déjà.](images/16-remplir.webp)
+
+- **Un exemple en gris dans chaque case**, adapté à l'achat : un toit, une rue, une cantine, du ménage… Il s'efface à la première lettre et n'entre jamais dans le document.
+- **Un bouton « Bonnes pratiques »** : des conseils courts apparaissent sous les cases, pendant la saisie. Ils viennent de cinq guides publics, avec le nom et la page.
+- **Une case peut rester vide.** Rien n'est bloqué : ce qui manque apparaît en jaune.
 
 ---
 
@@ -189,7 +199,7 @@ Une IA a écrit cet outil, et une IA peut se tromper. Voici ce qui l'en empêche
 
 1. **Chaque règle montre sa preuve.** Le passage officiel est recopié mot à mot. Un clic ouvre le texte complet, passage surligné.
 2. **Un programme contrôle tout avant chaque publication.** Un mot changé dans un passage, un délai absent du texte, une règle sans source : la publication s'arrête.
-3. **Deux relectures contradictoires** ont cherché les fautes, l'une avec l'œil d'un juriste, l'autre avec celui d'un acheteur. Elles ont été faites par une IA. Les erreurs trouvées ont été corrigées, et les plus graves ont un essai qui les empêche de revenir.
+3. **Trois relectures contradictoires** ont cherché les fautes, avec l'œil d'un juriste puis d'un acheteur. Elles ont été faites avec une IA. Les erreurs trouvées ont été vérifiées dans les textes, puis corrigées ; les plus graves ont un essai qui les empêche de revenir.
 4. **Sans texte, c'est un conseil.** L'outil écrit alors « Conseil pratique ».
 
 **Ce que cela ne garantit pas.** Le contrôle vérifie que le passage existe et que les chiffres correspondent. Il ne juge pas si l'interprétation est la bonne. **Aucun juriste n'a encore relu l'outil.** Vous l'êtes, ou vous en connaissez un ? [Le carnet de relecture](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/Carnet-de-relecture.html) présente chaque phrase avec son texte, et trois cases à cocher.
@@ -252,8 +262,9 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | 122 132 achats publiés | Ministère de l'Économie |
 | 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
 | Vacances scolaires | Ministère de l'Éducation nationale |
+| 37 conseils tirés de cinq guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État |
 | 9 454 codes d'achat | Union européenne |
-| 256 textes officiels, 37 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
+| 285 textes officiels, 37 décisions de justice | Légifrance et justice administrative, lus avec Libre justice |
 
 **Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 

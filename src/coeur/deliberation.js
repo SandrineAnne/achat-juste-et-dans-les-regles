@@ -14,7 +14,9 @@
     return { chef: 'président', chefs: 'du président', organe: epci ? 'conseil communautaire' : 'organe délibérant', titre: epci ? 'Conseil communautaire' : 'Organe délibérant', delegation: 'L. 5211-10', code: 'code général des collectivités territoriales', avant: epci || g === 'métropole', compte: 'L. 5211-10' };
   }
   // Trois ou cinq jours francs avant la séance ; null quand l'outil ne peut pas le savoir.
-  function francs(a, population) { const g = a.genre || 'commune'; if (/^a/.test(a.acheteurId || '')) return null; if (g !== 'commune') return /^communauté|^métropole/.test(g) ? G.n('convocationGrande') : null; return population == null ? null : population >= G.n('habitants') ? G.n('convocationGrande') : G.n('convocationPetite'); }
+  // Une intercommunalité, un syndicat de communes ou un syndicat mixte fermé suit toujours la règle des communes de 3 500 habitants et plus (L. 5211-1, L. 5711-1).
+  const CINQ_JOURS = ['CC', 'CA', 'CU', 'METRO', 'SIVU', 'SIVOM', 'SMF'];
+  function francs(a, population, groupement) { const g = a.genre || 'commune'; if (/^a/.test(a.acheteurId || '')) return null; if (g !== 'commune') return (groupement ? CINQ_JOURS.includes(groupement) : /^communauté/.test(g)) ? G.n('convocationGrande') : null; return population == null ? null : population >= G.n('habitants') ? G.n('convocationGrande') : G.n('convocationPetite'); }
 
   const seance = (a, q) => tab([], [['Séance du', dateFr(a.seance) || POINTS], ['Convocation du', POINTS], ['Membres en exercice, présents, pouvoirs', '………   ………   ………'], ['Secrétaire de séance', POINTS]], [38, 62]);
   const fin = (a, q) => [h('Vote'), p('Pour : ………   Contre : ………   Abstentions : ………'), p('Ne prennent part ni au débat ni au vote, en raison d’un intérêt à l’affaire (article L. 2131-11 du code général des collectivités territoriales) : ' + POINTS), tab(['Le ' + q.chef, 'Le secrétaire de séance'], [['\n\n', '\n\n']], [50, 50]),

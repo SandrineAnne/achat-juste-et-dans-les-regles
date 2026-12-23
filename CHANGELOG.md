@@ -20,7 +20,10 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - **La décision** : délibération avant ou après l'achat, décision par délégation, et une page pour le maire ou le président.
 - **Les achats de l'année** : regroupements face aux seuils, contrats qui se terminent, reprise des achats déjà publiés par la collectivité, export pour un tableur.
 - **Être guidé, une question à la fois** : dix questions, un exemple inventé à côté.
-- 135 textes officiels et 14 décisions de justice de plus : 256 textes et 37 décisions.
+- **Un exemple dans chaque case vide**, adapté au type d'achat : toit, voirie, cantine, ménage, espaces verts, mobilier, étude. Il s'efface à la première lettre, se revoit d'un clic, et n'entre jamais dans un document.
+- **Un bouton « Bonnes pratiques »** : 37 conseils de cinq guides publics, sous les cases, au fil de la saisie, avec le guide et la page. L'outil dit aussi ce qu'il repère : une exigence qui se mesure, une date en plein été, un prix à plus de 60 points. À côté, ce que d'autres ont publié au BOAMP.
+- **Trois cahiers officiels au lieu de deux** : le CCAG des prestations intellectuelles est lu. L'outil demande lequel le contrat cite.
+- 164 textes officiels et 14 décisions de justice de plus : 285 textes et 37 décisions.
 ### Corrigé avant publication (deux relectures contradictoires, l'une en juriste, l'autre en acheteur)
 - Attestations sociales et fiscales : demandées **avant** la signature. Après, on ne peut plus passer à l'entreprise suivante.
 - Travaux de 100 000 à 140 000 € HT en 2027 : les actes citent la loi du 26 mai 2026, et non l'article R. 2122-8. La liste annuelle n'y remplace pas la publication.
@@ -31,6 +34,17 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - Lots : ne pas découper n'est permis que pour des raisons limitées.
 - Recours contre un contrat signé : le délai ne part que d'un avis complet.
 - Plusieurs résumés de décisions allaient plus loin que la décision.
+### Corrigé après la relecture du carnet (chaque point vérifié à la source)
+- **Sous-traitant accepté** : dès 5 000 € HT, la collectivité vérifie qu'il est en règle, puis recommence. C'est obligatoire pour les opérations engagées à compter du 25 décembre 2026.
+- **Étude ou conseil** : deux mois pour vérifier, et non quinze jours, quand le contrat cite le CCAG des prestations intellectuelles.
+- **Avance et retenue** : bornes propres aux collectivités de plus de 60 millions d'euros de dépenses de fonctionnement (10 % au moins et 3 % au plus pour une petite ou moyenne entreprise).
+- **Budget non voté** : l'investissement s'arrête au vote du budget, ou au 15 avril.
+- **Recours après signature** : trente et un jours seulement après un avis au Journal officiel de l'Union européenne ; six mois sinon.
+- **Travaux en plus** : le seuil européen est dit à côté des 10 et 15 % ; 50 % s'entend pour chaque modification.
+- **Acomptes** : la phrase dit qu'elle ne vaut que pour les fournitures et les services. Pour des travaux, le paiement reste mensuel.
+- **Convocation** : l'article qui impose cinq jours francs aux intercommunalités est cité. Pour un syndicat mixte ouvert, l'outil renvoie aux statuts.
+- **Références** : quatre numéros du CCAG corrigés, textes récents ajoutés, liens vers les versions consolidées, nom du code à côté de chaque numéro.
+- Formules plus prudentes quand une seule décision de justice est citée.
 ### Modifié
 - L'accueil suit la vie d'un achat : un besoin, des réponses, un contrat signé.
 - Le fichier de travail garde aussi le suivi et le calendrier. Les anciens fichiers se rouvrent.

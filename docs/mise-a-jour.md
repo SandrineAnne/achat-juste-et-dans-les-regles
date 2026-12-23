@@ -37,6 +37,9 @@ La surveillance cherche les articles par leur numéro officiel et les nouveaux t
 5. **Faire valider les changements par un juriste ou un acheteur nommé.** Rien n'entre dans l'outil sans cet accord.
 6. Adapter `seuils.js` ou les trames, ajouter un test, changer le numéro de version, publier à la même adresse.
 
+## Les guides des bonnes pratiques
+Une fois par an, chercher une nouvelle édition des cinq guides de `src/coeur/pratiques.js`. Pour chaque conseil : ouvrir la page citée, vérifier que le conseil y est toujours, changer la page, la date du guide et `LU_LE`. Le conseil reste écrit avec les mots de l'outil. Première chose à faire : lire l'édition de décembre 2025 du guide du sourçage.
+
 ## Les listes embarquées (communes, adresses, codes, achats publiés)
 GitHub s'en charge chaque mois. À faire à la main en janvier, quand l'Insee publie la nouvelle liste des communes : tant que `MILLESIME` n'est pas changé, le contrôle échoue et les anciennes listes restent en ligne.
 1. `python3 build/referentiels.py telecharger <dossier>` : environ 6 Go, tout vient des sites officiels.
@@ -67,6 +70,8 @@ Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de
 | 01/01/2027 | Nouvelle liste des communes (fusions) : l'outil garde celle du 1er janvier 2026 jusqu'à la version suivante |
 | 31/12/2026 | Fin du seuil temporaire pour les pompes à chaleur (décret n° 2026-792) |
 | 01/01/2027 | Travaux : 140 000 € HT (loi n° 2026-403, art. 13) ; nouvel avis sur les seuils |
+| Fin janvier 2027 | Deux décisions récentes à revoir : tribunal administratif de Clermont-Ferrand, 17/11/2026, n° 2301083 (appel possible) et cour administrative d'appel de Paris, 06/11/2026, n° 24PA02603 (cassation possible) |
+| À surveiller | Texte fixant les documents à demander à un sous-traitant (L. 8222-1-1 du code du travail) ; décret sur la déclaration pour les établissements de moins de 300 m² (L. 122-3 du code de la construction) |
 | 31/12/2027 | Date limite de vérification de tous les seuils de l'outil |
 
 Validation des changements : personne à désigner.

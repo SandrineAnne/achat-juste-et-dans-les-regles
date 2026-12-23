@@ -4,7 +4,7 @@
   'use strict';
   const nodeReq = typeof require === 'function' && typeof module !== 'undefined';
   const D = nodeReq ? require('./dates.js') : racine.AJ.dates, G = nodeReq ? require('./regles.js') : racine.AJ.regles;
-  const { n: regle, mois, preuve } = G, T = 'CCAG-Travaux, art. ', F = 'CCAG-Fournitures et services, art. ';
+  const { n: regle, mois, preuve } = G, T = 'CCAG-Travaux, art. ', F = 'CCAG-Fournitures et services, art. ', I = 'CCAG-Prestations intellectuelles, art. ';
   const PLAFOND = { travaux: regle('modificationTravaux'), fournitures: regle('modificationServices'), services: regle('modificationServices') };
   // p : { référence: passage recopié }. Aucune durée légale n'est écrite ici : elle vient de regles.js, avec son texte.
   const date = (d, nom, p, detail, plus) => ({ date: d, nom, refs: Object.keys(p), p, detail: detail || '', texte: true, ...plus });
@@ -12,13 +12,15 @@
   // Dans les cahiers officiels, une notification compte au jour où l'entreprise la reçoit, pas au jour de l'envoi.
   const RECUE = c => ({ [c + '3.1.1']: "est faite par tout moyen matériel ou dématérialisé permettant de déterminer de façon certaine la date et, le cas échéant, l'heure de sa réception" });
 
-  /* RG-49 : quel cahier s'applique ? Les prestations intellectuelles ont le leur, que l'outil ne détaille pas. */
-  function cahierDe(a, s) { if (!s || s.cahier !== 'oui') return ''; if (a.nature === 'travaux') return 'travaux'; return a.famille === 'etude' ? '' : a.nature ? 'services' : ''; }
+  /* RG-49 : quel cahier s'applique ? Fournitures et services : quinze jours pour vérifier. Études et conseil : deux mois. Pour des services
+     sans autre indice, l'outil le demande : « lequel » répond « services », « etudes » ou « autre ». */
+  function lequel(a, s) { return (s && s.lequel) || (a.famille === 'etude' ? 'etudes' : a.nature === 'fournitures' || a.famille && a.famille !== 'autre' ? 'services' : ''); }
+  function cahierDe(a, s) { if (!s || s.cahier !== 'oui' || !a.nature) return ''; if (a.nature === 'travaux') return 'travaux'; const l = lequel(a, s); return l === 'autre' ? '' : l; }
 
   function lancement(a, s) {
     const c = cahierDe(a, s), n = s.notification, r = []; if (!D.bonne(n)) return r;
     const m = Number(s.montant) || 0;
-    const assurances = c === 'travaux' ? 'assurancesTravaux' : 'assurancesServices', devis = (s.demarche || a.type) === 'devis';
+    const assurances = { travaux: 'assurancesTravaux', etudes: 'assurancesEtudes' }[c] || 'assurancesServices', devis = (s.demarche || a.type) === 'devis';
     if (c) r.push(date(D.plus(n, regle(assurances)), 'Assurances de l’entreprise remises, au plus tard', preuve(assurances), 'Et dans tous les cas avant tout début d’exécution.'));
     if (m >= regle('donnees')) r.push(date(D.plusMois(n, mois('delaiDonnees')), 'Données essentielles publiées, au plus tard', preuve('donnees', 'delaiDonnees'), 'Dans les deux mois qui suivent la notification.'));
     if (devis && m >= regle('donneesSansConcurrence') && (!a.fondement || a.fondement === 'R. 2122-8')) r.push(date((Number(n.slice(0, 4)) + 1) + '-03-31', 'Liste annuelle des achats publiée, au plus tard', { 'R. 2196-1': preuve('donneesSansConcurrence')['R. 2196-1'] + " […] l'acheteur peut satisfaire à cette obligation d'information en publiant au cours du premier trimestre de chaque année, sur le support de son choix, la liste de ces marchés conclus l'année précédente" }, 'Seulement pour un achat fondé sur l’article R. 2122-8. Cette liste remplace alors la publication achat par achat.'));
@@ -41,6 +43,7 @@
       if (D.bonne(s.pv)) r.push(date(D.plus(s.pv, regle('decisionReception')), 'Décision de réception reçue par l’entreprise, au plus tard', { ...RECUE(T), [T + '41.3']: preuve('decisionReception')[T + '41.3'] + " […] à défaut de décision du maître d'ouvrage notifiée dans le délai précisé ci-dessus, les propositions du maître d'œuvre s'imposent au maître d'ouvrage et au titulaire" }, 'Trente jours après le procès-verbal. C’est la réception par l’entreprise qui compte : l’envoyer plusieurs jours avant. Sans décision reçue à temps, les propositions du maître d’œuvre s’imposent.'));
     }
     if (c === 'services' && D.bonne(s.livraison)) r.push(date(D.plus(s.livraison, regle('verification')), 'Réponse reçue par l’entreprise, au plus tard', { ...RECUE(F), [F + '28.2']: 'Le délai qui lui est imparti pour y procéder et notifier sa décision ' + preuve('verification')[F + '28.2'] }, 'Quinze jours. Passé ce délai, la prestation est réputée acceptée. L’envoyer plusieurs jours avant.', { grave: true }));
+    if (c === 'etudes' && D.bonne(s.livraison)) r.push(date(D.plusMois(s.livraison, mois('verificationEtudes')), 'Réponse reçue par l’entreprise, au plus tard', { ...RECUE(I), [I + '28.2']: preuve('verificationEtudes')[I + '28.2'], [I + '29']: "Si l'acheteur ne notifie pas sa décision dans le délai mentionné à l'article 28.2, les prestations sont considérées comme admises" }, 'Deux mois. Passé ce délai, la prestation est réputée acceptée. L’envoyer plusieurs jours avant.', { grave: true }));
     return r;
   }
 
@@ -82,13 +85,13 @@
       r.push({ date: D.plusMois(d, mois('decennale') - 12) /* conseil */, nom: 'Dernière année de la garantie de dix ans', refs: ['1792-4-1', '2241'], p: { ...preuve('decennale'), '2241': "La demande en justice, même en référé, interrompt le délai de prescription ainsi que le délai de forclusion." }, detail: 'Conseil pratique : faire le tour de l’ouvrage. Si un défaut grave apparaît, voir un juriste tout de suite : une lettre n’arrête pas ce délai, c’est la demande au tribunal qui l’arrête.', texte: false });
       r.push(date(D.plusMois(d, mois('decennale')), 'Fin de la garantie décennale', { '1792': "qui compromettent la solidité de l'ouvrage ou qui […] le rendent impropre à sa destination", ...preuve('decennale') }, 'Dix ans, pour les dommages qui touchent la solidité ou empêchent l’usage de l’ouvrage.'));
     }
-    if (c === 'services' && D.bonne(s.admission)) {
-      const an = D.plusMois(s.admission, mois('garantieServices')); r.push(date(an, 'Fin de la garantie minimale', preuve('garantieServices'), 'Un an après la décision d’admission.', { grave: true }));
+    if ((c === 'services' || c === 'etudes') && D.bonne(s.admission)) {
+      const g = c === 'etudes' ? 'garantieEtudes' : 'garantieServices', an = D.plusMois(s.admission, mois(g)); r.push(date(an, 'Fin de la garantie minimale', preuve(g), 'Un an après la décision d’admission.', { grave: true }));
       if (s.retenue === 'oui') r.push(date(D.plus(an, regle('retenue')), 'Retenue de garantie rendue, au plus tard', preuve('retenue'), 'Trente jours après la fin de la garantie, si le contrat ne prévoit pas une garantie plus longue.'));
     }
     return r.sort((x, y) => (x.date || '9').localeCompare(y.date || '9'));
   }
-  const api = { PLAFOND, cahierDe, lancement, modifications, reception, paiement, solde, garanties };
+  const api = { PLAFOND, lequel, cahierDe, lancement, modifications, reception, paiement, solde, garanties };
   racine.AJ = Object.assign(racine.AJ || {}, { suivi: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

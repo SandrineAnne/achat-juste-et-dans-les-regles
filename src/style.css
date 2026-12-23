@@ -53,7 +53,7 @@ p{margin:0 0 .8rem;max-width:42rem}
 ul{padding-left:1.2rem}li{margin:.3rem 0;max-width:42rem}
 .meta{color:var(--doux);font-size:.95rem}
 .lien{border:0;background:none;padding:0;color:var(--encre-vive);text-decoration:underline;text-underline-offset:3px;text-align:left}a{color:var(--encre-vive);text-underline-offset:3px}
-.ref{border:0;background:none;padding:0;color:var(--encre-vive);font-family:var(--loi);font-size:.95em;text-decoration:underline dotted;text-underline-offset:3px;white-space:nowrap}
+.ref{border:0;background:none;padding:0;color:var(--encre-vive);font-family:var(--loi);font-size:.95em;text-decoration:underline dotted;text-underline-offset:3px;white-space:nowrap}.ref small{white-space:normal}.ref{min-height:1.5rem;text-align:left}.ref+.ref{margin-left:.35em}
 
 /* Champs */
 .champ{margin:0 0 1.35rem;max-width:42rem}
@@ -171,7 +171,7 @@ mark{background:var(--jaune);color:inherit;padding:0 .2em;border-radius:2px}
 table{border-collapse:collapse;width:100%;background:var(--papier)}
 th,td{border:1px solid var(--ligne);padding:.6rem .75rem;text-align:left;vertical-align:top}th{font-weight:650;background:#f3f4fb}
 td input,td select{min-width:5rem}
-.quantites th:first-child{width:52%}.quantites td:last-child{vertical-align:middle}
+.quantites th:first-child{width:44%}.quantites td:last-child{vertical-align:middle}
 .criteres textarea{min-height:0;field-sizing:content;min-width:9rem}.criteres th:nth-child(2){width:50%}.criteres input{width:5rem}
 
 /* Comparer */
@@ -296,3 +296,10 @@ mark{background:#ffe98a;color:inherit;padding:.05em 0}
 @media (max-width:62rem){.leviers{grid-template-columns:minmax(0,1fr);gap:1.8rem}}@media (max-width:52rem){.essai{grid-template-columns:1fr auto}.essai .cumul{grid-column:1/-1;grid-row:2}}
 @media (min-width:52.01rem) and (max-width:74rem){.parcours button{padding-left:.5rem;padding-right:.5rem;font-size:.95rem}}
 @media (max-width:52rem){.reemploi .jauge .limite{transform:none;border-right:0;border-left:3px solid var(--texte);padding-right:0}.inventees th,.inventees td{padding:.45rem .3rem}.inventees input{padding-left:.4rem;padding-right:.2rem}.inventees th:nth-child(2){width:42%}}
+::placeholder{font-style:italic;color:var(--doux);opacity:1}.exemple-case{white-space:pre-line;font-style:italic;color:var(--doux);margin:.45rem 0 0;padding-left:.8rem;border-left:3px solid var(--ligne)}.exemple-case[hidden]{display:none}.revoir{font-size:.92rem;margin-top:.35rem;cursor:pointer}
+.appel-pratiques{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;margin:0 0 1.6rem;max-width:42rem}.appel-pratiques .second[aria-pressed=true]{background:var(--jaune);border-color:var(--encre);font-weight:600;color:var(--texte)}.appel-pratiques .aide{margin:0}
+.conseils{background:var(--jaune-clair);border-left:4px solid var(--jaune);padding:.75rem 1rem .85rem;margin:.6rem 0 0;max-width:42rem;font-size:.97rem;animation:arrive .25s ease-out}.conseils .titre{font-weight:650;margin:0 0 .3rem}.conseils ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}.conseils li>span,.conseils li>button{display:block}.conseils .meta{font-size:.88rem;margin-top:.1rem}.conseils .boamp{margin:.85rem 0 0;padding-top:.75rem;border-top:1px solid #e6d9a3}.conseils .boamp p{margin:0 0 .25rem}.conseils .boamp ul{gap:.35rem}
+.duo:has(>.conseils){grid-auto-flow:row dense}.duo>.conseils{grid-column:1/-1;margin:-.75rem 0 1.35rem}[data-cle=criteres]>.conseils{margin-bottom:1rem}
+.constat{margin:.2rem 0;font-weight:600}.constat b{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border-radius:50%;margin-right:.45em;font-size:.86em;background:var(--papier);border:1.5px solid var(--encre);color:var(--encre)}.constat.fait b{background:var(--encre);color:#fff}
+@keyframes arrive{from{opacity:0;transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){.conseils{animation:none}}@media print{.conseils,.revoir,.exemple-case{display:none}}
+@media (max-width:40rem){.quantites{overflow:visible}.quantites table,.quantites tbody{display:block}.quantites thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.quantites tr{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:0 .5rem;padding:.35rem;border-bottom:1px solid var(--ligne)}.quantites tr:last-child{border-bottom:0}.quantites td{border:0;padding:.3rem;width:auto}.quantites td:first-child{grid-column:1/-1}.quantites input{width:100%}}

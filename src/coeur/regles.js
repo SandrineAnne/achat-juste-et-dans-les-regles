@@ -3,7 +3,7 @@
    Les calculs viennent le chercher ici ; tests/test_preuves.js vérifie que la valeur figure bien dans le passage, et le passage dans le texte officiel. */
 (function (racine) {
   'use strict';
-  const T = 'CCAG-Travaux, art. ', F = 'CCAG-Fournitures et services, art. ';
+  const T = 'CCAG-Travaux, art. ', F = 'CCAG-Fournitures et services, art. ', I = 'CCAG-Prestations intellectuelles, art. ';
   const r = (n, u, ref, citation) => ({ n, u, ref, citation });
   const REGLES = {
     // Seuils en euros hors taxes
@@ -20,12 +20,15 @@
     attestations: r(6, 'mois', 'D. 8222-5', "lors de la conclusion et tous les six mois jusqu'à la fin de son exécution"),
     assurancesTravaux: r(15, 'jour', T + '8.1.3', "dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci"),
     assurancesServices: r(15, 'jour', F + '9', "dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci"),
+    assurancesEtudes: r(15, 'jour', I + '9', "dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci"),
+    vigilanceSousTraitant: r(5000, '€', 'Décret n° 2026-1213, art. 4', "Le montant minimal mentionné au premier alinéa de l'article L. 8222-1-1 est fixé à 5 000 euros hors taxes."),
     modificationTravaux: r(15, '%', 'R. 2194-8', 'à 15 % du montant du marché initial pour les marchés de travaux'),
     modificationServices: r(10, '%', 'R. 2194-8', 'à 10 % du montant du marché initial pour les marchés de services et de fournitures'),
     // Réception et vérification
     visite: r(20, 'jour', T + '41.1', "dans un délai qui est de vingt jours à compter de la date de réception de l'avis mentionné ci-dessus ou de la date indiquée dans cet avis pour l'achèvement des travaux, si cette dernière date est postérieure"),
     decisionReception: r(30, 'jour', T + '41.3', 'La décision ainsi prise est notifiée au titulaire dans les trente jours suivant la date du procès-verbal.'),
     verification: r(15, 'jour', F + '28.2', "est de quinze jours. Passé ce délai, la décision d'admission des fournitures ou des services est réputée acquise."),
+    verificationEtudes: r(2, 'mois', I + '28.2', "L'acheteur dispose d'un délai de deux mois pour procéder aux vérifications et notifier sa décision"),
     reserves: r(3, 'mois', T + '41.6', "en l'absence d'un tel délai, trois mois avant l'expiration du délai de garantie"),
     decompte: r(30, 'jour', T + '12.3.2', 'dans un délai de trente jours à compter de la date de notification de la décision de réception des travaux'),
     // Paiement
@@ -39,6 +42,13 @@
     equipements: r(2, 'an', '1792-3', "une garantie de bon fonctionnement d'une durée minimale de deux ans à compter de sa réception"),
     decennale: r(10, 'an', '1792-4-1', 'après dix ans à compter de la réception des travaux'),
     garantieServices: r(1, 'an', F + '33', "Les prestations font l'objet d'une garantie minimale d'un an. Le point de départ du délai de garantie est la date de notification de la décision d'admission."),
+    garantieEtudes: r(1, 'an', I + '30', "Les prestations font l'objet d'une garantie minimale d'un an. Le point de départ du délai de garantie est la date de notification de la décision d'admission."),
+    // Avance et retenue : bornes, et bornes propres aux petites et moyennes entreprises quand la collectivité dépasse 60 millions d'euros
+    avanceMin: r(5, '%', 'R. 2191-7', "le montant de l'avance est fixé entre 5 % et 30 % du montant initial toutes taxes comprises du marché"),
+    avanceMax: r(30, '%', 'R. 2191-7', "le montant de l'avance est fixé entre 5 % et 30 % du montant initial toutes taxes comprises du marché"),
+    avanceMinPme: r(10, '%', 'R. 2191-7', "3° 10 % pour les marchés publics passés par les collectivités territoriales, leurs établissements publics et leurs groupements, dont les dépenses réelles de fonctionnement constatées dans le compte de gestion du budget principal au titre de l'avant-dernier exercice clos sont supérieures à 60 millions d'euros"),
+    retenueMax: r(5, '%', 'R. 2191-33', "Le montant de la retenue de garantie ne peut être supérieur à 5 % du montant initial du marché"),
+    retenueMaxPme: r(3, '%', 'R. 2191-33', "ce taux ne peut être supérieur à 3 % pour les marchés publics passés par […] 3° Les collectivités territoriales, leurs établissements publics et leurs groupements, dont les dépenses réelles de fonctionnement constatées dans le compte de gestion du budget principal au titre de l'avant-dernier exercice clos sont supérieures à 60 millions d'euros"),
     retenue: r(30, 'jour', 'R. 2191-35', "celle-ci est remboursée dans un délai de trente jours à compter de la date d'expiration du délai de garantie"),
     // Conseil, urbanisme, préparation
     reseaux: r(3, 'mois', 'R. 554-22', "Si le marché de travaux ou la commande des travaux n'est pas signé dans les trois mois suivant la date de la consultation du guichet unique […] le responsable du projet renouvelle sa déclaration sauf si le marché de travaux prévoit des mesures techniques et financières"),

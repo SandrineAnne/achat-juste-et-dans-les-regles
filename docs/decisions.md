@@ -35,9 +35,16 @@ Version documentée : 0.5.0
 | 23/12/2026 | Une preuve recopiée par affirmation, contrôlée par programme | Une référence juste peut accompagner une phrase fausse : c'est arrivé. Le passage oblige à relire |
 | 23/12/2026 | Une seule table pour les délais, seuils et taux | Un même délai écrit à trois endroits finit par différer |
 | 23/12/2026 | Relecture par une IA et par un juriste comptées à part | Ne jamais laisser croire qu'un juriste a relu |
-| 23/12/2026 | Article 12.4.3 du CCAG-Travaux : modification de 2021 reportée dans le texte | Seul extrait cité touché par un arrêté modificatif ; la note du texte le dit |
+| 23/12/2026 | CCAG lus dans leur version consolidée, article par article | Remplace la lecture du Journal officiel de 2021, corrigée à la main. Quatre passages étaient rattachés au mauvais numéro : le découpage se fait maintenant sur les numéros publiés |
 | 23/12/2026 | Texte visé dans les actes choisi d'après le montant | De 100 000 à 140 000 € de travaux, l'article R. 2122-8 n'autorise rien |
 | 23/12/2026 | Contrat proposé avec un devis dès 25 000 € | Un devis seul ne prévoit ni retard, ni réception, ni ordre des documents |
 | 23/12/2026 | Coût complet sans taux d'actualisation | Un taux caché changerait le résultat sans que l'agent le voie |
 | 23/12/2026 | Essai des points sur des offres inventées seulement | Régler les points après l'ouverture des offres serait une faute |
 | 23/12/2026 | Un travail par lot | Gérer plusieurs contrats dans un écran perdrait le débutant ; l'outil le dit et garde le montant total |
+| 23/12/2026 | Trois cahiers (travaux, services, prestations intellectuelles), et une question quand le doute existe | Une étude recevait le délai des services : quinze jours au lieu de deux mois |
+| 23/12/2026 | Vérification du sous-traitant : « opérations engagées à compter du 25 décembre 2026 » | Le décret n° 2026-1213 (article 5) parle d'opérations pour ce seuil ; la note de l'article R. 8222-1-1 parle de contrôles. Le texte publié au Journal officiel est retenu. Aucun texte trouvé pour la liste des documents : l'outil le dit |
+| 23/12/2026 | Nom du code affiché à côté de chaque numéro | L. 2131-1 existe dans deux codes |
+| 23/12/2026 | Exemples inventés dans les cases, sans modèle à recopier | Montrer la forme et le niveau de détail. Un modèle prérempli finirait dans un vrai dossier |
+| 23/12/2026 | Bonnes pratiques paraphrasées, jamais recopiées, à part des règles de droit | Un guide conseille, un texte oblige. Les mélanger ferait croire à des obligations |
+| 23/12/2026 | BOAMP montré comme un usage | Un avis publié n'est ni vérifié, ni exemplaire |
+| 23/12/2026 | Guide du sourçage : édition de mars 2019 | L'édition de décembre 2025 n'a pas pu être ouverte. L'outil écrit qu'une version plus récente existe |

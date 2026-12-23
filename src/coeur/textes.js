@@ -121,6 +121,15 @@
   "nota": ""
  },
  {
+  "ref": "L. 2151-2",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000054136465",
+  "depuis": "2026-05-28",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054136465/2026-05-28",
+  "texte": "Pour les marchés passés selon une procédure formalisée, la présentation des variantes est autorisée sauf mention contraire dans l'avis de marché ou dans l'invitation à confirmer l'intérêt. Pour les marchés passés selon une procédure adaptée, la présentation des variantes est autorisée sauf mention contraire dans les documents de la consultation.",
+  "nota": ""
+ },
+ {
   "ref": "L. 2152-1",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037703647",
@@ -182,6 +191,15 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975064/2026-08-22",
   "texte": "Le marché est attribué au soumissionnaire ou, le cas échéant, aux soumissionnaires qui ont présenté l'offre économiquement la plus avantageuse sur la base d'un ou plusieurs critères objectifs, précis et liés à l'objet du marché ou à ses conditions d'exécution. Au moins un de ces critères prend en compte les caractéristiques environnementales de l'offre. Les modalités d'application du présent alinéa sont prévues par voie réglementaire.\nSans préjudice des dispositions spéciales applicables à certains acheteurs, le marché peut être attribué à une société constituée ou en cours de formation entre l'acheteur et le ou les soumissionnaires déclarés attributaires et, le cas échéant, un tiers investisseur, si les documents de la consultation le prévoient. Cette société est constituée pour une durée limitée en vue de la conclusion et de l'exécution de ce marché.\nLes offres sont appréciées lot par lot, sauf lorsque les entités adjudicatrices ont autorisé les opérateurs économiques à présenter des offres variables selon le nombre de lots susceptibles d'être obtenus en application du second alinéa de l'article L. 2151-1.\nLe lien avec l'objet du marché ou ses conditions d'exécution s'apprécie conformément aux articles L. 2112-2 à L. 2112-4.",
   "nota": "Conformément au IV de l'article 35 de la loi n° 2021-1104 du 22 août 2021, ces dispositions entrent en vigueur à une date fixée par décret, et au plus tard cinq ans après la promulgation de la présente loi.\nElles s'appliquent aux marchés pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de leur entrée en vigueur."
+ },
+ {
+  "ref": "L. 2172-3",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000051559709",
+  "depuis": "2025-05-03",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051559709/2025-05-03",
+  "texte": "Le partenariat d'innovation est un marché qui a pour objet la recherche et le développement de produits, services ou travaux innovants ainsi que l'acquisition ultérieure des produits, services ou travaux en résultant et qui répondent à un besoin ne pouvant être satisfait par l'acquisition de produits, services ou travaux déjà disponibles sur le marché.\nSont considérés comme innovants les travaux, fournitures ou services nouveaux ou sensiblement améliorés. Le caractère innovant peut consister dans la mise en œuvre de nouveaux procédés de production ou de construction, d'une nouvelle méthode de commercialisation ou d'une nouvelle méthode organisationnelle dans les pratiques, l'organisation du lieu de travail ou les relations extérieures de l'entreprise.",
+  "nota": ""
  },
  {
   "ref": "L. 2191-4",
@@ -760,6 +778,24 @@
   "nota": ""
  },
  {
+  "ref": "R. 2181-3",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000038327414",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038327414/2019-04-01",
+  "texte": "La notification prévue à l'article R. 2181-1 mentionne les motifs du rejet de la candidature ou de l'offre.\nLorsque la notification de rejet intervient après l'attribution du marché, l'acheteur communique en outre :\n1° Le nom de l'attributaire ainsi que les motifs qui ont conduit au choix de son offre ;\n2° La date à compter de laquelle il est susceptible de signer le marché dans le respect des dispositions de l'article R. 2182-1.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2182-1",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729989",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729989/2019-04-01",
+  "texte": "Pour les marchés passés selon une procédure formalisée, un délai minimal de onze jours est respecté entre la date d'envoi de la notification prévue aux articles R. 2181-1 et R. 2181-3 et la date de signature du marché par l'acheteur.\nCe délai minimal est porté à seize jours lorsque cette notification n'a pas été transmise par voie électronique.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2182-4",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037729981",
@@ -1021,6 +1057,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2194-10",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729535",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729535/2019-04-01",
+  "texte": "Dans les cas prévus aux articles R. 2194-2 et R. 2194-5, lorsque le marché a été passé selon une procédure formalisée, l'acheteur publie un avis de modification.\nCet avis est publié au Journal officiel de l'Union européenne dans les conditions fixées aux articles R. 2131-19 et R. 2131-20, conformément au modèle fixé par le règlement de la Commission européenne établissant les formulaires standards pour la publication d'avis dans le cadre de la passation de marchés.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2194-2",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037729561",
@@ -1094,408 +1139,534 @@
  },
  {
   "ref": "CCAG-Fournitures et services, art. 1.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#1.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315342#1.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315342",
   "texte": "1.1. Les stipulations du présent cahier des clauses administratives générales (CCAG) s'appliquent aux marchés qui s'y réfèrent expressément.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 1.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#1.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315342#1.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315342",
   "texte": "1.2. Ces marchés peuvent prévoir de déroger à certaines de ces stipulations.\nCes dérogations doivent figurer dans le cahier des clauses administratives particulières (CCAP), ou dans tout autre document qui en tient lieu, et préciser à quels articles du présent CCAG elles dérogent.\nLe dernier article du CCAP, ou de tout autre document qui en tient lieu, contient la liste récapitulative des articles du présent CCAG auxquels il est dérogé.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 10.1.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#10.1.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315356#10.1.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315356",
   "texte": "10.1.1. Les prix sont réputés fermes.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 13.3",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#13.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315359#13.3",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315359",
   "texte": "13.3. Prolongation du délai d'exécution :\n13.3.1. Lorsque le titulaire est dans l'impossibilité de respecter les délais d'exécution, du fait de l'acheteur ou du fait d'un évènement ayant le caractère de force majeure, l'acheteur prolonge le délai d'exécution. Le délai ainsi prolongé a les mêmes effets que le délai contractuel.\n13.3.2. Pour bénéficier de cette prolongation, le titulaire signale à l'acheteur les causes faisant obstacle à l'exécution du marché dans le délai contractuel. Il dispose, à cet effet, d'un délai de quinze jours à compter de la date à laquelle ces causes sont apparues ou d'un délai courant jusqu'à la fin du marché, dans le cas où le marché arrive à échéance dans un délai inférieur à quinze jours. Il indique, par la même demande, à l'acheteur la durée de la prolongation demandée.\n13.3.3. L'acheteur dispose d'un délai de quinze jours, à compter de la date de réception de la demande du titulaire pour lui notifier sa décision, sous réserve que le marché n'arrive pas à son terme avant la fin de ce délai.\nLa demande de prolongation ne peut être refusée lorsque le retard est dû à l'intervention du prestataire dans le cadre d'un ordre de réquisition.\nSous réserve que le marché n'ait pas lui-même pour objet de répondre à une situation d'urgence impérieuse résultant de circonstances imprévisibles, la demande de prolongation ne peut être refusée, lorsque le retard est dû à l'intervention du prestataire dans le cadre d'un autre marché passé en urgence impérieuse résultant de circonstances imprévisibles.\nLa durée d'exécution du marché est prolongée de la durée nécessaire à la réalisation des prestations réalisées sur réquisition ou pour les besoins du marché passé en urgence impérieuse.\n13.3.4. Aucune demande de prolongation du délai d'exécution ne peut être présentée après l'expiration du délai contractuel d'exécution de la prestation.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 14.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#14.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315360#14.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315360",
   "texte": "14.1. Pénalités pour retard :\n14.1.1. Sous réserve des stipulations des articles 13.3 et 21.5, en cas de retard dans l'exécution des prestations par le titulaire, l'acheteur applique des pénalités.\nLorsque l'acheteur envisage d'appliquer des pénalités de retard, il invite, par écrit, le titulaire à présenter ses observations dans un délai de quinze jours. Cette invitation précise le montant des pénalités susceptibles d'être appliquées, le ou les retards concernés ainsi que le délai imparti au titulaire pour présenter ses observations.\nA défaut de réponse du titulaire dans ce délai ou si l'acheteur considère que les observations formulées par le titulaire en application du premier alinéa ne permettent pas de démontrer que le retard n'est pas imputable à celui-ci ou à ses sous-traitants, les pénalités pour retard s'appliquent et sont calculées à compter du lendemain du jour où le délai contractuel d'exécution des prestations est expiré.\nCette pénalité est calculée par application de la formule suivante :\nP = V * R / 1 000\ndans laquelle :\nP = le montant de la pénalité ;\nV = la valeur des prestations sur laquelle est calculée la pénalité, cette valeur étant égale au montant en prix de base, hors variations de prix et hors du champ d'application de la TVA, de la partie des prestations en retard, ou de l'ensemble des prestations si le retard d'exécution d'une partie rend l'ensemble inutilisable ;\nR = le nombre de jours de retard.\n14.1.2. Le montant total des pénalités de retard ne peut excéder 10 % du montant total hors taxes du marché, de la tranche considérée ou du bon de commande.\n14.1.3 Le titulaire est exonéré des pénalités dont le montant total ne dépasse pas 1 000 € pour l'ensemble du marché.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 23.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#23.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315371#23.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
-  "texte": "23.2. Lorsque le marché n'a pas prévu de prix pour les prestations supplémentaires ou modificatives demandées par l'acheteur au titulaire, l'ordre de service mentionné à l'article 23.1 fixe provisoirement les prix nouveaux retenus pour le règlement des prestations supplémentaires ou modificatives.\n23.3. Ces prix provisoires, permettant une juste rémunération du titulaire, sont arrêtés par l'acheteur après consultation du titulaire. Ils sont utilisés pour le règlement des acomptes jusqu'à la fixation du prix définitif. Le titulaire est réputé avoir accepté les prix provisoires si, dans le délai de trente jours suivant l'ordre de service qui lui a notifié ces prix, il n'a pas présenté d'observation à l'acheteur en indiquant, avec toutes justifications utiles, les prix qu'il propose. En cas de désaccord, l'acheteur règle provisoirement les sommes qu'il admet.\nLorsque l'acheteur et le titulaire sont d'accord pour arrêter les prix définitifs, ceux-ci font l'objet d'un avenant, sauf si les prix sont devenus définitifs dans le silence du titulaire en application de l'alinéa précédent.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315371",
+  "texte": "23.2. Lorsque le marché n'a pas prévu de prix pour les prestations supplémentaires ou modificatives demandées par l'acheteur au titulaire, l'ordre de service mentionné à l'article 23.1 fixe provisoirement les prix nouveaux retenus pour le règlement des prestations supplémentaires ou modificatives.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 28.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#28.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315376#28.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315376",
   "texte": "28.2. Les opérations de vérification autres que celles qui sont mentionnées au 1 ci-dessus sont exécutées par l'acheteur, dans les conditions prévues à l'article 29.\nLe délai qui lui est imparti pour y procéder et notifier sa décision est de quinze jours. Passé ce délai, la décision d'admission des fournitures ou des services est réputée acquise.\nPour les vérifications effectuées dans les locaux de l'acheteur ou dans tout autre lieu désigné par lui, le point de départ du délai est la date de la livraison ou de mise en service, le cas échéant, en ce lieu.\nPour les vérifications qui, aux termes du marché, sont effectuées dans les locaux du titulaire ou dans tout autre lieu désigné par lui, le point de départ du délai est la date à laquelle le titulaire signale que, sous réserve des stipulations du 3 ci-dessous, la totalité des fournitures ou des services est prête à être vérifiée.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 3.1.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#3.1.1",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172875#3.1.1",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172875",
   "texte": "3.1.1. La notification des décisions, observations, ou informations qui font courir un délai est faite par tout moyen matériel ou dématérialisé permettant de déterminer de façon certaine la date et, le cas échéant, l'heure de sa réception.\nCette notification peut être faite par le biais du profil d'acheteur ou à l'adresse postale ou électronique des parties mentionnée dans les documents particuliers du marché ou, à défaut, à leur siège social, sauf si ces documents leur font obligation de domicile en un autre lieu.\nEn cas de groupement, la notification se fait au mandataire pour l'ensemble du groupement.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 30.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#30.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315377#30.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315377",
   "texte": "30.1. Admission :\nL'acheteur prononce l'admission des prestations, sous réserve des vices cachés, si elles répondent aux stipulations du marché. L'admission prend effet à la date de notification au titulaire de la décision d'admission ou en l'absence de décision, dans un délai de quinze jours à dater de la livraison ou de l'achèvement de l'exécution du service.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 30.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#30.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315377#30.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315377",
   "texte": "30.2. Ajournement :\n30.2.1. Lorsque l'acheteur estime que des prestations ne peuvent être admises que moyennant certaines mises au point, il peut décider d'ajourner l'admission des prestations par une décision motivée. Cette décision invite le titulaire à présenter à nouveau à l'acheteur les prestations mises au point, dans un délai de quinze jours.\nLe titulaire doit faire connaître son acceptation dans un délai de dix jours à compter de la notification de la décision d'ajournement. En cas de refus du titulaire ou de silence gardé par lui durant ce délai, l'acheteur a le choix d'admettre les prestations avec réfaction ou de les rejeter, dans les conditions fixées aux 3 et 4 du présent article, dans un délai de quinze jours courant de la notification du refus du titulaire ou de l'expiration du délai de dix jours ci-dessus mentionné.\nLe silence gardé par l'acheteur au-delà de ce délai de quinze jours vaut décision de rejet des prestations.\n30.2.2. Si le titulaire présente à nouveau les prestations mises au point, après la décision d'ajournement des prestations, l'acheteur dispose à nouveau de la totalité du délai prévu pour procéder aux vérifications des prestations, à compter de leur nouvelle présentation par le titulaire.\n30.2.3. Dans le cas où les opérations de vérification ont été effectuées dans les locaux de l'acheteur, le titulaire dispose d'un délai de quinze jours, à compter de la notification de la décision d'ajournement, pour enlever les biens ayant fait l'objet de la décision d'ajournement.\nPassé ce délai, les biens vérifiés peuvent être évacués ou détruits par l'acheteur, aux frais du titulaire.\nLes prestations ajournées, dont la garde dans les locaux de l'acheteur présente un danger ou une gêne insupportable, peuvent être immédiatement évacuées ou détruites, aux frais du titulaire, après que celui-ci en a été informé.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 30.3",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#30.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315377#30.3",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
-  "texte": "30.3. Réfaction :\nLorsque l'acheteur estime que des prestations, sans être entièrement conformes aux stipulations du marché, peuvent néanmoins être admises en l'état, il peut les admettre avec réfaction de prix proportionnelle à l'importance des imperfections constatées. Cette décision doit être motivée. Elle ne peut être notifiée au titulaire qu'après qu'il a été mis à même de présenter ses observations.\nSi le titulaire ne présente pas d'observations dans les quinze jours suivant la décision d'admission avec réfaction, il est réputé l'avoir acceptée. Si le titulaire formule des observations dans ce délai, l'acheteur dispose ensuite de quinze jours pour lui notifier une nouvelle décision.\nA défaut d'une telle notification, l'acheteur est réputé avoir accepté les observations du titulaire et l'admission est réputée sans réfaction.\n30.4. Rejet :\n30.4.1. Lorsque l'acheteur estime que les prestations ne peuvent être admises en l'état, il en prononce le rejet partiel ou total.\nLa décision de rejet doit être motivée. Elle ne peut être prise qu'après que le titulaire a été mis à même de présenter ses observations.\n30.4.2. En cas de rejet, le titulaire est tenu d'exécuter à nouveau la prestation prévue par le marché.\n30.4.3. Le titulaire dispose d'un délai de trente jours à compter de la notification de la décision de rejet pour enlever les prestations rejetées. Lorsque ce délai est écoulé, elles peuvent être détruites ou évacuées par l'acheteur, aux frais du titulaire.\nLes prestations rejetées, dont la garde dans les locaux de l'acheteur présente un danger ou une gêne insupportable, peuvent être immédiatement évacuées ou détruites, aux frais du titulaire, après que celui-ci en a été informé.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315377",
+  "texte": "30.3. Réfaction :\nLorsque l'acheteur estime que des prestations, sans être entièrement conformes aux stipulations du marché, peuvent néanmoins être admises en l'état, il peut les admettre avec réfaction de prix proportionnelle à l'importance des imperfections constatées. Cette décision doit être motivée. Elle ne peut être notifiée au titulaire qu'après qu'il a été mis à même de présenter ses observations.\nSi le titulaire ne présente pas d'observations dans les quinze jours suivant la décision d'admission avec réfaction, il est réputé l'avoir acceptée. Si le titulaire formule des observations dans ce délai, l'acheteur dispose ensuite de quinze jours pour lui notifier une nouvelle décision.\nA défaut d'une telle notification, l'acheteur est réputé avoir accepté les observations du titulaire et l'admission est réputée sans réfaction.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Fournitures et services, art. 30.4.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315377#30.4.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315377",
+  "texte": "30.4.1. Lorsque l'acheteur estime que les prestations ne peuvent être admises en l'état, il en prononce le rejet partiel ou total.\nLa décision de rejet doit être motivée. Elle ne peut être prise qu'après que le titulaire a été mis à même de présenter ses observations.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 33",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#33",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315381#33",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
-  "texte": "33.1. Les prestations font l'objet d'une garantie minimale d'un an. Le point de départ du délai de garantie est la date de notification de la décision d'admission.\n33.2. Au titre de cette garantie, le titulaire s'oblige à remettre en état ou à remplacer à ses frais la partie de la prestation qui serait reconnue défectueuse, exception faite du cas où la défectuosité serait imputable à l'acheteur.\nCette garantie couvre également les frais de déplacement de personnel, de conditionnement, d'emballage et de transport de matériel nécessités par la remise en état ou le remplacement, qu'il soit procédé à ces opérations au lieu d'utilisation de la prestation ou que le titulaire ait obtenu que la fourniture soit renvoyée à cette fin dans ses locaux.\nLorsque, pendant la remise en état, la privation de jouissance entraîne pour l'acheteur un préjudice, celui-ci peut exiger un matériel de remplacement équivalent.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315381",
+  "texte": "Garantie\n33.1. Les prestations font l'objet d'une garantie minimale d'un an. Le point de départ du délai de garantie est la date de notification de la décision d'admission.\n33.2. Au titre de cette garantie, le titulaire s'oblige à remettre en état ou à remplacer à ses frais la partie de la prestation qui serait reconnue défectueuse, exception faite du cas où la défectuosité serait imputable à l'acheteur.\nCette garantie couvre également les frais de déplacement de personnel, de conditionnement, d'emballage et de transport de matériel nécessités par la remise en état ou le remplacement, qu'il soit procédé à ces opérations au lieu d'utilisation de la prestation ou que le titulaire ait obtenu que la fourniture soit renvoyée à cette fin dans ses locaux.\nLorsque, pendant la remise en état, la privation de jouissance entraîne pour l'acheteur un préjudice, celui-ci peut exiger un matériel de remplacement équivalent.\n33.3. Le délai dont dispose le titulaire pour effectuer une mise au point ou une réparation qui lui est demandée est fixé par les documents particuliers du marché ou, à défaut, par décision de l'acheteur après consultation du titulaire.\n33.4. Pendant le délai de garantie, le titulaire doit exécuter les réparations qui lui sont prescrites par l'acheteur. Il peut en demander le règlement s'il justifie que la mise en jeu de la garantie n'est pas fondée.\n33.5. Si, à l'expiration du délai de garantie, le titulaire n'a pas procédé aux remises en état prescrites, ce délai est prolongé jusqu'à l'exécution complète des remises en état.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 39.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#39.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315391#39.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315391",
   "texte": "39.2. Sauvegarde, redressement judiciaire ou liquidation judiciaire :\nEn cas de sauvegarde ou de redressement judiciaire, le marché est résilié, si après mise en demeure de l'administrateur judiciaire, dans les conditions prévues à l'article L. 622-13 du code de commerce, ce dernier indique ne pas reprendre les obligations du titulaire.\nEn cas de liquidation judiciaire du titulaire, le marché est résilié, si, après mise en demeure du liquidateur, dans les conditions prévues à l'article L. 641-11-1 du code de commerce, ce dernier indique ne pas reprendre les obligations du titulaire.\nLa résiliation, si elle est prononcée, prend effet à la date de l'évènement. Elle n'ouvre droit, pour le titulaire, à aucune indemnité.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 4.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#4.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315345#4.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
-  "texte": "4.1. Ordre de priorité :\nEn cas de contradiction entre les stipulations des pièces contractuelles du marché, elles prévalent dans l'ordre de priorité suivant :\n\n- l'acte d'engagement et ses éventuelles annexes financières ;\n- le cahier des clauses administratives particulières (CCAP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le cahier des clauses techniques particulières (CCTP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le présent cahier des clauses administratives générales (CCAG) ;\n- le cahier des clauses techniques générales (CCTG) applicable aux prestations objet du marché, si celui-ci s'y réfère ;\n- l'offre technique du titulaire ;\n- les actes spéciaux de sous-traitance et leurs éventuels actes modificatifs, postérieurs à la notification du marché.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315345",
+  "texte": "4.1. Ordre de priorité :\nEn cas de contradiction entre les stipulations des pièces contractuelles du marché, elles prévalent dans l'ordre de priorité suivant :\n- l'acte d'engagement et ses éventuelles annexes financières ;\n- le cahier des clauses administratives particulières (CCAP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le cahier des clauses techniques particulières (CCTP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le présent cahier des clauses administratives générales (CCAG) ;\n- le cahier des clauses techniques générales (CCTG) applicable aux prestations objet du marché, si celui-ci s'y réfère ;\n- l'offre technique du titulaire ;\n- les actes spéciaux de sous-traitance et leurs éventuels actes modificatifs, postérieurs à la notification du marché.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 41.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#41.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315394#41.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315394",
   "texte": "41.2. Sauf dans les cas prévus aux g, i, m et n du 41.1 ci-dessus, une mise en demeure, assortie d'un délai d'exécution, doit avoir été préalablement notifiée au titulaire et être restée infructueuse.\nDans le cadre de la mise en demeure, l'acheteur informe le titulaire de la sanction envisagée et l'invite à présenter ses observations.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 45.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#45.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315400#45.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
-  "texte": "45.1. L'acheteur peut faire procéder par un tiers à l'exécution de tout ou partie des prestations prévues par le marché, aux frais et risques du titulaire :\n\n- soit lorsque le titulaire n'a pas déféré à une mise en demeure de se conformer aux stipulations du marché ou aux ordres de service, ou en cas d'inexécution par ce dernier d'une prestation qui, par sa nature, ne peut souffrir aucun retard. La décision de faire exécuter les prestations par un tiers, en lieu et place du titulaire, est notifiée au titulaire par l'acheteur. Sous réserve qu'elles ne soient pas entièrement exécutées, le titulaire peut être autorisé par ordre de service à reprendre l'exécution des prestations s'il justifie des moyens nécessaires à cette fin dans le délai prévu par les documents particuliers du marché ou, à défaut, dans le délai de trois mois suivant la notification de la décision d'exécution aux frais et risques. S'il n'a pas été autorisé à reprendre l'exécution du marché dans ce délai, le marché est résilié pour faute du titulaire ;\n- soit en cas de résiliation du marché pour faute du titulaire, à la condition que la décision de résiliation le mentionne expressément.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315400",
+  "texte": "45.1. L'acheteur peut faire procéder par un tiers à l'exécution de tout ou partie des prestations prévues par le marché, aux frais et risques du titulaire :\n- soit lorsque le titulaire n'a pas déféré à une mise en demeure de se conformer aux stipulations du marché ou aux ordres de service, ou en cas d'inexécution par ce dernier d'une prestation qui, par sa nature, ne peut souffrir aucun retard. La décision de faire exécuter les prestations par un tiers, en lieu et place du titulaire, est notifiée au titulaire par l'acheteur. Sous réserve qu'elles ne soient pas entièrement exécutées, le titulaire peut être autorisé par ordre de service à reprendre l'exécution des prestations s'il justifie des moyens nécessaires à cette fin dans le délai prévu par les documents particuliers du marché ou, à défaut, dans le délai de trois mois suivant la notification de la décision d'exécution aux frais et risques. S'il n'a pas été autorisé à reprendre l'exécution du marché dans ce délai, le marché est résilié pour faute du titulaire ;\n- soit en cas de résiliation du marché pour faute du titulaire, à la condition que la décision de résiliation le mentionne expressément.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Fournitures et services, art. 9",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310341#9",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315355#9",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310341",
-  "texte": "9.1. Le titulaire doit contracter les assurances permettant de garantir sa responsabilité à l'égard de l'acheteur et des tiers, victimes d'accidents ou de dommages causés par l'exécution des prestations.\n9.2. Il doit justifier, dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci, qu'il est titulaire de ces contrats d'assurances, au moyen d'une attestation établissant l'étendue de la responsabilité garantie.\nA tout moment durant l'exécution du marché, le titulaire doit être en mesure de produire cette attestation, sur demande de l'acheteur et dans un délai de quinze jours à compter de la réception de la demande.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315355",
+  "texte": "Assurances\n9.1. Le titulaire doit contracter les assurances permettant de garantir sa responsabilité à l'égard de l'acheteur et des tiers, victimes d'accidents ou de dommages causés par l'exécution des prestations.\n9.2. Il doit justifier, dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci, qu'il est titulaire de ces contrats d'assurances, au moyen d'une attestation établissant l'étendue de la responsabilité garantie.\nA tout moment durant l'exécution du marché, le titulaire doit être en mesure de produire cette attestation, sur demande de l'acheteur et dans un délai de quinze jours à compter de la réception de la demande.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Prestations intellectuelles, art. 1.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310613#1.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319742#1.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310613",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319742",
   "texte": "1.1. Les stipulations du présent cahier des clauses administratives générales (CCAG) s'appliquent aux marchés qui s'y réfèrent expressément.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Prestations intellectuelles, art. 1.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310613#1.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319742#1.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310613",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319742",
   "texte": "1.2. Ces marchés peuvent prévoir de déroger à certaines de ces stipulations.\nCes dérogations doivent figurer dans le cahier des clauses administratives particulières (CCAP), ou dans tout autre document qui en tient lieu, et préciser à quels articles du présent CCAG elles dérogent.\nLe dernier article du CCAP, ou de tout autre document qui en tient lieu, contient la liste récapitulative des articles du présent CCAG auxquels il est dérogé.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 13.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319758#13.3",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319758",
+  "texte": "13.3. Prolongation du délai d'exécution :\n13.3.1. Lorsque le titulaire est dans l'impossibilité de respecter les délais d'exécution, du fait de l'acheteur ou du fait d'un évènement ayant le caractère de force majeure, l'acheteur prolonge le délai d'exécution. Le délai ainsi prolongé a les mêmes effets que le délai contractuel.\n13.3.2. Pour bénéficier de cette prolongation, le titulaire signale à l'acheteur les causes faisant obstacle à l'exécution du marché dans le délai contractuel. Il dispose, à cet effet, d'un délai de quinze jours à compter de la date à laquelle ces causes sont apparues ou d'un délai courant jusqu'à la fin du marché, dans le cas où le marché arrive à échéance dans un délai inférieur à quinze jours. Il indique, par la même demande, à l'acheteur la durée de la prolongation demandée.\n13.3.3. L'acheteur dispose d'un délai de quinze jours, à compter de la date de réception de la demande du titulaire pour lui notifier sa décision, sous réserve que le marché n'arrive pas à son terme avant la fin de ce délai.\nLa demande de prolongation ne peut être refusée lorsque le retard est dû à l'intervention du prestataire dans le cadre d'un ordre de réquisition.\nSous réserve que le marché n'ait pas lui-même pour objet de répondre à une situation d'urgence impérieuse résultant de circonstances imprévisibles, la demande de prolongation ne peut être refusée, lorsque le retard est dû à l'intervention du prestataire dans le cadre d'un autre marché passé en urgence impérieuse résultant de circonstances imprévisibles.\nLa durée d'exécution du marché est prolongée de la durée nécessaire à la réalisation des prestations réalisées sur réquisition ou pour les besoins du marché passé en urgence impérieuse.\n13.3.4. Aucune demande de prolongation du délai d'exécution ne peut être présentée après l'expiration du délai contractuel d'exécution de la prestation.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Prestations intellectuelles, art. 14.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310613#14.1",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310613",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172891#14.1",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172891",
   "texte": "14.1. Pénalités pour retard :\n14.1.1. Sous réserve des stipulations des articles 13.3 et 21.5, en cas de retard dans l'exécution des prestations par le titulaire, l'acheteur applique des pénalités.\nLorsque l'acheteur envisage d'appliquer des pénalités de retard, il invite, par écrit, le titulaire à présenter ses observations dans un délai de quinze jours. Cette invitation précise le montant des pénalités susceptibles d'être appliquées, le ou les retards concernés ainsi que le délai imparti au titulaire pour présenter ses observations.\nA défaut de réponse du titulaire dans ce délai ou si l'acheteur considère que les observations formulées par le titulaire en application du premier alinéa ne permettent pas de démontrer que le retard n'est pas imputable à celui-ci ou à ses sous-traitants, les pénalités pour retard s'appliquent et sont calculées à compter du lendemain du jour où le délai contractuel d'exécution des prestations est expiré.\nCette pénalité est calculée par application de la formule suivante :\nP = V * R / 3 000\ndans laquelle :\nP = le montant de la pénalité ;\nV = la valeur des prestations sur laquelle est calculée la pénalité, cette valeur étant égale au montant en prix de base, hors variations de prix et hors du champ d'application de la TVA, de la partie des prestations en retard ou de l'ensemble des prestations, si le retard d'exécution d'une partie rend l'ensemble inutilisable ;\nR = le nombre de jours de retard.\n14.1.2. Le montant total des pénalités de retard ne peut excéder 10% du montant total hors taxes du marché, de la tranche considérée ou du bon de commande.\n14.1.3 Le titulaire est exonéré des pénalités dont le montant total ne dépasse pas 1 000 € pour l'ensemble du marché.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 27",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319774#27",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319774",
+  "texte": "Exécution de la prestation aux frais et risques du titulaire\n27.1. L'acheteur peut faire procéder par un tiers à l'exécution de tout ou partie des prestations prévues par le marché, aux frais et risques du titulaire :\n- soit lorsque le titulaire n'a pas déféré à une mise en demeure de se conformer aux stipulations du marché ou aux ordres de service, ou en cas d'inexécution par ce dernier d'une prestation qui, par sa nature, ne peut souffrir aucun retard. La décision de faire exécuter les prestations par un tiers, en lieu et place du titulaire, est notifiée au titulaire par l'acheteur. Sous réserve qu'elles ne soient pas entièrement exécutées, le titulaire peut être autorisé par ordre de service à reprendre l'exécution des prestations s'il justifie des moyens nécessaires à cette fin dans le délai prévu par les documents particuliers du marché ou, à défaut, dans le délai de trois mois suivant la notification de la décision d'exécution aux frais et risques. S'il n'a pas été autorisé à reprendre l'exécution du marché dans ce délai, le marché est résilié pour faute du titulaire ;\n- soit en cas de résiliation du marché pour faute du titulaire, à la condition que la décision de résiliation le mentionne expressément.\n27.2. S'il n'est pas possible à l'acheteur de se procurer, dans des conditions acceptables, des prestations exactement conformes à celles dont l'exécution est prévue dans les documents particuliers du marché, il peut y substituer des prestations équivalentes.\n27.3. Le titulaire du marché résilié n'est pas admis à prendre part, ni directement ni indirectement, à l'exécution des prestations effectuées à ses frais et risques. Il doit cependant fournir toutes les informations recueillies et tous les moyens mis en œuvre dans le cadre de l'exécution du marché initial et qui seraient nécessaires à l'exécution du marché de substitution. Ce marché de substitution est transmis pour information au titulaire défaillant.\n27.4. L'augmentation des dépenses, par rapport aux prix du marché, résultant de l'exécution des prestations aux frais et risques du titulaire est à la charge du titulaire. La diminution des dépenses ne lui profite pas.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 28.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319775#28.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319775",
+  "texte": "28.2. Délai de vérification :\nL'acheteur dispose d'un délai de deux mois pour procéder aux vérifications et notifier sa décision d'admission, d'ajournement, d'admission avec réfaction ou de rejet.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 29",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319776#29",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319776",
+  "texte": "Admission, ajournement, réfaction et rejet\nA l'issue des opérations de vérification, l'acheteur prend, dans le délai prévu à l'article 28.2, une décision d'admission, d'ajournement, de réfaction ou de rejet.\nSi l'acheteur ne notifie pas sa décision dans le délai mentionné à l'article 28.2, les prestations sont considérées comme admises, avec effet à compter de l'expiration du délai.\nDans le cas d'un marché comportant des prestations distinctes à exécuter, chaque prestation fait l'objet de vérifications et de décisions distinctes.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 29.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319776#29.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319776",
+  "texte": "29.2. Ajournement :\n29.2.1. Lorsque l'acheteur estime que des prestations ne peuvent être admises que moyennant certaines mises au point, il peut décider d'ajourner l'admission des prestations par une décision motivée. Cette décision invite le titulaire à présenter à nouveau à l'acheteur, les prestations mises au point, dans un délai de quinze jours.\nLe titulaire doit faire connaître son acceptation dans un délai de dix jours, à compter de la notification de la décision d'ajournement. En cas de refus du titulaire ou de silence gardé par lui durant ce délai, l'acheteur a le choix de prononcer l'admission des prestations avec réfaction ou de les rejeter, dans les conditions fixées aux 3 et 4 du présent article, dans un délai de quinze jours courant de la notification du refus du titulaire ou de l'expiration du délai de dix jours ci-dessus mentionné.\nLe silence gardé par l'acheteur au-delà de ce délai de quinze jours vaut décision de rejet des prestations.\n29.2.2. Si le titulaire présente à nouveau les prestations mises au point, après la décision d'ajournement des prestations, l'acheteur dispose à nouveau de la totalité du délai prévu pour procéder aux vérifications des prestations, à compter de leur nouvelle présentation par le titulaire.\n29.2.3. Dans le cas où les opérations de vérification ont été effectuées dans les locaux de l'acheteur, le titulaire dispose d'un délai de quinze jours, à compter de la notification de la décision d'ajournement, pour enlever les biens ayant fait l'objet de la décision d'ajournement.\nPassé ce délai, les biens vérifiés peuvent être évacués ou détruits par l'acheteur, aux frais du titulaire.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 29.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319776#29.3",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319776",
+  "texte": "29.3. Réfaction :\nLorsque l'acheteur estime que des prestations, sans être entièrement conformes aux stipulations du marché, peuvent néanmoins être admises en l'état, il peut les admettre avec réfaction de prix proportionnelle à l'importance des imperfections constatées. Cette décision doit être motivée. Elle ne peut être notifiée au titulaire qu'après qu'il a été mis à même de présenter ses observations.\nSi le titulaire ne présente pas d'observations dans les quinze jours suivant la décision d'admission avec réfaction, il est réputé l'avoir acceptée. Si le titulaire formule des observations dans ce délai, l'acheteur dispose ensuite de quinze jours pour lui notifier une nouvelle décision.\nA défaut d'une telle notification, l'acheteur est réputé avoir accepté les observations du titulaire et l'admission est réputée sans réfaction.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 29.4.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319776#29.4.1",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319776",
+  "texte": "29.4.1. Lorsque l'acheteur estime que les prestations ne peuvent être admises en l'état, il en prononce le rejet partiel ou total.\nLa décision de rejet doit être motivée. Elle ne peut être prise qu'après que le titulaire a été mis à même de présenter ses observations.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 3.1.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172900#3.1.1",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172900",
+  "texte": "3.1.1. La notification des décisions, observations ou informations qui font courir un délai est faite par tout moyen matériel ou dématérialisé permettant de déterminer de façon certaine la date et, le cas échéant, l'heure de sa réception.\nCette notification peut être faite par le biais du profil d'acheteur ou à l'adresse postale ou électronique des parties mentionnée dans les documents particuliers du marché ou, à défaut, à leur siège social, sauf si ces documents leur font obligation de domicile en un autre lieu.\nEn cas de groupement, la notification se fait au mandataire pour l'ensemble du groupement.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 30",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172889#30",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172889",
+  "texte": "Garantie technique\nLes prestations font l'objet d'une garantie minimale d'un an. Le point de départ du délai de garantie est la date de notification de la décision d'admission.\nLes stipulations qui précèdent ne font pas obstacle à ce que les documents particuliers du marché définissent, pour certaines catégories de prestations, des garanties particulières. Dans ce cas, le marché fixe les conditions, modalités et les effets de ces garanties sur les obligations respectives des parties.\nEn matière de contrôle technique, la garantie évoquée n'est pas la garantie légale de parfait achèvement.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 39.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319793#39.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319793",
+  "texte": "39.2. Sauf dans les cas prévus aux h, j, m, et n du 39.1 ci-dessus, une mise en demeure, assortie d'un délai d'exécution, doit avoir été préalablement notifiée au titulaire et être restée infructueuse.\nDans le cadre de la mise en demeure, l'acheteur informe le titulaire de la sanction envisagée et l'invite à présenter ses observations.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Prestations intellectuelles, art. 4.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310613#4.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319745#4.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310613",
-  "texte": "4.1. Ordre de priorité :\nEn cas de contradiction entre les stipulations des pièces contractuelles du marché, elles prévalent dans l'ordre de priorité suivant :\n\n- l'acte d'engagement et ses éventuelles annexes financières ;\n- le cahier des clauses administratives particulières (CCAP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le cahier des clauses techniques particulières (CCTP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le présent cahier des clauses administratives générales (CCAG) ;\n- le cahier des clauses techniques générales (CCTG) applicable aux prestations, objet du marché, si celui-ci s'y réfère ;\n- l'offre technique du titulaire ;\n- les actes spéciaux de sous-traitance et leurs éventuels actes modificatifs, postérieurs à la notification du marché ;",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319745",
+  "texte": "4.1. Ordre de priorité :\nEn cas de contradiction entre les stipulations des pièces contractuelles du marché, elles prévalent dans l'ordre de priorité suivant :\n- l'acte d'engagement et ses éventuelles annexes financières ;\n- le cahier des clauses administratives particulières (CCAP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le cahier des clauses techniques particulières (CCTP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le présent cahier des clauses administratives générales (CCAG) ;\n- le cahier des clauses techniques générales (CCTG) applicable aux prestations, objet du marché, si celui-ci s'y réfère ;\n- l'offre technique du titulaire ;\n- les actes spéciaux de sous-traitance et leurs éventuels actes modificatifs, postérieurs à la notification du marché ;",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Prestations intellectuelles, art. 9",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043319754#9",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043319754",
+  "texte": "Assurances\n9.1. Le titulaire doit contracter les assurances permettant de garantir sa responsabilité à l'égard de l'acheteur et des tiers, victimes d'accidents ou de dommages causés par l'exécution des prestations\n9.2. Le titulaire doit justifier, dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci, qu'il est titulaire de ces contrats d'assurances, au moyen d'une attestation établissant l'étendue de la responsabilité garantie.\nA tout moment durant l'exécution du marché, le titulaire doit être en mesure de produire cette attestation, sur demande de l'acheteur et dans un délai de quinze jours à compter de la réception de la demande.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 1.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#1.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315663#1.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315663",
   "texte": "1.1. Les stipulations du présent cahier des clauses administratives générales (CCAG) s'appliquent aux marchés qui s'y réfèrent expressément.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 1.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#1.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315663#1.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315663",
   "texte": "1.2. Ces marchés peuvent prévoir de déroger à certaines de ces stipulations.\nCes dérogations doivent figurer dans le cahier des clauses administratives particulières (CCAP), ou dans tout autre document qui en tient lieu, et préciser à quels articles du présent CCAG elles dérogent.\nLe dernier article du CCAP, ou de tout autre document qui en tient lieu, contient la liste récapitulative des articles du présent CCAG auxquels il est dérogé.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 12.3.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#12.3.2",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172845#12.3.2",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172845",
   "texte": "12.3.2. Le titulaire notifie son projet de décompte final, simultanément au maître d'œuvre et au maître d'ouvrage, dans un délai de trente jours à compter de la date de notification de la décision de réception des travaux telle qu'elle est prévue à l'article 41.3 ou, en l'absence d'une telle notification, à la fin de l'un des délais de trente jours fixés aux articles 41.1.3 et 41.3.\nToutefois, s'il est fait application des stipulations de l'article 41.5, la date du procès-verbal constatant l'exécution des travaux visés à cet article est substituée à la date de notification de la décision de réception des travaux comme point de départ des délais ci-dessus.\nS'il est fait application des stipulations de l'article 41.6, la date de notification de la décision de réception des travaux est la date retenue comme point de départ des délais ci-dessus.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 12.4.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#12.4.2",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "12.4.2. Le maître d'ouvrage valide, le cas échéant rectifie, et signe le projet de décompte général. Celui-ci devient alors le décompte général.\nSi des réserves émises à la réception des travaux ne sont pas levées ou si le maître d'ouvrage a connaissance d'un litige ou d'une réclamation susceptible de concerner le titulaire au moment de la signature du décompte général, celui-ci est assorti d'une mention indiquant expressément l'objet des réserves, du litige ou de la réclamation. Cette mention n'est pas nécessairement chiffrée et est sans incidence sur les éléments composant le décompte général. A défaut, lorsque le décompte général sera devenu définitif, le maître d'ouvrage ne pourra réclamer au titulaire les sommes nécessaires à la levée des réserves ni appeler ce dernier à le garantir des condamnations qui pourraient être prononcées à son encontre dans le cadre d'une procédure contentieuse au titre des litiges ou réclamations dont il avait connaissance au moment de l'établissement du décompte.\nLe maître d'ouvrage notifie au titulaire le décompte général à la plus tardive des deux dates ci-après :\n\n- trente jours à compter de la réception par le maître d'œuvre de la demande de paiement finale transmise par le titulaire ;\n- trente jours à compter de la réception par le maître d'ouvrage de la demande de paiement finale transmise par le titulaire.\n\nSi, lors de l'établissement du décompte général, les valeurs finales des indices ou index ne sont pas connues, le maître d'ouvrage mentionne la dernière valeur connue et notifie au titulaire la révision de prix afférente au solde dans les dix jours qui suivent leur publication. La date de cette notification constitue le point de départ du délai de paiement des sommes restant dues après révision définitive des prix.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172845#12.4.2",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172845",
+  "texte": "12.4.2. Le maître d'ouvrage valide, le cas échéant rectifie, et signe le projet de décompte général. Celui-ci devient alors le décompte général.\nSi des réserves émises à la réception des travaux ne sont pas levées ou si le maître d'ouvrage a connaissance d'un litige ou d'une réclamation susceptible de concerner le titulaire au moment de la signature du décompte général, celui-ci est assorti d'une mention indiquant expressément l'objet des réserves, du litige ou de la réclamation. Cette mention n'est pas nécessairement chiffrée et est sans incidence sur les éléments composant le décompte général. A défaut, lorsque le décompte général sera devenu définitif, le maître d'ouvrage ne pourra réclamer au titulaire les sommes nécessaires à la levée des réserves ni appeler ce dernier à le garantir des condamnations qui pourraient être prononcées à son encontre dans le cadre d'une procédure contentieuse au titre des litiges ou réclamations dont il avait connaissance au moment de l'établissement du décompte.\nLe maître d'ouvrage notifie au titulaire le décompte général à la plus tardive des deux dates ci-après :\n- trente jours à compter de la réception par le maître d'œuvre de la demande de paiement finale transmise par le titulaire ;\n- trente jours à compter de la réception par le maître d'ouvrage de la demande de paiement finale transmise par le titulaire.\nSi, lors de l'établissement du décompte général, les valeurs finales des indices ou index ne sont pas connues, le maître d'ouvrage mentionne la dernière valeur connue et notifie au titulaire la révision de prix afférente au solde dans les dix jours qui suivent leur publication. La date de cette notification constitue le point de départ du délai de paiement des sommes restant dues après révision définitive des prix.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 12.4.3",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#12.4.3",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172845#12.4.3",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172845",
   "texte": "12.4.3. Dans un délai de trente jours à compter de la date à laquelle ce décompte général lui a été notifié, le titulaire envoie au maître d'ouvrage, avec copie au maître d'œuvre, ce décompte revêtu de sa signature, avec ou sans réserves, ou fait connaître les motifs pour lesquels il refuse de le signer.\nSi la signature du décompte général est donnée sans réserve par le titulaire, il devient le décompte général et définitif du marché. La date de sa notification au maître d'ouvrage constitue le départ du délai de paiement.\nCe décompte lie définitivement les parties, sauf en ce qui concerne la mention prévue à l'article 12.4.2, les montants des révisions de prix et des intérêts moratoires afférents au solde.\nEn cas de contestation sur le montant des sommes dues, le maître d'ouvrage règle, dans un délai de trente jours à compter de la date de réception de la notification du décompte général assorti des réserves émises par le titulaire ou de la date de réception des motifs pour lesquels le titulaire refuse de signer, les sommes admises dans le décompte final. Après résolution du désaccord, il procède, le cas échéant, au paiement d'un complément, majoré, s'il y a lieu, des intérêts moratoires.\nCe désaccord est réglé dans les conditions mentionnées à l'article 55 du présent CCAG\nSi les réserves sont partielles, le titulaire est lié par son acceptation implicite des éléments du décompte général sur lesquels ses réserves ne portent pas.",
-  "nota": "Texte publié en 2021. Les mots « maître d'ouvrage » du quatrième alinéa viennent de l'arrêté du 30 septembre 2021, article 1, 5°."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 12.4.4",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#12.4.4",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "12.4.4. Si le maître d'ouvrage ne notifie pas au titulaire le décompte général dans les délais stipulés à l'article 12.4.2, le titulaire notifie au maître d'ouvrage, avec copie au maître d'œuvre, un projet de décompte général signé, composé :\n- du projet de décompte final tel que transmis en application de l'article 12.3.1 ;\n\n- du projet d'état du solde hors révision de prix définitive, établi à partir du projet de décompte final et du dernier projet de décompte mensuel, faisant ressortir les éléments définis à l'article 12.2.1 pour les acomptes mensuels ;\n- du projet de récapitulation des acomptes mensuels et du solde hors révision de prix définitive.\n\nDans un délai de dix jours à compter de la réception de ces documents, le maître d'ouvrage notifie le décompte général au titulaire. Le décompte général et définitif est alors établi dans les conditions fixées à l'article 12.4.3.\nSi, dans ce délai de dix jours, le maître d'ouvrage n'a pas notifié au titulaire le décompte général, le projet de décompte général transmis par le titulaire devient le décompte général et définitif. Le délai de paiement du solde, hors révisions de prix définitives, court à compter du lendemain de l'expiration de ce délai.\nCe décompte lie définitivement les parties, sauf en ce qui concerne les montants des révisions de prix et des intérêts moratoires afférents au solde. Le cas échéant, les révisions de prix sont calculées dans les conditions prévues à l'article 12.4.2.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172845#12.4.4",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172845",
+  "texte": "12.4.4. Si le maître d'ouvrage ne notifie pas au titulaire le décompte général dans les délais stipulés à l'article 12.4.2, le titulaire notifie au maître d'ouvrage, avec copie au maître d'œuvre, un projet de décompte général signé, composé :\n- du projet de décompte final tel que transmis en application de l'article 12.3.1 ;\n- du projet d'état du solde hors révision de prix définitive, établi à partir du projet de décompte final et du dernier projet de décompte mensuel, faisant ressortir les éléments définis à l'article 12.2.1 pour les acomptes mensuels ;\n- du projet de récapitulation des acomptes mensuels et du solde hors révision de prix définitive.\nDans un délai de dix jours à compter de la réception de ces documents, le maître d'ouvrage notifie le décompte général au titulaire. Le décompte général et définitif est alors établi dans les conditions fixées à l'article 12.4.3.\nSi, dans ce délai de dix jours, le maître d'ouvrage n'a pas notifié au titulaire le décompte général, le projet de décompte général transmis par le titulaire devient le décompte général et définitif. Le délai de paiement du solde, hors révisions de prix définitives, court à compter du lendemain de l'expiration de ce délai.\nCe décompte lie définitivement les parties, sauf en ce qui concerne les montants des révisions de prix et des intérêts moratoires afférents au solde. Le cas échéant, les révisions de prix sont calculées dans les conditions prévues à l'article 12.4.2.\nLe maître d'ouvrage notifie au titulaire le montant des révisions de prix au plus tard dix jours après la publication de l'index de référence permettant la révision du solde. La date de cette notification constitue le point de départ du délai de paiement de ce montant.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 13.4",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#13.4",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315690#13.4",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "13.4. L'ordre de service mentionné à l'article 13.1 fixe provisoirement les prix nouveaux retenus pour le règlement des travaux supplémentaires ou modificatifs.\nCes prix provisoires, permettant une juste rémunération du titulaire, sont arrêtés par le maître d'œuvre avec l'accord du maître d'ouvrage, après consultation du titulaire. Ils sont obligatoirement assortis d'un sous-détail, s'il s'agit de prix unitaires, ou d'une décomposition, s'il s'agit de prix forfaitaires, cette décomposition ne comprenant aucun prix d'unité nouveau dans le cas d'un prix forfaitaire pour lequel les changements présents ne portent que sur les quantités de natures d'ouvrage ou d'éléments d'ouvrage.\n\nCommentaires : L'expression nature d'ouvrage est entendue au sens défini à l'article 16.1 ci-après. Ces prix sont des prix d'attente qui sont appliqués pour l'établissement des décomptes.\n\n13.5. Pour l'établissement des décomptes concernés, le titulaire est réputé avoir accepté les prix qui ont été fixés par l'ordre de service prévu à l'article 13.1, si, dans le délai de trente jours suivant l'ordre de service qui lui a notifié ces prix, il n'a pas présenté d'observation au maître d'œuvre en indiquant, avec toutes justifications utiles, les prix qu'il propose. En cas de désaccord, le maître d'ouvrage règle provisoirement les sommes qu'il admet.\nLorsque le maître d'ouvrage et le titulaire sont d'accord pour arrêter les prix définitifs, ceux-ci font l'objet d'un avenant, sauf si les prix sont devenus définitifs dans le silence du titulaire en application de l'alinéa précédent.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315690",
+  "texte": "13.4. L'ordre de service mentionné à l'article 13.1 fixe provisoirement les prix nouveaux retenus pour le règlement des travaux supplémentaires ou modificatifs.\nCes prix provisoires, permettant une juste rémunération du titulaire, sont arrêtés par le maître d'œuvre avec l'accord du maître d'ouvrage, après consultation du titulaire. Ils sont obligatoirement assortis d'un sous-détail, s'il s'agit de prix unitaires, ou d'une décomposition, s'il s'agit de prix forfaitaires, cette décomposition ne comprenant aucun prix d'unité nouveau dans le cas d'un prix forfaitaire pour lequel les changements présents ne portent que sur les quantités de natures d'ouvrage ou d'éléments d'ouvrage.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 18.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#18.2",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "18.2. Prolongation des délais d'exécution :\n18.2.1. En dehors des cas prévus aux articles 18.2.2 et 18.2.3, la prolongation du délai d'exécution ne peut résulter que d'un avenant.\n18.2.2. Une prolongation du délai de réalisation de l'ensemble des travaux ou d'une ou plusieurs tranches de travaux ou le report du début des travaux peut être justifié par :\n\n- un changement du montant des travaux ou une modification de l'importance de certaines natures d'ouvrages ;\n- une substitution d'ouvrages différents aux ouvrages initialement prévus ;\n- la survenance de difficultés ou de circonstances imprévues au cours du chantier ;\n- un ajournement de travaux décidé par le maître d'ouvrage ;\n- un retard dans l'exécution d'opérations préliminaires, y compris en ce qui concerne les autorisations administratives liées à l'exécution du marché, qui sont à la charge du maître d'ouvrage, ou de travaux préalables qui font l'objet d'un autre marché.\n\nL'importance de la prolongation ou du report est décidée par le maître d'ouvrage, sur proposition du maître d'œuvre, après consultation du titulaire. Un ordre de service notifie au titulaire la durée de la prolongation.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000046887618#18.2",
+  "depuis": "2023-01-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000046887618",
+  "texte": "18.2. Prolongation des délais d'exécution :\n18.2.1. En dehors des cas prévus aux articles 18.2.2 et 18.2.3, la prolongation du délai d'exécution ne peut résulter que d'un avenant.\n18.2.2. Une prolongation du délai de réalisation de l'ensemble des travaux ou d'une ou plusieurs tranches de travaux ou le report du début des travaux peut être justifié par :\n- un changement du montant des travaux ou une modification de l'importance de certaines natures d'ouvrages ;\n- une substitution d'ouvrages différents aux ouvrages initialement prévus ;\n- la survenance de difficultés ou de circonstances imprévues au cours du chantier ;\n- un ajournement de travaux décidé par le maître d'ouvrage ;\n- un retard dans l'exécution d'opérations préliminaires, y compris en ce qui concerne les autorisations administratives liées à l'exécution du marché, qui sont à la charge du maître d'ouvrage, ou de travaux préalables qui font l'objet d'un autre marché.\nL'importance de la prolongation ou du report est décidée par le maître d'ouvrage, sur proposition du maître d'œuvre, après consultation du titulaire. Un ordre de service notifie au titulaire la durée de la prolongation.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 19.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#19.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315697#19.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "19.2. Pénalités de retard et retenues\n19.2.1. Le titulaire est exonéré des pénalités dont le montant total ne dépasse pas 1 000 euros pour l'ensemble du marché.\n19.2.2 Le montant total des pénalités de retard appliquées au titulaire ne peut excéder 10 % du montant total hors taxes du marché, de la tranche considérée ou du bon de commande.\nLe montant hors taxes de l'ensemble du marché, de la tranche considérée ou du bon de commande est celui qui résulte des prévisions du marché ou de l'accord cadre, c'est-à-dire du marché ou de l'accord cadre initial éventuellement modifié. Il est évalué à partir des prix initiaux du marché ou de l'accord cadre hors taxes définis à l'article 12.1.1.\n19.2.3 En cas de retard imputable au titulaire dans l'exécution des travaux, qu'il s'agisse de l'ensemble du marché, d'une tranche ou d'un bon de commande pour lequel un délai d'exécution partiel ou une date limite a été fixé, il est appliqué une pénalité journalière de 1/3 000 du montant hors taxes de l'ensemble du marché, de la tranche considérée ou du bon de commande.\n19.2.4. Lorsque le maître d'ouvrage envisage d'appliquer les pénalités de retard, constatées par le maître d'œuvre, il invite, par écrit, le titulaire à présenter ses observations dans un délai qui ne peut être inférieur à quinze jours. Le maître d'ouvrage précise le montant des pénalités susceptibles d'être appliquées, le ou les retards concernés ainsi que le délai imparti au titulaire pour présenter ses observations. A défaut de réponse du titulaire, le maître d'ouvrage applique les pénalités de retard.\nSi le maître d'ouvrage considère que les observations formulées par le titulaire en application du premier alinéa ne permettent pas de démontrer que le retard n'est pas imputable à celui-ci, les pénalités pour retard s'appliquent et sont calculées à compter du lendemain du jour où le délai contractuel d'exécution des prestations est expiré.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315697",
+  "texte": "19.2. Pénalités de retard et retenues\n19.2.1. Le titulaire est exonéré des pénalités dont le montant total ne dépasse pas 1 000 euros pour l'ensemble du marché.\n19.2.2 Le montant total des pénalités de retard appliquées au titulaire ne peut excéder 10 % du montant total hors taxes du marché, de la tranche considérée ou du bon de commande.\nLe montant hors taxes de l'ensemble du marché, de la tranche considérée ou du bon de commande est celui qui résulte des prévisions du marché ou de l'accord cadre, c'est-à-dire du marché ou de l'accord cadre initial éventuellement modifié. Il est évalué à partir des prix initiaux du marché ou de l'accord cadre hors taxes définis à l'article 12.1.1.\n19.2.3 En cas de retard imputable au titulaire dans l'exécution des travaux, qu'il s'agisse de l'ensemble du marché, d'une tranche ou d'un bon de commande pour lequel un délai d'exécution partiel ou une date limite a été fixé, il est appliqué une pénalité journalière de 1/3 000 du montant hors taxes de l'ensemble du marché, de la tranche considérée ou du bon de commande.\n19.2.4. Lorsque le maître d'ouvrage envisage d'appliquer les pénalités de retard, constatées par le maître d'œuvre, il invite, par écrit, le titulaire à présenter ses observations dans un délai qui ne peut être inférieur à quinze jours. Le maître d'ouvrage précise le montant des pénalités susceptibles d'être appliquées, le ou les retards concernés ainsi que le délai imparti au titulaire pour présenter ses observations. A défaut de réponse du titulaire, le maître d'ouvrage applique les pénalités de retard.\nSi le maître d'ouvrage considère que les observations formulées par le titulaire en application du premier alinéa ne permettent pas de démontrer que le retard n'est pas imputable à celui-ci, les pénalités pour retard s'appliquent et sont calculées à compter du lendemain du jour où le délai contractuel d'exécution des prestations est expiré.\n19.2.5. Les stipulations du présent article sont applicables aux pénalités éventuellement prévues par les documents particuliers du marché pour le cas de retard dans la réalisation de certains ouvrages, parties d'ouvrages ou ensembles de prestations faisant l'objet de délais partiels ou particuliers ou de dates limites fixés dans le marché.\nEn cas de retard sur un délai partiel prévu au marché, si le délai global est respecté, le maître d'ouvrage rembourse au titulaire les pénalités provisoires appliquées, à la condition que le retard partiel n'ait pas eu d'impact sur les autres travaux de l'ouvrage.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 28.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#28.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315636#28.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315636",
   "texte": "28.1. Période de préparation :\nLa période de préparation est la période durant laquelle, avant l'exécution des travaux, certaines dispositions préparatoires doivent être prises et certains documents nécessaires à la réalisation des ouvrages doivent être établis. Cette période est incluse dans le délai d'exécution du marché. Elle est, sauf stipulation contraire dans les documents particuliers du marché, fixée à une durée de deux mois.\nLes documents particuliers du marché précisent les tâches à réaliser par le titulaire pendant la période de préparation.\nLe démarrage des travaux mentionné dans l'ordre de service prévu à l'alinéa 2 de l'article 18.1.1 ne peut intervenir que lorsque les tâches préparatoires sont achevées.\nLa durée de la période de préparation peut être prolongée par ordre de service, sauf si la raison du retard éventuel est imputable au titulaire ; l'ordre de service prolonge le délai d'exécution du marché de la même durée.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 3.1.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#3.1.1",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000044172852#3.1.1",
+  "depuis": "2021-10-08",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044172852",
   "texte": "3.1.1. La notification des décisions, observations, ou informations qui font courir un délai est faite par tout moyen matériel ou dématérialisé permettant de déterminer de façon certaine la date et, le cas échéant, l'heure de sa réception.\nCette notification peut être faite par le biais du profil d'acheteur ou à l'adresse postale ou électronique des parties mentionnée dans les documents particuliers du marché ou, à défaut, à leur siège social, sauf si ces documents leur font obligation de domicile en un autre lieu.\nEn cas de groupement, la notification se fait au mandataire pour l'ensemble du groupement.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 4.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#4.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315667#4.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "4.1. Ordre de priorité :\nEn cas de contradiction entre les stipulations des pièces contractuelles du marché, elles prévalent dans l'ordre de priorité suivant :\n\n- l'acte d'engagement (AE) et ses éventuelles annexes financières ;\n- le cahier des clauses administratives particulières (CCAP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le programme ou le calendrier détaillé d'exécution des travaux établi conformément aux stipulations de l'article 28.2 et comportant les dates de début et de fin des travaux ;\n- le cahier des clauses techniques particulières (CCTP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le présent cahier des clauses administratives générales (CCAG) ;\n- le cahier des clauses techniques générales (CCTG) applicable aux prestations, objet du marché, si celui-ci s'y réfère ;\n- l'offre technique du titulaire;\n- les actes spéciaux de sous-traitance et leurs éventuels actes modificatifs, postérieurs à la notification du marché ;\n- les éléments de décomposition de l'offre financière du titulaire;\n- le cas échéant, si l'opération fait l'objet d'une démarche BIM, le cahier des charges BIM du maître d'ouvrage ;\n- le cas échéant, si l'opération fait l'objet d'une démarche BIM, la convention BIM et ses évolutions successives.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315667",
+  "texte": "4.1. Ordre de priorité :\nEn cas de contradiction entre les stipulations des pièces contractuelles du marché, elles prévalent dans l'ordre de priorité suivant :\n- l'acte d'engagement (AE) et ses éventuelles annexes financières ;\n- le cahier des clauses administratives particulières (CCAP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le programme ou le calendrier détaillé d'exécution des travaux établi conformément aux stipulations de l'article 28.2 et comportant les dates de début et de fin des travaux ;\n- le cahier des clauses techniques particulières (CCTP) ou tout autre document qui en tient lieu et ses éventuelles annexes ;\n- le présent cahier des clauses administratives générales (CCAG) ;\n- le cahier des clauses techniques générales (CCTG) applicable aux prestations, objet du marché, si celui-ci s'y réfère ;\n- l'offre technique du titulaire;\n- les actes spéciaux de sous-traitance et leurs éventuels actes modificatifs, postérieurs à la notification du marché ;\n- les éléments de décomposition de l'offre financière du titulaire;\n- le cas échéant, si l'opération fait l'objet d'une démarche BIM, le cahier des charges BIM du maître d'ouvrage ;\n- le cas échéant, si l'opération fait l'objet d'une démarche BIM, la convention BIM et ses évolutions successives.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 41.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#41.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "41.1. Le titulaire avise, à la fois, le maître d'ouvrage et le maître d'œuvre, par écrit, de la date à laquelle il estime que les travaux ont été achevés ou le seront.\nLe maître d'œuvre procède, le titulaire ayant été convoqué, aux opérations préalables à la réception des ouvrages dans un délai qui est de vingt jours à compter de la date de réception de l'avis mentionné ci-dessus ou de la date indiquée dans cet avis pour l'achèvement des travaux, si cette dernière date est postérieure.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
+  "texte": "41.1. Le titulaire avise, à la fois, le maître d'ouvrage et le maître d'œuvre, par écrit, de la date à laquelle il estime que les travaux ont été achevés ou le seront.\nLe maître d'œuvre procède, le titulaire ayant été convoqué, aux opérations préalables à la réception des ouvrages dans un délai qui est de vingt jours à compter de la date de réception de l'avis mentionné ci-dessus ou de la date indiquée dans cet avis pour l'achèvement des travaux, si cette dernière date est postérieure.\n41.1.1. Le maître d'ouvrage, avisé par le maître d'œuvre de la date de ces opérations, peut y assister ou s'y faire représenter. Le procès-verbal prévu à l'article 41.2 mentionne soit la présence du maître d'ouvrage, soit, en son absence, le fait que le maître d'œuvre l'avait avisé.\nEn cas d'absence du titulaire à ces opérations, il en est fait mention au procès-verbal qui lui est notifié.\n41.1.2. Dans le cas où le maître d'œuvre n'a pas arrêté la date de ces opérations dans le délai fixé, le titulaire notifie cette information au maître d'ouvrage. Celui-ci fixe la date des opérations préalables à la réception, au plus tard, dans les trente jours qui suivent la réception de cette information, et la notifie au titulaire et au maître d'œuvre. Il les informe également qu'il sera présent ou représenté à la date des constatations et assisté, s'il le juge utile, d'un expert, afin que puissent être mises en application les stipulations particulières suivantes :\n- si le maître d'œuvre dûment convoqué n'est pas présent ou représenté à la date fixée, cette absence est constatée et les opérations préalables à la réception sont effectuées par le maître d'ouvrage et son assistant éventuel ;\n- il en est de même si le maître d'œuvre présent ou représenté refuse de procéder à ces opérations.\n41.1.3. A défaut de la fixation de cette date par le maître d'ouvrage, la réception des travaux est réputée acquise à l'expiration du délai de trente jours mentionné à l'article 41.1.2.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 41.1.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#41.1.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.1.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "41.1.2. Dans le cas où le maître d'œuvre n'a pas arrêté la date de ces opérations dans le délai fixé, le titulaire notifie cette information au maître d'ouvrage. Celui-ci fixe la date des opérations préalables à la réception, au plus tard, dans les trente jours qui suivent la réception de cette information, et la notifie au titulaire et au maître d'œuvre. Il les informe également qu'il sera présent ou représenté à la date des constatations et assisté, s'il le juge utile, d'un expert, afin que puissent être mises en application les stipulations particulières suivantes :\n\n- si le maître d'œuvre dûment convoqué n'est pas présent ou représenté à la date fixée, cette absence est constatée et les opérations préalables à la réception sont effectuées par le maître d'ouvrage et son assistant éventuel ;\n- il en est de même si le maître d'œuvre présent ou représenté refuse de procéder à ces opérations.\n\n41.1.3. A défaut de la fixation de cette date par le maître d'ouvrage, la réception des travaux est réputée acquise à l'expiration du délai de trente jours mentionné à l'article 41.1.2.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
+  "texte": "41.1.2. Dans le cas où le maître d'œuvre n'a pas arrêté la date de ces opérations dans le délai fixé, le titulaire notifie cette information au maître d'ouvrage. Celui-ci fixe la date des opérations préalables à la réception, au plus tard, dans les trente jours qui suivent la réception de cette information, et la notifie au titulaire et au maître d'œuvre. Il les informe également qu'il sera présent ou représenté à la date des constatations et assisté, s'il le juge utile, d'un expert, afin que puissent être mises en application les stipulations particulières suivantes :\n- si le maître d'œuvre dûment convoqué n'est pas présent ou représenté à la date fixée, cette absence est constatée et les opérations préalables à la réception sont effectuées par le maître d'ouvrage et son assistant éventuel ;\n- il en est de même si le maître d'œuvre présent ou représenté refuse de procéder à ces opérations.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Travaux, art. 41.1.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.1.3",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
+  "texte": "41.1.3. A défaut de la fixation de cette date par le maître d'ouvrage, la réception des travaux est réputée acquise à l'expiration du délai de trente jours mentionné à l'article 41.1.2.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 41.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#41.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "41.2. Les opérations préalables à la décision de réception comportent, en tant que de besoin:\n\n- la reconnaissance des ouvrages exécutés ;\n- les épreuves éventuellement prévues par le marché ;\n- la constatation éventuelle de l'inexécution des prestations prévues au marché ;\n- la vérification de la conformité des conditions de pose des équipements aux spécifications des fournisseurs conditionnant leur garantie ;\n- la constatation éventuelle d'imperfections ou malfaçons ;\n- la constatation du repliement des installations de chantier et de la remise en état des terrains et des lieux ;\n- les constatations relatives à l'achèvement des travaux.\n\nCes opérations font l'objet d'un procès-verbal dressé sur-le-champ par le maître d'œuvre et signé par lui et par le titulaire. Si le titulaire refuse de signer le procès-verbal, il en est fait mention. Un exemplaire est remis au titulaire.\nDans le délai de cinq jours suivant la date du procès-verbal, le maître d'œuvre fait connaître au titulaire s'il a ou non proposé au maître d'ouvrage de prononcer la réception des ouvrages et, dans l'affirmative, la date d'achèvement des travaux qu'il a proposé de retenir, ainsi que les réserves dont il a éventuellement proposé d'assortir la réception.\nDans le cas où le maître d'œuvre ne respecte pas le délai de cinq jours mentionné à l'alinéa précédent, le titulaire peut transmettre un exemplaire du procès-verbal au maître d'ouvrage, afin de lui permettre de prononcer la réception des travaux, le cas échéant.\nEn cas d'application de l'article 41.1.2, le procès-verbal est établi et signé par le maître d'ouvrage qui le notifie au maître d'œuvre. Un exemplaire est remis au titulaire.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
+  "texte": "41.2. Les opérations préalables à la décision de réception comportent, en tant que de besoin:\n- la reconnaissance des ouvrages exécutés ;\n- les épreuves éventuellement prévues par le marché ;\n- la constatation éventuelle de l'inexécution des prestations prévues au marché ;\n- la vérification de la conformité des conditions de pose des équipements aux spécifications des fournisseurs conditionnant leur garantie ;\n- la constatation éventuelle d'imperfections ou malfaçons ;\n- la constatation du repliement des installations de chantier et de la remise en état des terrains et des lieux ;\n- les constatations relatives à l'achèvement des travaux.\nCes opérations font l'objet d'un procès-verbal dressé sur-le-champ par le maître d'œuvre et signé par lui et par le titulaire. Si le titulaire refuse de signer le procès-verbal, il en est fait mention. Un exemplaire est remis au titulaire.\nDans le délai de cinq jours suivant la date du procès-verbal, le maître d'œuvre fait connaître au titulaire s'il a ou non proposé au maître d'ouvrage de prononcer la réception des ouvrages et, dans l'affirmative, la date d'achèvement des travaux qu'il a proposé de retenir, ainsi que les réserves dont il a éventuellement proposé d'assortir la réception.\nDans le cas où le maître d'œuvre ne respecte pas le délai de cinq jours mentionné à l'alinéa précédent, le titulaire peut transmettre un exemplaire du procès-verbal au maître d'ouvrage, afin de lui permettre de prononcer la réception des travaux, le cas échéant.\nEn cas d'application de l'article 41.1.2, le procès-verbal est établi et signé par le maître d'ouvrage qui le notifie au maître d'œuvre. Un exemplaire est remis au titulaire.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 41.3",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#41.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.3",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
   "texte": "41.3. Au vu du procès-verbal des opérations préalables à la réception et des propositions du maître d'œuvre, le maître d'ouvrage décide si la réception est ou non prononcée ou si elle est prononcée avec réserves. S'il prononce la réception, il fixe la date qu'il retient pour l'achèvement des travaux. La décision ainsi prise est notifiée au titulaire dans les trente jours suivant la date du procès-verbal.\nLa réception prend effet à la date fixée pour l'achèvement des travaux.\nSauf le cas prévu à l'article 41.1.3, à défaut de décision du maître d'ouvrage notifiée dans le délai précisé ci-dessus, les propositions du maître d'œuvre s'imposent au maître d'ouvrage et au titulaire.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 41.6",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#41.6",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.6",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "41.6. Lorsque la réception est assortie de réserves, le titulaire doit remédier aux imperfections et malfaçons correspondantes dans le délai fixé par le maître d'ouvrage dans la décision de réception ou, en l'absence d'un tel délai, trois mois avant l'expiration du délai de garantie défini à l'article 44.1.\nAu cas où ces travaux ne seraient pas faits dans le délai prescrit, le maître d'ouvrage peut les faire exécuter aux frais et risques du titulaire, après mise en demeure restée sans effet.\n41.7. Si certains ouvrages ou certaines parties d'ouvrages ne sont pas entièrement conformes aux spécifications du marché, sans que les imperfections constatées soient de nature à porter atteinte à la sécurité, au comportement ou à l'utilisation des ouvrages, le maître d'ouvrage peut, eu égard à la faible importance des imperfections et aux difficultés que présenterait la mise en conformité, renoncer à ordonner la réfection des ouvrages estimés défectueux et proposer au titulaire une réfaction sur les prix.\nSi le titulaire accepte la réfaction, les imperfections qui l'ont motivée se trouvent couvertes de ce fait et la réception est prononcée sans réserve.\nDans le cas contraire, le titulaire demeure tenu de réparer ces imperfections, la réception étant prononcée sous réserve de leur réparation.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
+  "texte": "41.6. Lorsque la réception est assortie de réserves, le titulaire doit remédier aux imperfections et malfaçons correspondantes dans le délai fixé par le maître d'ouvrage dans la décision de réception ou, en l'absence d'un tel délai, trois mois avant l'expiration du délai de garantie défini à l'article 44.1.\nAu cas où ces travaux ne seraient pas faits dans le délai prescrit, le maître d'ouvrage peut les faire exécuter aux frais et risques du titulaire, après mise en demeure restée sans effet.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 41.8",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#41.8",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315671#41.8",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315671",
   "texte": "41.8. Toute prise de possession des ouvrages par le maître d'ouvrage doit être précédée de leur réception.\nToutefois, s'il y a urgence, la prise de possession peut intervenir antérieurement à la réception, sous réserve de l'établissement préalable d'un état des lieux contradictoire.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 44.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#44.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315702#44.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "44.1. Délai de garantie :\nLe délai de garantie est, sauf prolongation décidée conformément à l'article 44.2, d'un an à compter de la date d'effet de la réception.\nPendant le délai de garantie, outre les obligations qui peuvent résulter pour lui de l'application de l'article 41.4, le titulaire est tenu à une obligation appelée obligation de parfait achèvement, au titre de laquelle il doit :\na) Exécuter les travaux ou prestations éventuels de finition ou de reprise prévus aux articles 41.5 et 41.6 ;\nb) Remédier à tous les désordres signalés par le maître d'ouvrage ou le maître d'œuvre, de telle sorte que l'ouvrage soit conforme à l'état où il était lors de la réception ou après correction des imperfections constatées lors de celle-ci ;\nc) Procéder, le cas échéant, aux travaux confortatifs ou modificatifs, dont la nécessité serait apparue à l'issue des épreuves effectuées conformément aux stipulations prévues par les documents particuliers du marché ;\nLes dépenses correspondant aux travaux complémentaires prescrits par le maître d'ouvrage ou le maître d'œuvre ayant pour objet de remédier aux déficiences énoncées aux b et c ci-dessus ne sont à la charge du titulaire que si la cause de ces déficiences lui est imputable.\nL'obligation de parfait achèvement ne s'étend pas aux travaux nécessaires pour remédier aux effets de l'usage ou de l'usure normale.\nA l'expiration du délai de garantie, le titulaire est dégagé de ses obligations contractuelles, à l'exception des garanties particulières éventuellement prévues par les documents particuliers du marché.\nLes sûretés éventuellement constituées sont libérées dans les conditions réglementaires.\nSi le maître d'ouvrage fait obstacle à la libération des sûretés, il en informe, en même temps, le titulaire par tout moyen permettant de donner une date certaine.\n44.2. Prolongation du délai de garantie :\nSi, à l'expiration du délai de garantie, le titulaire n'a pas procédé à l'exécution des travaux et prestations énoncés à l'article 44.1 ainsi qu'à l'exécution de ceux qui sont exigés, le cas échéant, en application de l'article 39, le délai de garantie peut être prolongé par décision du maître d'ouvrage jusqu'à l'exécution complète des travaux et prestations, que celle-ci soit assurée par le titulaire ou qu'elle le soit d'office conformément aux stipulations de l'article 41.6.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315702",
+  "texte": "44.1. Délai de garantie :\nLe délai de garantie est, sauf prolongation décidée conformément à l'article 44.2, d'un an à compter de la date d'effet de la réception.\nPendant le délai de garantie, outre les obligations qui peuvent résulter pour lui de l'application de l'article 41.4, le titulaire est tenu à une obligation appelée obligation de parfait achèvement, au titre de laquelle il doit :\na) Exécuter les travaux ou prestations éventuels de finition ou de reprise prévus aux articles 41.5 et 41.6 ;\nb) Remédier à tous les désordres signalés par le maître d'ouvrage ou le maître d'œuvre, de telle sorte que l'ouvrage soit conforme à l'état où il était lors de la réception ou après correction des imperfections constatées lors de celle-ci ;\nc) Procéder, le cas échéant, aux travaux confortatifs ou modificatifs, dont la nécessité serait apparue à l'issue des épreuves effectuées conformément aux stipulations prévues par les documents particuliers du marché ;\nLes dépenses correspondant aux travaux complémentaires prescrits par le maître d'ouvrage ou le maître d'œuvre ayant pour objet de remédier aux déficiences énoncées aux b et c ci-dessus ne sont à la charge du titulaire que si la cause de ces déficiences lui est imputable.\nL'obligation de parfait achèvement ne s'étend pas aux travaux nécessaires pour remédier aux effets de l'usage ou de l'usure normale.\nA l'expiration du délai de garantie, le titulaire est dégagé de ses obligations contractuelles, à l'exception des garanties particulières éventuellement prévues par les documents particuliers du marché.\nLes sûretés éventuellement constituées sont libérées dans les conditions réglementaires.\nSi le maître d'ouvrage fait obstacle à la libération des sûretés, il en informe, en même temps, le titulaire par tout moyen permettant de donner une date certaine.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 44.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#44.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315702#44.2",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315702",
   "texte": "44.2. Prolongation du délai de garantie :\nSi, à l'expiration du délai de garantie, le titulaire n'a pas procédé à l'exécution des travaux et prestations énoncés à l'article 44.1 ainsi qu'à l'exécution de ceux qui sont exigés, le cas échéant, en application de l'article 39, le délai de garantie peut être prolongé par décision du maître d'ouvrage jusqu'à l'exécution complète des travaux et prestations, que celle-ci soit assurée par le titulaire ou qu'elle le soit d'office conformément aux stipulations de l'article 41.6.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 50.1.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#50.1.2",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000046887620#50.1.2",
+  "depuis": "2023-01-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000046887620",
   "texte": "50.1.2. Sauvegarde, redressement judiciaire ou liquidation judiciaire :\nEn cas de sauvegarde ou de redressement judiciaire, le marché est résilié, si après mise en demeure de l'administrateur judiciaire, dans les conditions prévues à l'article L. 622-13 du code de commerce, ce dernier indique ne pas reprendre les obligations du titulaire.\nEn cas de liquidation judiciaire du titulaire, le marché est résilié si, après mise en demeure du liquidateur, dans les conditions prévues à l'article L. 641-11-1 du code de commerce, ce dernier indique ne pas reprendre les obligations du titulaire.\nLa résiliation, si elle est prononcée, prend effet à la date de l'événement. Elle n'ouvre droit, pour le titulaire, à aucune indemnité.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 50.3.2",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#50.3.2",
-  "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000046887620#50.3.2",
+  "depuis": "2023-01-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000046887620",
   "texte": "50.3.2. Sauf dans les cas prévus aux g, i, k et l de l'article 50.3.1, une mise en demeure, assortie d'un délai d'exécution, doit avoir été préalablement notifiée au titulaire et être restée sans effet.\nDans le cadre de la mise en demeure, le maître d'ouvrage informe le titulaire de la sanction envisagée et l'invite à présenter ses observations",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 52.1",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#52.1",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315719#52.1",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "52.1. A l'exception des cas prévus aux articles 13.6, 14.2.2, 14.4 et 50.2.1, lorsque le titulaire ne se conforme pas aux stipulations du marché ou aux ordres de service, le maître d'ouvrage le met en demeure d'y satisfaire, dans un délai déterminé, par une décision qui lui est notifiée par écrit.\nCe délai, sauf pour les marchés intéressant la défense ou en cas d'urgence, n'est pas inférieur à quinze jours à compter de la date de notification de la mise en demeure.\n52.2. Si le titulaire n'a pas déféré à la mise en demeure, la poursuite des travaux par un tiers peut être ordonnée, aux frais et risques du titulaire, ou la résiliation du marché peut être décidée. La décision de poursuite des travaux par un tiers, en lieu et place du titulaire, est notifiée au titulaire par le maître d'ouvrage.",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315719",
+  "texte": "52.1. A l'exception des cas prévus aux articles 13.6, 14.2.2, 14.4 et 50.2.1, lorsque le titulaire ne se conforme pas aux stipulations du marché ou aux ordres de service, le maître d'ouvrage le met en demeure d'y satisfaire, dans un délai déterminé, par une décision qui lui est notifiée par écrit.\nCe délai, sauf pour les marchés intéressant la défense ou en cas d'urgence, n'est pas inférieur à quinze jours à compter de la date de notification de la mise en demeure.",
+  "nota": ""
+ },
+ {
+  "ref": "CCAG-Travaux, art. 52.2",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315719#52.2",
+  "depuis": "2021-04-01",
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315719",
+  "texte": "52.2. Si le titulaire n'a pas déféré à la mise en demeure, la poursuite des travaux par un tiers peut être ordonnée, aux frais et risques du titulaire, ou la résiliation du marché peut être décidée. La décision de poursuite des travaux par un tiers, en lieu et place du titulaire, est notifiée au titulaire par le maître d'ouvrage.",
+  "nota": ""
  },
  {
   "ref": "CCAG-Travaux, art. 8.1.3",
-  "code": "Cahiers des clauses administratives générales (arrêtés du 30 mars 2021)",
-  "id": "JORFTEXT000043310421#8.1.3",
+  "code": "Cahiers des clauses administratives générales, version à jour",
+  "id": "LEGIARTI000043315678#8.1.3",
   "depuis": "2021-04-01",
-  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043310421",
-  "texte": "8.1.3. Attestations d'assurance :\nLe titulaire doit justifier dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci qu'il est titulaire de ces contrats d'assurances au moyen d'une attestation établissant l'étendue de la responsabilité garantie. Celle-ci précise la nature des risques couverts et les montants de garantie.\nA tout moment durant l'exécution du marché, le titulaire doit être en mesure de produire cette attestation, sur demande du maître d'ouvrage et dans un délai de quinze jours à compter de la réception de la demande.\nEn cas d'assurance de responsabilité décennale obligatoire au titre de la garantie décennale, le titulaire doit justifier qu'il satisfait à cette obligation, dans les conditions prévues par les articles L. 241-1 et L. 243-2 du code des assurances, par la remise d'une attestation conforme aux dispositions des articles A.243-2 et suivants du code des assurances. L'attestation doit être valable à la date de l'ouverture du chantier sur lequel le titulaire intervient et pour les activités objets de son marché.\n\nCommentaires : Le délai de quinze jours peut être réduit ou prolongé. En outre, l'absence de production des attestations d'assurance pertinentes n'exempte pas le titulaire de sa responsabilité et peut justifier la résiliation pour faute du marché en application de l'article 50.3.1 (f).",
-  "nota": "Texte publié en 2021. Les arrêtés du 21 avril 2021, du 30 septembre 2021 et du 29 décembre 2022 ne modifient pas cet article."
+  "lien": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043315678",
+  "texte": "8.1.3. Attestations d'assurance :\nLe titulaire doit justifier dans un délai de quinze jours à compter de la notification du marché et avant tout début d'exécution de celui-ci qu'il est titulaire de ces contrats d'assurances au moyen d'une attestation établissant l'étendue de la responsabilité garantie. Celle-ci précise la nature des risques couverts et les montants de garantie.\nA tout moment durant l'exécution du marché, le titulaire doit être en mesure de produire cette attestation, sur demande du maître d'ouvrage et dans un délai de quinze jours à compter de la réception de la demande.\nEn cas d'assurance de responsabilité décennale obligatoire au titre de la garantie décennale, le titulaire doit justifier qu'il satisfait à cette obligation, dans les conditions prévues par les articles L. 241-1 et L. 243-2 du code des assurances, par la remise d'une attestation conforme aux dispositions des articles A.243-2 et suivants du code des assurances. L'attestation doit être valable à la date de l'ouverture du chantier sur lequel le titulaire intervient et pour les activités objets de son marché.",
+  "nota": ""
  },
  {
   "ref": "1792",
@@ -1558,6 +1729,24 @@
   "depuis": "2009-02-15",
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019984150/2009-02-15",
   "texte": "Le débiteur exerce, après avis conforme du mandataire judiciaire, la faculté ouverte à l'administrateur de poursuivre des contrats en cours et de demander la résiliation du bail en application des articles L. 622-13 et L. 622-14. En cas de désaccord, le juge-commissaire est saisi par tout intéressé.",
+  "nota": ""
+ },
+ {
+  "ref": "L. 631-14",
+  "code": "Code de commerce",
+  "id": "LEGIARTI000044052869",
+  "depuis": "2021-10-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052869/2021-10-01",
+  "texte": "Les articles L. 622-3 à L. 622-9, à l'exception de l'article L. 622-6-1, et L. 622-13 à L. 622-33 sont applicables à la procédure de redressement judiciaire, sous réserve des dispositions qui suivent.\nIl est réalisé une prisée des actifs du débiteur concomitamment à l'inventaire prévu à l'article L. 622-6.\nLorsque l'administrateur a une mission de représentation, il exerce les prérogatives conférées au débiteur par le II de l'article L. 622-7 et par le troisième alinéa de l'article L. 622-8. En cas de mission d'assistance, il les exerce concurremment avec le débiteur.\nLorsqu'est exercée la faculté prévue par le II de l'article L. 622-13 et que la prestation porte sur le paiement d'une somme d'argent, celui-ci doit se faire au comptant, sauf pour l'administrateur à obtenir l'acceptation de délais de paiement par le cocontractant du débiteur. Au vu des documents prévisionnels dont il dispose, l'administrateur s'assure, au moment où il demande l'exécution, qu'il disposera des fonds nécessaires à cet effet.\nLorsque la procédure de redressement judiciaire a été ouverte en application du troisième alinéa de l'article L. 626-27 et que le débiteur a transféré des biens ou droits dans un patrimoine fiduciaire avant l'ouverture de la procédure de sauvegarde ayant donné lieu au plan résolu, la convention en exécution de laquelle celui-ci conserve l'usage ou la jouissance de ces biens ou droits n'est pas soumise aux dispositions de l'article L. 622-13 et les dispositions de l'article L. 622-23-1 ne sont pas applicables.\nPour l'application de l'article L. 622-23, l'administrateur doit également être mis en cause lorsqu'il a une mission de représentation.",
+  "nota": "Conformément au I de l'article 73 de l'ordonnance n° 2021-1193 du 15 septembre 2021, ces dispositions entrent en vigueur le 1er octobre 2021. Elles ne sont pas applicables aux procédures en cours au jour de l'entrée en vigueur de ladite ordonnance."
+ },
+ {
+  "ref": "L. 631-21",
+  "code": "Code de commerce",
+  "id": "LEGIARTI000006238342",
+  "depuis": "2006-01-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006238342/2006-01-01",
+  "texte": "Les dispositions du chapitre VII du titre II sont applicables au plan de redressement.\nPendant la période d'observation, l'activité est poursuivie par le débiteur qui exerce les prérogatives dévolues à l'administrateur par l'article L. 631-17 et procède aux notifications prévues au second alinéa du II de l'article L. 631-19.\nLe mandataire judiciaire exerce les fonctions dévolues à l'administrateur par les deuxième et troisième alinéas de l'article L. 631-10.",
   "nota": ""
  },
  {
@@ -1640,6 +1829,15 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032308765/2016-04-01",
   "texte": "La juridiction peut être saisie au plus tard le trente et unième jour suivant la publication au Journal officiel de l'Union européenne d'un avis d'attribution du contrat, établi conformément au modèle fixé par le règlement de la Commission européenne établissant les formulaires standard pour la publication d'avis en matière de marchés publics et de contrats de concession, ou, pour les marchés fondés sur un accord-cadre ou un système d'acquisition dynamique, suivant la notification de la conclusion du contrat. Le délai ne court que si cette notification mentionne le nom du titulaire et les motifs ayant conduit au choix de son offre.\nEn l'absence de la publication d'avis ou de la notification mentionnées à l'alinéa qui précède, la juridiction peut être saisie jusqu'à l'expiration d'un délai de six mois à compter du lendemain du jour de la conclusion du contrat.",
   "nota": ""
+ },
+ {
+  "ref": "R. 811-2",
+  "code": "Code de justice administrative",
+  "id": "LEGIARTI000026829556",
+  "depuis": "2013-12-31",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026829556/2013-12-31",
+  "texte": "Sauf disposition contraire, le délai d'appel est de deux mois. Il court contre toute partie à l'instance à compter du jour où la notification a été faite à cette partie dans les conditions prévues aux articles R. 751-3 à R. 751-4-1.\nSi le jugement a été signifié par huissier de justice, le délai court à dater de cette signification à la fois contre la partie qui l'a faite et contre celle qui l'a reçue.",
+  "nota": "Décret n° 2012-1437 du 21 décembre 2012 article 6 : Le présent décret entrera en vigueur aux dates fixées, selon les juridictions, par arrêté du garde des sceaux, ministre de la justice, et, au plus tard, le 31 décembre 2013 pour les juridictions de métropole et le 31 décembre 2015 pour les juridictions d'outre-mer, y compris le tribunal administratif de Mata-Utu.\nDans les limites du champ défini par les arrêtés pris pour son application en vigueur à la date de publication du présent décret, l'expérimentation prévue par le décret du 10 mars 2005 susvisé est prorogée jusqu'à la date à laquelle les dispositions du présent décret seront applicables aux juridictions concernées.\nL'arrêté du 12 mars 2013, article 1er, a fixé au 2 avril 2013 la date prévue par les dispositions de l'article 6 du décret n° 2012-1437 pour le Conseil d'Etat.\nL'arrêté du 14 octobre 2015, article 1er, a fixé au 8 décembre 2015 pour les tribunaux administratifs de la Martinique, de la Guadeloupe et de la Guyane la date prévue par les dispositions de l'article 6 du décret n° 2012-1437 pour le Conseil d'Etat."
  },
  {
   "ref": "R. 123-21",
@@ -1912,6 +2110,15 @@
   "nota": ""
  },
  {
+  "ref": "L. 4412-2",
+  "code": "Code du travail",
+  "id": "LEGIARTI000033013763",
+  "depuis": "2016-08-10",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033013763/2016-08-10",
+  "texte": "En vue de renforcer le rôle de surveillance dévolu aux agents de contrôle de l'inspection du travail, le donneur d'ordre, le maître d'ouvrage ou le propriétaire d'immeubles par nature ou par destination, d'équipements, de matériels ou d'articles y font rechercher la présence d'amiante préalablement à toute opération comportant des risques d'exposition des travailleurs à l'amiante. Cette recherche donne lieu à un document mentionnant, le cas échéant, la présence, la nature et la localisation de matériaux ou de produits contenant de l'amiante. Ce document est joint aux documents de la consultation remis aux entreprises candidates ou transmis aux entreprises envisageant de réaliser l'opération.\nLes conditions d'application ou d'exemption, selon la nature de l'opération envisagée, du présent article sont déterminées par décret en Conseil d'Etat.",
+  "nota": ""
+ },
+ {
   "ref": "L. 4532-2",
   "code": "Code du travail",
   "id": "LEGIARTI000006903263",
@@ -1928,6 +2135,24 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024197683/2011-06-18",
   "texte": "Toute personne vérifie lors de la conclusion d'un contrat dont l'objet porte sur une obligation d'un montant minimum en vue de l'exécution d'un travail, de la fourniture d'une prestation de services ou de l'accomplissement d'un acte de commerce, et périodiquement jusqu'à la fin de l'exécution du contrat, que son cocontractant s'acquitte :\n1° des formalités mentionnées aux articles L. 8221-3 et L. 8221-5 ;\n2° de l'une seulement des formalités mentionnées au 1°, dans le cas d'un contrat conclu par un particulier pour son usage personnel, celui de son conjoint, partenaire lié par un pacte civil de solidarité, concubin, de ses ascendants ou descendants.\nLes modalités selon lesquelles sont opérées les vérifications imposées par le présent article sont précisées par décret.",
   "nota": ""
+ },
+ {
+  "ref": "L. 8222-1-1",
+  "code": "Code du travail",
+  "id": "LEGIARTI000054335512",
+  "depuis": "2026-12-26",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512/2026-12-26",
+  "texte": "Le maître de l'ouvrage vérifie périodiquement, jusqu'à la fin de l'exécution du contrat de sous-traitance d'un montant minimal, que le sous-traitant qu'il accepte en application de l'article 3 de la loi n° 75-1334 du 31 décembre 1975 relative à la sous-traitance ou de l'article L. 2193-4 du code de la commande publique s'acquitte des formalités mentionnées aux articles L. 8221-3 et L. 8221-5 du présent code.\nLe maître de l'ouvrage est réputé avoir procédé aux vérifications mentionnées au premier alinéa du présent article lorsqu'il se fait remettre les documents dont la liste et les conditions de remise sont déterminées par décret et qu'il s'assure de leur authenticité.\nLe présent article ne s'applique pas au particulier qui contracte pour son usage personnel ou pour celui de son conjoint, du partenaire auquel il est lié par un pacte civil de solidarité, de son concubin, de ses ascendants ou de ses descendants.",
+  "nota": "Conformément au III de l'article 95 de la 2026-534 du 25 juin 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur à une date fixée par décret, et au plus tard six mois après la promulgation de ladite loi."
+ },
+ {
+  "ref": "L. 8222-2",
+  "code": "Code du travail",
+  "id": "LEGIARTI000054335516",
+  "depuis": "2026-12-26",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335516/2026-12-26",
+  "texte": "Toute personne qui méconnaît les dispositions de l'article L. 8222-1 ou de l'article L. 8222-1-1, ainsi que toute personne condamnée pour avoir recouru directement ou par personne interposée aux services de celui qui exerce un travail dissimulé, est tenue solidairement avec celui qui a fait l'objet d'un procès-verbal pour délit de travail dissimulé :\n1° Au paiement des impôts, taxes et cotisations obligatoires ainsi que des pénalités et majorations dus par celui-ci au Trésor ou aux organismes de protection sociale ;\n2° Le cas échéant, au remboursement des sommes correspondant au montant des aides publiques dont il a bénéficié ;\n3° Au paiement des rémunérations, indemnités et charges dues par lui à raison de l'emploi de salariés n'ayant pas fait l'objet de l'une des formalités prévues aux articles L. 1221-10, relatif à la déclaration préalable à l'embauche et L. 3243-2, relatif à la délivrance du bulletin de paie.",
+  "nota": "Conformément au III de l'article 95 de la 2026-534 du 25 juin 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur à une date fixée par décret, et au plus tard six mois après la promulgation de ladite loi."
  },
  {
   "ref": "R. 4412-97",
@@ -1964,6 +2189,15 @@
   "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039633616/2020-01-01",
   "texte": "Le seuil mentionné au 4° de l'article L. 2131-2, au 4° de l'article L. 3131-2 et au 3° de l'article L. 4141-2 est celui qui s'applique aux marchés publics de fournitures et de services passés par les pouvoirs adjudicateurs autres que les autorités publiques centrales selon l'une des procédures formalisées au sens de l'article L. 2124-1 du code de la commande publique.",
   "nota": "Conformément à l'article 2 du décret n° 2019-1375 du 17 décembre 2019, les dispositions de l'article D. 2131-5-1 du code général des collectivités territoriales qui en résultent sont applicables aux marchés pour lesquels une consultation est engagée ou un avis d'appel à la concurrence envoyé à la publication, postérieurement à la date d'entrée en vigueur du décret précité."
+ },
+ {
+  "ref": "L. 1414-2",
+  "code": "Code général des collectivités territoriales",
+  "id": "LEGIARTI000037739193",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037739193/2019-04-01",
+  "texte": "Pour les marchés publics passés selon une procédure formalisée dont la valeur estimée hors taxe prise individuellement est égale ou supérieure aux seuils européens qui figurent en annexe du code de la commande publique, à l'exception des marchés publics passés par les établissements publics sociaux ou médico-sociaux, le titulaire est choisi par une commission d'appel d'offres composée conformément aux dispositions de l'article L. 1411-5. Toutefois, pour les marchés publics passés par les offices publics de l'habitat, la commission d'appel d'offres est régie par les dispositions du code de la construction et de l'habitation applicables aux commissions d'appel d'offres des organismes privés d'habitations à loyer modéré.\nEn cas d'urgence impérieuse, le marché public peut être attribué sans réunion préalable de la commission d'appel d'offres.\nLes délibérations de la commission d'appel d'offres peuvent être organisées à distance dans les conditions de l'ordonnance n° 2014-1329 du 6 novembre 2014 relative aux délibérations à distance des instances administratives à caractère collégial.",
+  "nota": "Conformément à l'article 69, IV de la loi n° 2018-1021 du 23 novembre 2018 : Le c du 1° du III est applicable aux marchés publics passés par les offices publics de l'habitat pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication postérieurement à la publication de la présente loi."
  },
  {
   "ref": "L. 1612-1",
@@ -2146,6 +2380,15 @@
   "nota": "Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026."
  },
  {
+  "ref": "L. 5711-1",
+  "code": "Code général des collectivités territoriales",
+  "id": "LEGIARTI000044190730",
+  "depuis": "2022-07-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044190730/2022-07-01",
+  "texte": "Les syndicats mixtes constitués exclusivement de communes et d'établissements publics de coopération intercommunale et ceux composés uniquement d'établissements publics de coopération intercommunale sont soumis aux dispositions des chapitres Ier et II du titre Ier du livre II de la présente partie.\nPour l'application du second alinéa de l'article L. 5211-3, ils sont soumis aux dispositions applicables aux syndicats de communes.\nPour l'élection des délégués des communes au comité du syndicat mixte, le choix de l'organe délibérant peut porter uniquement sur l'un de ses membres.\nPour l'élection des délégués des établissements publics de coopération intercommunale avec ou sans fiscalité propre au comité du syndicat mixte, le choix de l'organe délibérant peut porter sur l'un de ses membres ou sur tout conseiller municipal d'une commune membre.\nLe conseil municipal et l'organe délibérant d'un établissement public de coopération intercommunale peuvent décider, à l'unanimité, de ne pas procéder par scrutin secret aux nominations de leurs délégués au sein d'un syndicat mixte.\nLa dernière phrase du deuxième alinéa de l'article L. 5211-17 n'est pas applicable.",
+  "nota": "Conformément à l'article 40 de l'ordonnance n° 2021-1310 du 7 octobre 2021, ces dispositions entrent en vigueur le 1er juillet 2022."
+ },
+ {
   "ref": "R. 2131-1",
   "code": "Code général des collectivités territoriales",
   "id": "LEGIARTI000049906655",
@@ -2254,6 +2497,24 @@
   "nota": ""
  },
  {
+  "ref": "Décret n° 2026-1213, art. 4",
+  "code": "Journal officiel",
+  "id": "JORFTEXT000055298054#art. 4",
+  "depuis": "2026-12-20",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+  "texte": "Le code du travail est ainsi modifié :\n1° Il est ajouté dans le chapitre III du titre Ier du livre Ier de la huitième partie une section 6 intitulée « Mesure d'anonymisation des agents » et comprenant les articles R. 8113-10, R. 8113-11 et R. 8113-12 ainsi rédigés :\n\n« Art. R. 8113-10. - I. - L'autorisation mentionnée à l'article L. 8113-12 est délivrée par écrit par le directeur régional de l'économie, de l'emploi, du travail et des solidarités pour les agents de contrôle de l'inspection du travail mentionnés à l'article L. 8112-1 du code du travail ou par le directeur général du travail pour les agents de contrôle affectés au groupe national de veille, d'appui, et de contrôle visé à l'article R. 8121-15 du code du travail. L'autorisation indique :\n« 1° L'identité de l'agent de contrôle qui en est bénéficiaire et le numéro d'immatriculation administrative qui lui est attribué ;\n« 2° La procédure au titre de laquelle elle est délivrée ;\n« 3° Les conditions d'exercice du contrôle qui la motivent.\n« En cas d'urgence, l'autorisation peut être délivrée par tout moyen. Dans ce cas, elle est confirmée dès le premier jour ouvrable suivant sa délivrance dans les conditions prévues aux 1° à 3° du présent I.\n« II. - Cette autorisation est valable pour toute la durée de la procédure au titre de laquelle elle est délivrée et pour l'ensemble des actes liés à l'exercice de la mission de l'agent qui en est bénéficiaire.\n\n« Art. R. 8113-11. - Le numéro d'immatriculation administrative mentionné au du I de l'article L. 8113-12 est constitué d'un code composé de caractères alphanumériques attribué individuellement à l'agent et permettant de l'identifier avec certitude.\n« Dans le cas où le numéro d'immatriculation délivré à l'agent ne permet plus d'assurer son anonymat, un nouveau numéro peut lui être attribué par l'autorité compétente.\n\n« Art. R. 8113-12. - Pour l'application du deuxième alinéa du II de l'article L. 8113-12, la requête est adressée, par lettre recommandée avec demande d'avis de réception ou par remise, au greffe de la juridiction de jugement, contre récépissé. » ;\n2° A la première phrase de l'article R. 8211-1, les mots : « sixième alinéa de l'article L. 8224-3, à la seconde phrase du 4° de l'article L. 8256-3 ainsi qu'au dernier alinéa des articles L. 8224-5, L. 8234-1, L. 8234-2, L. 8243-1, L. 8243-2 et L. 8256-7 » sont remplacés par les mots : « 4° de l'article L. 8224-3, au 3° de l'article L. 8224-5, au dernier alinéa des articles L. 8234-1, L. 8234-2, L. 8243-1, L. 8243-2 et L. 8256-7, ainsi qu'au 4° de l'article L. 8256-3 ».\n\n3° Après l'article R. 8222-1, il est inséré un article R. 8222-1-1 ainsi rédigé :\n\n« Art. R. 8222-1-1. - Le montant minimal mentionné au premier alinéa de l'article L. 8222-1-1 est fixé à 5 000 euros hors taxes. »\n4° La première phase de l'article R. 8272-7 est ainsi modifiée :\na) Les mots : « l'employeur verbalisé » sont remplacés par les mots : « la personne concernée » ;\nb) Les mots : « qu'il encourt » sont remplacés par les mots : « qu'elle encourt » ;\n5° L'article R. 8272-8 est ainsi modifié :\na) Au premier alinéa :\ni) Les mots : « ayant servi à commettre l'infraction conformément » sont remplacés par le mot : « mentionnés » ;\nii) Après les mots : « des infractions relevées », sont insérés les mots : « ou des manquements constatés » ;\nb) Au troisième alinéa :\ni) Après les mots : « tout autre matériel », il est inséré le mot : « lui » ;\nii) Les mots : « à l'employeur » sont supprimés ;\n6° Le premier alinéa de l'article R. 8272-9 est ainsi modifié :\na) Les mots : « l'employeur mis en cause » sont remplacés par les mots : « l'entreprise mise en cause » ;\nb) Les mots : « son entreprise » sont remplacés par les mots : « celle-ci » ;\nc) Les mots : « l'établissement mis en cause » sont remplacés par les mots : « le lieu concerné » ;\nd) La seconde occurrence du mot : « employeur » est remplacée par le mot : « concerné ».",
+  "nota": ""
+ },
+ {
+  "ref": "Décret n° 2026-1213, art. 5",
+  "code": "Journal officiel",
+  "id": "JORFTEXT000055298054#art. 5",
+  "depuis": "2026-12-20",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+  "texte": "1° Les dispositions du b du 2° de l'article 2 s'appliquent aux contrôles engagés à compter du 25 décembre 2026 et celles du 3° de l'article 4 aux opérations engagées à compter de la même date ;\n2° Les dispositions des a et b du 1° et a du 2° de l'article 2 s'appliquent aux contrôles engagés à compter du 1er janvier 2027 ;\n3° Les dispositions de l'article 1er s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027 ;\n4° Les dispositions du c du 1° de l'article 2 s'appliquent aux contraintes notifiées à compter du 1er janvier 2027 ;\n5° Les dispositions des c et d du 2° de l'article 2 et le 1° de l'article 4 s'appliquent aux contrôles engagés à compter du lendemain de la publication du présent décret.",
+  "nota": ""
+ },
+ {
   "ref": "Décret n° 2026-792, art. 1",
   "code": "Journal officiel",
   "id": "JORFTEXT000054695696",
@@ -2344,7 +2605,7 @@
   "sujet": "Devis signé",
   "decision": "Tribunal administratif de Clermont-Ferrand, 17 novembre 2026, n° 2301083",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA63/DTA_2301083_20261117",
-  "dit": "Un devis approuvé est un contrat. L’annuler coûte à la commune la marge perdue par l’entreprise",
+  "dit": "Un devis approuvé est un contrat. Une commune qui l’a annulé a été condamnée à payer la marge perdue, 2 750 €. Un appel reste possible",
   "regle": "RG-22",
   "extraits": [
    "Ce courrier se clôturait par l’information selon laquelle, en vertu de l’article L. 2195-3 du code de la commande publique et du 5° de l’article L. 6 du même code, l’acheteur a la possibilité de résilier le marché pour un motif d’intérêt général",
@@ -2599,7 +2860,7 @@
   "sujet": "Hausse des prix",
   "decision": "Cour administrative d’appel de Paris, 6 novembre 2026, n° 24PA02603",
   "lien": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055070048",
-  "dit": "Des surcoûts de 1,5 à 5,5 % du marché ne bouleversent pas le contrat : pas d’indemnité",
+  "dit": "Dans cette affaire, des surcoûts de 1,49 % à 5,48 % n’ont pas bouleversé les contrats : pas d’indemnité. Arrêt récent, un recours reste possible",
   "regle": "RG-45",
   "extraits": [
    "est évalué par elle-même à 3,82% du montant TTC du marché n° 20 13 009, à 2,53 % du montant TTC du marché n°20 13 011, à 5,48% du montant TTC du marché n°21 13 012 et à 1,49% du montant TTC du marché n° 19 13 017. Ces dépenses ne peuvent dès lors être regardées comme ayant bouleversé l’économie générale de ces marchés"
@@ -2609,7 +2870,7 @@
   "sujet": "Résiliation pour faute",
   "decision": "Tribunal administratif d’Amiens, 27 septembre 2024, n° 2104246",
   "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA80/DTA_2104246_20240927",
-  "dit": "La collectivité gagne : mises en demeure répétées, observations reçues, plus de quinze jours laissés",
+  "dit": "La collectivité gagne, notamment pour ces raisons : mises en demeure répétées, observations reçues, plus de quinze jours laissés",
   "regle": "RG-45",
   "extraits": [
    "La décision de résiliation a été notifiée le 27 octobre 2021, soit plus de quinze jours après les mises en demeure",
@@ -2645,7 +2906,7 @@
   "dit": "La garantie d’un an s’applique même si le contrat n’en parle pas",
   "regle": "RG-49",
   "extraits": [
-   "la garantie de parfait achèvement comprend tant la reprise des désordres ayant fait l'objet de réserves dans le procès-verbal de réception que la réfection de ceux qui apparaissent et sont signalés dans l'année suivant la date de réception ; que les premiers juges ont considéré, à tort, que la commune d'Alaigne devait produire un document contractuel se référant à la garantie de parfait achèvement pour pouvoir l'invoquer"
+   "selon les principes dont s'inspire l'article 1792-6 du code civil, la garantie de parfait achèvement comprend tant la reprise des désordres ayant fait l'objet de réserves dans le procès-verbal de réception que la réfection de ceux qui apparaissent et sont signalés dans l'année suivant la date de réception ; que les premiers juges ont considéré, à tort, que la commune d'Alaigne devait produire un document contractuel se référant à la garantie de parfait achèvement pour pouvoir l'invoquer"
   ]
  },
  {

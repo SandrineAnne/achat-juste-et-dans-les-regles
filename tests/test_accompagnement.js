@@ -60,7 +60,7 @@ function test_paiement() { // RG-47
 }
 function test_cahier_seulement_si_le_contrat_y_renvoie() { // RG-49
   const a = { nature: 'travaux' }, s = { reception: '2027-08-25', avis: '2027-08-01', pv: '2027-08-10', notification: '2027-01-04', montant: 60000, retenue: 'oui', reserves: 'oui' };
-  assert.equal(V.cahierDe(a, {}), ''); assert.equal(V.cahierDe({ nature: 'services', famille: 'etude' }, { cahier: 'oui' }), '');
+  assert.equal(V.cahierDe(a, {}), ''); assert.equal(V.cahierDe({ nature: 'services', famille: 'etude' }, { cahier: 'oui' }), 'etudes'); assert.equal(V.cahierDe({ nature: 'services' }, { cahier: 'oui' }), ''); assert.equal(V.cahierDe({ nature: 'services' }, { cahier: 'oui', lequel: 'autre' }), '');
   for (const x of ['', 'non']) assert(![...V.lancement(a, { ...s, cahier: x }), ...V.reception(a, { ...s, cahier: x }), ...V.garanties(a, { ...s, cahier: x })].some(d => d.refs.some(r => /CCAG/.test(r))));
   const r = V.reception(a, { ...s, cahier: 'oui' }); assert.deepEqual(r.map(x => x.date), ['2027-08-21', '2027-09-09']); assert.equal(V.reception({ nature: 'fournitures' }, { cahier: 'oui', livraison: '2027-03-01' })[0].date, '2027-03-16');
 }

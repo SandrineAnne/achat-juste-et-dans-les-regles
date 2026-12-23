@@ -7,7 +7,7 @@ const fs = require('fs'), { liste, registre, REGISTRE } = require('./affirmation
 const l = liste(), r = registre(), a = process.argv.slice(2), i = a.indexOf('--par');
 if (i < 0) {
   const reste = l.filter(x => !r.relues[x.id]);
-  for (const x of reste) console.log('\n[' + x.id + '] ' + x.lieu + (x.role ? ' / ' + x.role : '') + (x.cas ? ' (' + x.cas + ')' : '') + '\n  ' + x.phrase + Object.entries(x.preuves).map(([k, p]) => '\n    ' + k + ' : « ' + p + ' »').join('') + (x.sans ? '\n    ' + x.sans : ''));
+  for (const x of reste) console.log('\n[' + x.id + '] ' + x.lieu + (x.role ? ' / ' + x.role : '') + (x.cas ? ' (' + x.cas + ')' : '') + '\n  ' + x.phrase + Object.entries(x.preuves).map(([k, p]) => '\n    ' + k + ' : « ' + p + ' »').join('') + (x.sans ? '\n    ' + x.sans : '') + (x.guide ? '\n    ' + x.guide.nom + ', page ' + x.guide.page : ''));
   console.log('\n' + reste.length + ' à relire sur ' + l.length); process.exit(reste.length ? 1 : 0);
 }
 const [par, le, ...ids] = a.slice(i + 1); if (!['ia', 'juriste'].includes(par) || !/^\d{4}-\d{2}-\d{2}$/.test(le || '')) { console.error('Usage : --par ia|juriste AAAA-MM-JJ [empreintes]'); process.exit(2); }

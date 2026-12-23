@@ -17,8 +17,8 @@
     let i = 0; for (const x of m) { const k = s.indexOf(x, i); if (k < 0) return false; i = k + x.length; } return true;
   }
 
-  const MOTS = { un: 1, une: 1, deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10, onze: 11, douze: 12, quinze: 15, vingt: 20, 'vingt et un': 21, 'vingt-et-un': 21, trente: 30, quarante: 40, 'quarante-cinq': 45, cinquante: 50, soixante: 60, cent: 100 };
-  const N = '\\d[\\d ]*(?:,\\d+)?|vingt[- ]et[- ]un|' + Object.keys(MOTS).filter(m => !/vingt.et/.test(m)).sort((a, b) => b.length - a.length).join('|');
+  const MOTS = { un: 1, une: 1, deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10, onze: 11, douze: 12, quinze: 15, vingt: 20, 'vingt et un': 21, 'vingt-et-un': 21, trente: 30, 'trente et un': 31, 'trente-et-un': 31, quarante: 40, 'quarante-cinq': 45, cinquante: 50, soixante: 60, cent: 100 };
+  const N = '\\d[\\d ]*(?:,\\d+)?|(?:vingt|trente)[- ]et[- ]un|' + Object.keys(MOTS).filter(m => !/(?:vingt|trente).et/.test(m)).sort((a, b) => b.length - a.length).join('|');
   const U = 'jours?|mois|ans?|années?|semaines?|heures?|%|€|euros|points?|habitants?|membres|repas|séances?';
   const UNITES = [[/^jour/, 'jour'], [/^mois/, 'mois'], [/^an/, 'an'], [/^semaine/, 'semaine'], [/^heure/, 'heure'], [/^(€|euro)/, '€'], [/^point/, 'point'], [/^habitant/, 'habitant'], [/^membre/, 'membre'], [/^s[ée]ance/, 'séance']];
   const RE = new RegExp("(^|[^\\p{L}\\d])(" + N + ")(?: (?:premiers?|derniers?|bons|francs))? ?(" + U + ")(?![\\p{L}])(?! (?:ouvré|férié|franc au))", 'giu');
@@ -35,9 +35,12 @@
   // Ce que la phrase chiffre et que ses citations ne disent pas : la liste doit être vide.
   function sansPreuve(phrase, citations) { const p = new Set(citations.flatMap(c => [...quantites(c)])); return [...quantites(phrase)].filter(q => !p.has(q)); }
   // Une phrase qui commande, interdit ou promet un droit a besoin d'un texte. Sans texte, elle ne peut être qu'un conseil.
-  const OBLIGE = /(^|[^\p{L}])(doi(?:t|vent)|obligatoire|obligation|interdite?s?|illégale?s?|nulle?s? de plein droit|de plein droit|a droit|ont droit|n’a pas droit|la loi|le code(?! postal| d’achat| européen)|le juge|puni|délit|réputée?s?|ne peut pas|ne peuvent pas)(?![\p{L}])/iu;
+  const OBLIGE = /(^|[^\p{L}])(doi(?:t|vent)|obligatoire|obligation|interdite?s?|illégale?s?|nulle?s? de plein droit|de plein droit|a droit|ont droit|n’a pas droit|la loi|le code(?! postal| d’achat| européen)|le juge|puni|délit|réputée?s?|ne peu(?:t|vent) (?:pas|plus))(?![\p{L}])/iu;
   const ordonne = phrase => OBLIGE.test(phrase) || quantites(phrase).size > 0 || /(^|[^\p{L}])art(?:\.|icles?) [LRD]?\.? ?\d/u.test(phrase);
-  const api = { net, morceaux, source, trouve, quantites, sansPreuve, ordonne };
+  // Un même numéro existe dans plusieurs codes : le nom du code suit toujours le numéro (L. 2131-1 du code de la commande publique, ou des collectivités).
+  const COURTS = { 'Code général des collectivités territoriales': 'code général des collectivités', 'Code de la construction et de l’habitation': 'code de la construction', 'Code des relations entre le public et l’administration': 'relations avec le public', 'Code rural et de la pêche maritime': 'code rural', "Code de l'action sociale et des familles": 'code de l’action sociale' };
+  function codeDe(ref) { const t = X.parRef(ref); return !t || !/^([LRD]\. ?)?\d/.test(ref) ? '' : COURTS[t.code] || t.code.charAt(0).toLowerCase() + t.code.slice(1).replace(/'/g, '’'); }
+  const api = { net, morceaux, source, trouve, quantites, sansPreuve, ordonne, codeDe };
   racine.AJ = Object.assign(racine.AJ || {}, { preuves: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

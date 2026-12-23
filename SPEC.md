@@ -78,7 +78,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-46 — Chaque courrier de situation garde ses zones vides visibles ; une mise en demeure invite toujours l'entreprise à présenter ses observations ; la déclaration de lien avec une entreprise se remplit à la main et n'est pas gardée.
 - RG-47 — Chaque date du suivi affiche le texte qui la fixe. Le paiement est dû trente jours après la réception, ou après l'exécution si elle est plus tardive ; le délai ne s'interrompt qu'une fois.
 - RG-48 — Les hausses se cumulent et se comparent au montant de départ (moins de 15 % en travaux, moins de 10 % sinon) ; au-delà, l'outil ne choisit pas le fondement. Une baisse n'est pas déduite.
-- RG-49 — Un délai de CCAG n'est donné que si l'agent répond que le contrat y renvoie. Le CCAG des prestations intellectuelles n'est pas détaillé.
+- RG-49 — Un délai de CCAG n'est donné que si l'agent répond que le contrat y renvoie. L'outil distingue trois cahiers (travaux, fournitures et services, prestations intellectuelles) et demande lequel quand l'achat ne le dit pas ; sans réponse, aucun délai. Les passages viennent des versions consolidées.
 - RG-50 — Le calendrier à l'envers calcule à partir du jour voulu. Une durée fixée par un texte est proposée avec ce texte ; les autres se demandent, jamais de valeur par défaut inventée.
 - RG-51 — Les dates à tenir par la collectivité dans le calendrier tombent un jour ouvré (onze fêtes légales) ; un délai en jours francs ne compte ni le jour de l'envoi ni celui de la séance. Hors jours propres à l'Alsace et à la Moselle.
 - RG-52 — La délibération prise avant l'achat fixe l'étendue du besoin et le montant prévisionnel ; prise après, elle indique l'objet, le montant exact et l'entreprise. Par délégation, une décision est écrite. Les mots et l'article changent avec l'acheteur.
@@ -102,6 +102,12 @@ Dépenser moins :
 - RG-66 — Le coût complet additionne achat, énergie, entretien et fin de vie. Aucune valeur n'est supposée ; durée, prix du kWh et hausse annuelle viennent de l'agent. Il ne sert à juger les offres que s'il est annoncé, avec les données et la méthode.
 - RG-67 — Les parts de réemploi et de recyclé sont celles du décret n° 2024-134, au palier de l'année (2024, 2027, 2030). Le bilan est en euros dépensés dans l'année, par sorte de produits.
 - RG-68 — Une question qui évite une faute vient avant le geste : durée totale du contrat avant le montant, subvention avant la démarche, amiante et réseaux avant l'envoi, preuves de l'entreprise avant la signature.
+
+Exemples et bonnes pratiques :
+- RG-69 — Chaque case à remplir montre un exemple inventé, propre au type d'achat. Il s'affiche en gris dans la case vide et n'entre jamais dans un document ni dans le fichier de travail. Quatre cases restent sans exemple, avec leur raison : le tribunal, l'indice, la formule de révision, la sanction de la laïcité.
+- RG-70 — Le bouton « Bonnes pratiques » affiche les conseils sous la case en cours, sous celles déjà remplies et sous la prochaine. Il est éteint à l'ouverture.
+- RG-71 — Un conseil vient d'un guide public, dit avec les mots de l'outil, avec le guide, sa date et la page. Il n'énonce aucune obligation : une règle de droit garde sa preuve (RG-58).
+- RG-72 — Un constat (« 2 lignes se mesurent déjà ») décrit ce qui est écrit, sans noter ni bloquer. Un avis du BOAMP est montré comme un usage, jamais comme un modèle.
 
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
@@ -139,8 +145,12 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-16 (RG-67) — En 2027, 20 000 € d'informatique dont 2 000 € reconditionnés : il manque 3 000 €.
 - CA-17 (RG-65) — Prix sur 50 points : une offre 10 % plus chère perd 4,5 points.
 
+- CA-18 (RG-49) — Une étude livrée le 1er février 2027, contrat citant le CCAG des prestations intellectuelles : réponse au plus tard le 1er avril. Le même contrat citant celui des services : le 16 février.
+- CA-19 (RG-69) — Une case vide montre un exemple de cantine pour une cantine ; le document garde sa zone jaune.
+- CA-20 (RG-72) — Prix à 61 points sur 100 : « À regarder ». À 60 : rien à signaler.
+
 ## 9. Hors périmètre
-Procédures formalisées, maîtrise d'œuvre, dispense pour petits lots, collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, accord-cadre, plusieurs lots dans un même travail, lecture optique des scans, notation automatique.
+Procédures formalisées, maîtrise d'œuvre, documents propres aux achats innovants, aux petits lots dispensés et aux entités adjudicatrices (eau, énergie, transports : l'outil les signale), collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, accord-cadre, plusieurs lots dans un même travail, lecture optique des scans, notation automatique.
 
 ## 10. À faire préciser
 - Qui relit les trames et valide les mises à jour (juriste ou acheteur) ?

@@ -20,7 +20,7 @@ function etapesDe(l, classe) {
 }
 function ecranSituation(m, s) {
   const a = etat.achat, v = suivi(), revoir = () => afficherEtape(false); if (!a.type) actualiserDemarche(); if (!v.demarche && a.type) v.demarche = a.type === 'devis' ? 'devis' : 'consultation'; a.type = v.demarche || a.type;
-  const cas = AJ.situations.pour(s, { nature: a.nature, cahier: v.cahier, demarche: v.demarche });
+  const cas = AJ.situations.pour(s, { nature: a.nature, cahier: v.cahier, demarche: v.demarche, lequel: AJ.suivi.lequel(a, v) });
   mettre(m, el('p', { class: 'retour' }, el('button', { type: 'button', class: 'lien', onclick: () => { etat.situation = ''; afficherEtape(true); } }, 'Toutes les situations')), el('h1', {}, s.titre), el('p', { class: 'enbref' }, s.bref));
   if (cas.depend.length) mettre(m, el('section', { class: 'preciser' }, el('h2', {}, 'Pour une réponse exacte'),
     cas.depend.includes('demarche') ? boutonsRadio(v, 'demarche', 'Comment l’achat a-t-il été lancé ?', [['devis', 'Demande de devis'], ['consultation', 'Consultation']], revoir) : null,
@@ -34,7 +34,7 @@ function ecranSituation(m, s) {
     etat.docs = () => [AJ.courriers.courrier(s.doc, a, v, aujourdhui())]; const nom = etat.docs()[0].nom;
     const champs = AJ.courriers.champsDe(s.doc).filter(c => c.cle !== 'entreprise');
     mettre(m, el('section', { 'data-tuto': 'lettre' }, el('h2', {}, s.doc === 'retrait' ? 'La déclaration' : 'La lettre : ' + nom.charAt(0).toLowerCase() + nom.slice(1)), s.doc === 'retrait' ? el('p', {}, 'Elle touche à la vie privée : l’imprimer et la remplir à la main. L’outil n’en garde rien.') : el('p', {}, 'Elle s’écrit à côté. Rester sur des faits, sans détail sur la vie de quiconque.'),
-      blocIdentite({ entreprise: AJ.courriers.champsDe(s.doc).some(c => c.cle === 'entreprise') }), champs.map(c => champ(v, c.cle, c.nom, { type: c.type, lignes: c.lignes, choix: c.choix, aide: c.aide, comble: c.manque })), s.doc === 'hors-delai' ? champ(a, 'dateLimite', 'Date limite annoncée', { type: 'date', comble: 'date limite de réponse' }) : null, boutonsDocument()));
+      blocIdentite({ entreprise: AJ.courriers.champsDe(s.doc).some(c => c.cle === 'entreprise') }), champs.map(c => champ(v, c.cle, c.nom, { type: c.type, lignes: c.lignes, choix: c.choix, aide: c.aide, comble: c.manque, exemple: AJ.exemples.lettre(s.doc, c.cle, a) })), s.doc === 'hors-delai' ? champ(a, 'dateLimite', 'Date limite annoncée', { type: 'date', comble: 'date limite de réponse' }) : null, boutonsDocument()));
   }
   if (s.voir.length) mettre(m, el('h2', {}, 'Voir aussi'), el('div', { class: 'situations' }, s.voir.map(id => carteSituation(AJ.situations.parId(id)))));
   textesDeLEtape([...cas.faire, ...cas.eviter].flatMap(x => x.r));
