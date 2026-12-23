@@ -74,6 +74,14 @@ GitHub s'en charge chaque mois. À faire à la main en janvier, quand l'Insee pu
 
 Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de 148 groupements ; l'outil les demande. 25 immeubles protégés n'ont pas pu être rattachés à une commune actuelle (notice sans code ou territoire hors périmètre). Seuls 3 087 avis sur 22 499 donnent le poids de leurs critères sous une forme sûre. L'annuaire cite tous les tribunaux d'une même cour d'appel : c'est l'article R. 221-3 du code de justice administrative qui désigne le tribunal, par département.
 
+## Les prénoms et les mots ordinaires
+
+`src/coeur/lexique.js` sert à reconnaître un nom de personne avant l'envoi d'un dossier masqué. Il vient du fichier des prénoms de l'Insee (naissances jusqu'en 2025, Licence Ouverte) et des objets des marchés publiés. À refaire une fois par an, sans urgence :
+
+1. Télécharger le fichier national sur https://www.insee.fr/fr/statistiques/8595130 et l'ouvrir.
+2. `python3 -I build/lexique.py <prenoms-AAAA-nat.csv> <dossier des fichiers decp> <date>`
+3. `node tests/test_comparaison.js`
+
 ## Dates déjà connues
 | Date | Ce qui change |
 |---|---|

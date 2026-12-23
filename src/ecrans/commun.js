@@ -58,7 +58,7 @@ function champ(cible, cle, libelle, options = {}) {
   else saisie = el('input', { ...commun, type: options.type === 'montant' ? 'text' : options.type || 'text', inputmode: options.type === 'montant' ? 'decimal' : null, min: options.type === 'number' ? '0' : null, step: options.type === 'number' ? 'any' : null });
   if (!options.choix) saisie.value = cible[cle] == null ? '' : cible[cle];
   if (options.type === 'montant') return poserExemple(champMontant(cible, cle, libelle, options, saisie, id, idAide), saisie, x);
-  const suivre = () => { cible[cle] = options.type === 'number' ? (saisie.value === '' ? '' : Number(saisie.value)) : saisie.value; if (options.apres) options.apres(); };
+  const suivre = () => { cible[cle] = options.type === 'number' ? (saisie.value === '' ? '' : Number(saisie.value)) : saisie.value; if (options.apres) options.apres(); if (options.quand) options.quand(cible[cle]); };
   if (options.choix && cible[cle] == null) cible[cle] = saisie.value;
   saisie.addEventListener(options.choix || options.type === 'date' ? 'change' : 'input', suivre);
   return poserExemple(el('div', { class: 'champ', 'data-tuto': options.tuto, 'data-comble': options.comble }, el('label', { for: id }, libelle), options.aide ? el('span', { class: 'aide', id: idAide }, options.aide) : null, saisie), saisie, x, Boolean(options.lignes));

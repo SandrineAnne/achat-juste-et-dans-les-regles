@@ -65,3 +65,9 @@ Une ligne par question, écrite comme un agent la taperait, puis le début du ti
 - j'ai tout effacé → J’ai tout effacé par erreur
 - c'est écrit trop petit → Le texte est trop petit
 - où sont les conseils des guides → Où trouver les bonnes pratiques ?
+- c'est qui personne a1 → Comment retrouver les vrais noms après l’IA ?
+- remettre les vrais noms → Comment retrouver les vrais noms après l’IA ?
+- comment reprendre la comparaison plus tard → Comment garder les codes en attendant l’IA ?
+- sauvegarder la comparaison des offres → Comment garder les codes en attendant l’IA ?
+- j'ai un zip avec tous les plis → Un seul ZIP contient toutes les offres
+- le nom de l'entreprise est introuvable → L’outil dit que le nom n’est pas dans l’offre

@@ -143,10 +143,12 @@ L'outil ne donne pas de chiffre type. Il montre de vrais avis semblables, avec l
 
 ![Écran de comparaison : trois offres inventées en colonnes. Pour chacune, un constat, le passage recopié de l'offre, le document et la page.](images/7-comparer.webp)
 
-1. **Déposer toutes les offres d'un coup** : un fichier ZIP par entreprise, ou un document par entreprise.
+1. **Déposer toutes les offres d'un coup** : un ZIP ou un dossier par entreprise, ou **un seul ZIP avec tous les plis**. L'outil propose alors de les séparer. Il lit les PDF, Word, Excel et LibreOffice.
 2. **Chercher un mot** dans toutes les offres, et reprendre le bon passage.
 3. **Valider** : un constat sans passage réel est refusé.
 4. **Choisir et écrire pourquoi.** L'outil prépare la note et les courriers.
+
+Un total TVA comprise n'est jamais proposé comme prix à comparer. Et la comparaison s'enregistre dans un fichier, pour reprendre le lendemain.
 
 Il ne note pas, ne classe pas et n'écarte personne. Une pièce scannée, qu'il ne sait pas lire, est signalée.
 
@@ -191,9 +193,13 @@ L'outil n'en contient pas et n'en appelle aucune. Deux aides sont possibles, **f
 | **Avant l'achat** | Une consigne à copier dans une IA, pour décrire le besoin | Ni montant, ni offre |
 | **Pour lire les offres** | Un dossier où les noms et les prix sont masqués, avec la consigne | Relecture obligatoire, accord de la collectivité nécessaire |
 
-![À gauche, l'offre reçue : l'Atelier du Toit Fictif est une entreprise de trois personnes dirigée par M. Luc Modele. À droite, ce qui peut sortir : le nom, la taille et la personne sont remplacés par des codes.](images/8-masquer.webp)
+![1. L'offre reçue, avec le nom de l'entreprise, du gérant et le prix. 2. Ce que lit l'IA, après relecture : des codes à la place des noms et du prix. 3. Ce que relit la collectivité : les vrais noms sont revenus et le passage est retrouvé dans l'offre.](images/8-masquer.webp)
 
-L'IA relève aussi les contradictions d'une offre et les questions à poser. L'outil vérifie que chaque passage cité existe vraiment. Rien n'est validé tout seul.
+**À l'aller**, l'outil cherche les noms, adresses, téléphones, numéros et prix, dans toutes les pages. Il montre à part les mots inhabituels encore visibles : un clic les masque. Une personne relit tout avant que le dossier puisse sortir.
+
+**Au retour**, coller la réponse suffit : chaque code redevient le vrai nom, et le passage cité est recherché dans l'offre. L'outil signale un passage inventé, un nombre qui n'y figure pas, un code inconnu, ou la réponse d'un autre dossier. Rien n'est validé tout seul.
+
+**Le masquage peut laisser passer un nom.** Il aide, il ne garantit rien : la relecture reste indispensable.
 
 **Une offre reste secrète, même masquée.** Demander d'abord l'accord du délégué à la protection des données.
 
