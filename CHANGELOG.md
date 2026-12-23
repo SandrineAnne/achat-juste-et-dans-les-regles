@@ -2,16 +2,24 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.6.0] — 2026-12-23
+### Corrigé
+- **Masquage** : des noms passaient sans alerte (« Paul Durand, gérant », un nom repris seul à la page suivante, un sous-traitant cité deux fois), ainsi que des prix écrits « 98 450.00 » ou « € 98 450 ».
+- **Comparer** : après le retrait d'une entreprise, la suivante pouvait recevoir une lettre déjà prise. Deux « Devis.pdf » dans la même offre se confondaient.
+- **Comparer** : le total TVA comprise n'est plus proposé comme total à reprendre. « 5 jours » n'est plus retrouvé dans « 15 jours ».
+- **Réponse de l'IA** : une phrase avant, une virgule en trop ou une fin coupée faisaient tout refuser.
+### Ajouté
+- **Comparer : tous les plis d'un coup.** Un seul ZIP suffit, l'outil propose de séparer les entreprises. Les dossiers se glissent aussi. Excel et LibreOffice sont lus.
+- **Remettre les vrais noms** : la réponse de l'IA revient avec les vrais noms et le passage exact de l'offre. Un autre texte peut aussi être collé. Codes inconnus, nombres absents du passage et réponse d'un autre dossier sont signalés.
+- **Enregistrer la comparaison**, pour reprendre plus tard sans perdre les offres, les codes ni les constats.
+- **« Encore visibles »** : les mots inhabituels qui restent dans un document masqué, à masquer d'un clic. « Voir ce que l'IA recevra » montre le texte tel qu'il partira.
+
 ## [0.5.0] — 2026-12-23
 ### Ajouté
 - **Une phrase suffit pour commencer.** On écrit l'achat ou le problème avec ses mots. L'outil montre ce qu'il a compris, et ne pose que les questions qui manquent. Sans IA, sans envoi.
 - **Une grande balance à l'accueil** : elle pèse l'achat face au seuil du jour et donne la réponse. Elle prévient si un seuil va bientôt changer.
 - **Annuler l'effacement**, pendant une minute.
 - **Données personnelles** : une question, et l'article qui manque souvent dans les contrats.
-- **Comparer : tous les plis d'un coup.** Un seul ZIP suffit, l'outil propose de séparer les entreprises. Les dossiers se glissent aussi. Excel et LibreOffice sont lus.
-- **Remettre les vrais noms** : la réponse de l'IA revient avec les vrais noms et le passage exact de l'offre. Un autre texte peut aussi être collé. Codes inconnus, nombres absents du passage et réponse d'un autre dossier sont signalés.
-- **Enregistrer la comparaison**, pour reprendre plus tard sans perdre les offres, les codes ni les constats.
-- **« Encore visibles »** : les mots inhabituels qui restent dans un document masqué, à masquer d'un clic. « Voir ce que l'IA recevra » montre le texte tel qu'il partira.
 - **« Dépenser moins »** : huit questions avant d'acheter (réparer, partager, prendre d'occasion, réduire…), un essai des points pour voir ce qu'ils valent en euros, et le coût complet sur toute la durée d'usage. Le coût complet peut aussi servir à juger les offres : l'outil l'annonce alors dans le dossier.
 - **Réemploi et recyclé** : dans les achats de l'année, la part atteinte et ce qui manque, pour les dix-sept sortes de produits du décret du 21 février 2024. Les parts changent le 1er janvier 2027.
 - **Une preuve sous chaque règle** : le passage officiel est recopié mot à mot, et surligné dans le texte complet. Une case l'affiche sous chaque étape.
@@ -53,10 +61,6 @@ Une entrée par version livrée, en langage métier : ce que l'agent verra de no
 - **Convocation** : l'article qui impose cinq jours francs aux intercommunalités est cité. Pour un syndicat mixte ouvert, l'outil renvoie aux statuts.
 - **Références** : quatre numéros du CCAG corrigés, textes récents ajoutés, liens vers les versions consolidées, nom du code à côté de chaque numéro.
 - Formules plus prudentes quand une seule décision de justice est citée.
-- **Masquage** : des noms passaient sans alerte (« Paul Durand, gérant », un nom repris seul à la page suivante, un sous-traitant cité deux fois), ainsi que des prix écrits « 98 450.00 » ou « € 98 450 ».
-- **Comparer** : après le retrait d'une entreprise, la suivante pouvait recevoir une lettre déjà prise. Deux « Devis.pdf » dans la même offre se confondaient.
-- **Comparer** : le total TVA comprise n'est plus proposé comme total à reprendre. « 5 jours » n'est plus retrouvé dans « 15 jours ».
-- **Réponse de l'IA** : une phrase avant, une virgule en trop ou une fin coupée faisaient tout refuser.
 - Surveillance des textes : les changements des CCAG n'étaient plus vus, et les fichiers officiels du lundi soir étaient sautés.
 - Contrat : la garantie d'un an cite l'article du cahier choisi.
 ### Modifié

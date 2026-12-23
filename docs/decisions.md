@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.5.0
+Version documentée : 0.6.0
 
 | Date | Décision | Raison |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — Achat juste
 
-Version documentée : 0.5.0
+Version documentée : 0.6.0
 
 Une ligne par question, écrite comme un agent la taperait, puis le début du titre de la réponse attendue. Questions écrites par nous : à remplacer par celles des communes pendant les essais.
 
