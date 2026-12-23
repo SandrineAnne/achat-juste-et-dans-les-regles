@@ -6,7 +6,7 @@
 
 Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoyé, rien n'est gardé.**
 
-### [➜ Ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [➜ Le découvrir en images](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html)
+### [➜ Ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [➜ Le découvrir en images](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html) · [➜ Voir le film, 1 min 42](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film)
 
 > ### Première visite sur GitHub ?
 > Ce site est fait pour les informaticiens. Il n'y a rien à y comprendre, et rien à casser.
@@ -20,6 +20,10 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 ---
 
 ## Les parcours en images
+
+[![Le film. Sous la pluie, une école au toit troué. « Le toit de l'école fuit. À la mairie d'acheter, dans les règles. » Un bouton lance la lecture.](images/19-film.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film)
+
+**Tout le parcours en 1 min 42**, du toit qui fuit au toit neuf. Il se comprend sans le son. [Voir le film](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film) · [le télécharger](film/achat-juste.mp4) (17 Mo)
 
 Un parcours par onglet. Un clic ouvre la page qui le raconte.
 
