@@ -108,3 +108,9 @@ Validation des changements : personne à désigner.
 ## Le guide en images
 
 Le guide (`decouvrir.html` et son PDF) reprend les images du README et leurs textes. Pour changer une phrase : `docs/guide/guide.json`. Après un changement d'image ou de phrase, refaire le PDF avec `python3 build/guide.py pdf` ; la page en ligne, elle, se refait à chaque publication. Une image sans texte dans le README arrête la publication.
+
+## Le film
+
+Le fichier est `film/achat-juste.mp4`, son affiche `images/20-film-affiche.webp` (et `images/19-film.webp`, avec un bouton, pour le README), son texte dans `build/guide.py` (« Lire le film en texte »). Pour le remplacer : déposer le nouveau fichier sous le même nom, puis relire le texte.
+
+**À revérifier dans le film à chaque changement de règle :** le seuil de 140 000 € HT pour les travaux en 2027 (loi n° 2026-403, art. 13) et la mise en demeure de 15 jours (CCAG-Travaux, art. 52.1). Si l'un des deux change, retirer le film en attendant sa nouvelle version : une vidéo ne se corrige pas toute seule. Il ne montre pas encore « Peut-on se le permettre ? », ajouté en 0.7.0.
