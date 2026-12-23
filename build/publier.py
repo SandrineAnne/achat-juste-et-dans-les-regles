@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prépare le dossier site/ à publier : la page installable, sa copie hors ligne à télécharger et la page des versions.
 Usage : python3 build/publier.py            (après python3 build/assembler.py)"""
-import hashlib, html, json, pathlib, re, shutil, sys
+import hashlib, html, json, pathlib, re, shutil, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 lire = lambda p: (R / p).read_text(encoding='utf-8')
 def une(texte, avant, apres):
@@ -36,4 +36,5 @@ fermer(); ko = (site / 'Achat-juste.html').stat().st_size / 1e6
 gabarit = lire('src/site/versions.html')
 for k, x in {'LIBELLE': html.escape(libelle), 'TEXTES': jour(re.search(r"VERIFIE_LE = '(\d{4}-\d\d-\d\d)'", lire('src/coeur/textes.js'))[1]), 'TAILLE': f'{ko:.0f} Mo', 'EMPREINTE': hashlib.sha256((site / 'Achat-juste.html').read_bytes()).hexdigest(), 'DEPOT': html.escape(adresses['depot'], quote=True), 'NOUVEAUTES': '\n'.join(corps)}.items(): gabarit = gabarit.replace('__' + k + '__', x)
 (site / 'versions.html').write_text(gabarit, encoding='utf-8'); (site / '.nojekyll').write_text('')
-print('site/ prêt :', libelle, empreinte[:16], sum(f.stat().st_size for f in site.iterdir()) // 1024, 'Ko')
+subprocess.run([sys.executable, str(R / 'build/guide.py'), 'site'], check=True)
+print('site/ prêt :', libelle, empreinte[:16], sum(f.stat().st_size for f in site.rglob('*') if f.is_file()) // 1024, 'Ko')

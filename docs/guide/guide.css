@@ -1,0 +1,16 @@
+:root { --encre:#1f2268; --jaune:#ffe270; --rose:#f6bccb; --clair:#eef0fb }
+* { box-sizing:border-box } html { -webkit-text-size-adjust:100% }
+body { margin:0; font:400 1.125rem/1.5 Figtree, system-ui, sans-serif; color:#1e2030; background:#fff }
+h1, h2 { color:var(--encre); font-weight:800; letter-spacing:-.025em; line-height:1.06; margin:0; text-wrap:balance } p { margin:0 } img { display:block; width:100%; height:auto } a { color:var(--encre); text-underline-offset:4px }
+:focus-visible { outline:4px solid #c4523a; outline-offset:4px; border-radius:6px }
+.dedans { width:min(1240px, 100% - 48px); margin-inline:auto }
+.une { background:var(--encre); color:#fff; padding:clamp(40px, 6vw, 88px) 0 } .une h1 { color:#fff; font-size:clamp(2.7rem, 6.6vw, 5.4rem) } .une .pour { font-size:clamp(1.25rem, 2vw, 1.7rem); line-height:1.35; font-weight:600; margin-top:20px; max-width:34ch } .une .libre { margin-top:14px; max-width:48ch }
+.gestes { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px } .bouton { display:inline-flex; align-items:center; min-height:54px; padding:10px 26px; border-radius:12px; font-weight:700; text-decoration:none; background:var(--jaune); color:var(--encre); border:2px solid var(--jaune) } .bouton.second { background:none; color:#fff; border-color:#fff } .bouton:hover { text-decoration:underline }
+.parcours { padding:clamp(38px, 5vw, 70px) 0 } .parcours:nth-of-type(even) { background:var(--clair) }
+.parcours .dedans { display:grid; grid-template-columns:minmax(0, 4fr) minmax(0, 8fr); gap:clamp(24px, 4.4vw, 68px); align-items:center }
+.ou { display:inline-block; background:var(--jaune); color:var(--encre); font-weight:700; border-radius:9px; padding:7px 16px 8px } .parcours:nth-of-type(3n) .ou { background:var(--rose) } .parcours h2 { font-size:clamp(1.9rem, 3vw, 2.75rem); margin-top:18px } .parcours p.dit { margin-top:16px; max-width:44ch }
+.vue { border-radius:14px; overflow:hidden; box-shadow:0 22px 46px -14px rgb(31 34 104 / .42); border:1px solid rgb(31 34 104 / .16) }
+.vrai { background:var(--jaune); color:var(--encre); padding:clamp(44px, 6vw, 84px) 0 } .vrai h2 { font-size:clamp(2.1rem, 4.2vw, 3.6rem) } .vrai p { margin-top:18px; max-width:62ch; font-size:1.2rem } .vrai .bouton { background:var(--encre); color:#fff; border-color:var(--encre) }
+@media screen and (max-width:860px) { .parcours .dedans { grid-template-columns:minmax(0, 1fr) } } @media screen and (max-width:480px) { .dedans { width:calc(100% - 36px) } .bouton { width:100%; justify-content:center } }
+@page { size:1440px 900px; margin:0 }
+@media print { * { -webkit-print-color-adjust:exact; print-color-adjust:exact } .une, .parcours, .vrai { height:900px; padding:0; display:flex; align-items:center; break-after:page; break-inside:avoid } .vrai { break-after:auto } .dedans { width:1240px } .parcours h2 { font-size:44px } .parcours .ou, .parcours .dit { font-size:21px } .vue img { max-height:740px; object-fit:cover; object-position:0 0 } .une h1 { font-size:92px } .une .pour { font-size:32px } .une .libre { font-size:22px } .vue { box-shadow:none } .sans-papier { display:none !important } }

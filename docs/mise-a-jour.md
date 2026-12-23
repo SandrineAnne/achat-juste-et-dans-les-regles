@@ -1,6 +1,6 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.6.0
+Version documentée : 0.6.1
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
@@ -93,3 +93,7 @@ Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de
 | 31/12/2027 | Date limite de vérification de tous les seuils de l'outil |
 
 Validation des changements : personne à désigner.
+
+## Le guide en images
+
+Le guide (`decouvrir.html` et son PDF) reprend les images du README et leurs textes. Pour changer une phrase : `docs/guide/guide.json`. Après un changement d'image ou de phrase, refaire le PDF avec `python3 build/guide.py pdf` ; la page en ligne, elle, se refait à chaque publication. Une image sans texte dans le README arrête la publication.

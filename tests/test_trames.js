@@ -59,5 +59,13 @@ function test_word_bien_forme() {
   assert(f['word/document.xml'].includes('A &amp; B &lt;x&gt;') && !/undefined|NaN/.test(f['word/document.xml']));
   assert.equal(W.nomFichier('Note : l’école / 1'), 'Note l école 1');
 }
-module.exports = { test_rg03_devis_sans_procedure, test_rg04_zones_vides_listees, test_rg05_environnement_dans_la_consultation, test_rg17_criteres_sous_criteres_points, test_contrat_penalites_et_derogation, test_rg15_marque_et_fiche, test_rg16_implantation_locale, test_rg21_durees_contradictoires, test_rg26_courrier_de_rejet, test_rg25_trace_communicable, test_rg22_verifications_dans_la_note, test_rg19_demande_d_explications_sans_ecarter, test_rg20_pieces_exigees_annoncees, test_word_bien_forme };
+// La phrase d'accueil porte aussi un « genre » (achat, problème…) : il ne doit jamais remplacer « commune » dans une lettre.
+function test_rg29_la_phrase_ne_change_pas_l_acheteur() {
+  const P = require('../src/coeur/phrase.js'), x = P.comprendre('Refaire le toit de l’école, environ 160 000 €', '2026-12-23');
+  assert.equal(x.genre, 'achat');
+  const t = T.documentsPour({ ...plein, genre: x.genre }, 'consultation').map(d => T.texteDe(d)).join('\n');
+  assert(!/la achat/i.test(t)); assert(t.includes('dont la commune fixe les modalités'));
+  assert(T.documentsPour({ ...plein, genre: 'métropole' }, 'consultation').map(d => T.texteDe(d)).join('\n').includes('dont la métropole fixe les modalités'));
+}
+module.exports = { test_rg29_la_phrase_ne_change_pas_l_acheteur, test_rg03_devis_sans_procedure, test_rg04_zones_vides_listees, test_rg05_environnement_dans_la_consultation, test_rg17_criteres_sous_criteres_points, test_contrat_penalites_et_derogation, test_rg15_marque_et_fiche, test_rg16_implantation_locale, test_rg21_durees_contradictoires, test_rg26_courrier_de_rejet, test_rg25_trace_communicable, test_rg22_verifications_dans_la_note, test_rg19_demande_d_explications_sans_ecarter, test_rg20_pieces_exigees_annoncees, test_word_bien_forme };
 if (require.main === module) { let ko = 0; for (const [n, f] of Object.entries(module.exports)) { try { f(); console.log('ok   ' + n); } catch (e) { ko++; console.log('ÉCHEC ' + n + ' : ' + e.message.slice(0, 700)); } } process.exit(ko ? 1 : 0); }

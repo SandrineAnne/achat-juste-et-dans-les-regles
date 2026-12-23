@@ -6,16 +6,29 @@
 
 Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoyé, rien n'est gardé.**
 
-### [➜ Ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
+### [➜ Ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [➜ Le découvrir en images](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html)
 
 > ### Première visite sur GitHub ?
 > Ce site est fait pour les informaticiens. Il n'y a rien à y comprendre, et rien à casser.
 >
 > **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
 
-**Sur cette page :** [une phrase suffit](#une-phrase-suffit) · [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
+**Sur cette page :** [les parcours en images](#les-parcours-en-images) · [une phrase suffit](#une-phrase-suffit) · [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
-> **Prototype à essayer.** Les modèles n'ont pas encore été relus par un juriste. Pour une vraie consultation, les faire relire avant envoi.
+> **Une première version, à tester, à critiquer, à améliorer.** Elle est construite avec l'IA et l'expérience d'une fonctionnaire, plus de 24 ans en collectivité. Elle ne remplace ni un expert en marchés, ni un juriste. Les modèles n'ont pas encore été relus par un juriste : pour une vraie consultation, les faire relire avant envoi.
+
+---
+
+## Les parcours en images
+
+Un parcours par onglet. Un clic ouvre la page qui le raconte.
+
+| | | |
+|:---:|:---:|:---:|
+| <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#preparer"><img src="images/2-trois-gestes.webp" alt="" width="270"></a><br>**Préparer**<br>Savoir quelle démarche suivre | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#comparer"><img src="images/7-comparer.webp" alt="" width="270"></a><br>**Comparer**<br>Lire chaque offre de la même façon | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#suivre"><img src="images/12-garanties.webp" alt="" width="270"></a><br>**Suivre**<br>Ne plus oublier une garantie |
+| <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#que-faire"><img src="images/11-que-faire-si.webp" alt="" width="270"></a><br>**Que faire si… ?**<br>Savoir quoi écrire quand ça coince | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#depenser-moins"><img src="images/14-depenser-moins.webp" alt="" width="270"></a><br>**Dépenser moins**<br>Dépenser mieux, et l'expliquer | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#annee"><img src="images/13-annee.webp" alt="" width="270"></a><br>**Achats de l'année**<br>Voir le seuil arriver |
+
+**À envoyer à un collègue ou à un élu :** [le guide en PDF, 13 pages](docs/Achat-juste-en-images.pdf).
 
 ---
 
