@@ -8,6 +8,7 @@
 www.legifrance.gouv.fr   lien vers le texte officiel, ouvert seulement si l'agent clique ; aucun appel par l'outil
 opendata.justice-administrative.fr   lien vers une décision de justice, ouvert seulement si l'agent clique ; aucun appel par l'outil
 annuaire-entreprises.data.gouv.fr   lien vers la fiche officielle d'une entreprise, ouvert seulement si l'agent clique ; aucun appel par l'outil
+sandrineanne.github.io   lien vers la carte postale et la page des versions, ouvert au clic ; rien de la saisie ne part avec
 www.insee.fr   lien vers la source, ouvert au clic ; téléchargement à la fabrication
 www.data.gouv.fr   lien vers la source, ouvert au clic ; téléchargement à la fabrication
 www.banatic.interieur.gouv.fr   lien vers la source, ouvert au clic ; téléchargement à la fabrication

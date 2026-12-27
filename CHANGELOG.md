@@ -2,6 +2,10 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.1] — 2026-12-27
+### Ajouté
+- **« Un mot pour l’atelier ? »** en bas de l’outil : une carte postale pour dire un défaut ou une idée, sans compte. Rien de ce qui est saisi dans l’outil ne part avec.
+
 ## [0.8.0] — 2026-12-27
 ### Ajouté
 - **La trace du choix.** Une page Word à signer le jour de la décision : ce que l'outil a conseillé, ce que la collectivité a décidé, et pourquoi. L'outil remplit ce qu'il sait ; il ne répond jamais « suivi » à la place de l'agent.
