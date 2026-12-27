@@ -18,6 +18,8 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 > 🟢 **Utilisable dès maintenant.** Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». L'outil est construit avec l'IA et l'expérience d'une fonctionnaire, 30 ans en collectivité. Il ne remplace ni un expert en marchés, ni un juriste. Les modèles n'ont pas encore été relus par un juriste : pour une vraie consultation, les faire relire avant envoi.
 >
 > Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
+>
+> **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#achat-juste).
 
 ---
 
