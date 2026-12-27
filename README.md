@@ -69,7 +69,7 @@ L'outil connaît déjà les 34 875 communes, les intercommunalités et les syndi
 ![Jamais seul devant une case vide. À gauche, un exemple de cantine montre quoi écrire. À droite, les lignes sont écrites et un conseil s'affiche dessous : trois lignes se mesurent déjà.](images/16-remplir.webp)
 
 - **Un exemple en gris dans chaque case**, adapté à l'achat : un toit, une rue, une cantine, du ménage… Il s'efface à la première lettre et n'entre jamais dans le document.
-- **Un bouton « Bonnes pratiques »** : des conseils courts apparaissent sous les cases, pendant la saisie. Ils viennent de cinq guides publics, avec le nom et la page.
+- **Un bouton « Bonnes pratiques »** : des conseils courts apparaissent sous les cases, pendant la saisie. Ils viennent de six guides publics, avec le nom et la page.
 - **Une case peut rester vide.** Rien n'est bloqué : ce qui manque apparaît en jaune.
 
 ---
@@ -182,7 +182,19 @@ L'outil ne donne pas de chiffre type. Il montre de vrais avis semblables, avec l
 
 Un total TVA comprise n'est jamais proposé comme prix à comparer. Et la comparaison s'enregistre dans un fichier, pour reprendre le lendemain.
 
-Il ne note pas, ne classe pas et n'écarte personne. Une pièce scannée, qu'il ne sait pas lire, est signalée.
+Il calcule la note de prix avec la formule annoncée. Il ne donne ni note globale, ni classement, et n'écarte personne. Une pièce scannée, qu'il ne sait pas lire, est signalée.
+
+### Garder la trace du choix
+
+![À gauche, ce que l'outil a conseillé : demander des devis, compter tous les travaux de la même opération, expliquer pourquoi ne pas prendre le moins cher. À droite, ce que la commune a décidé et pourquoi. Dernière ligne : l'IA proposait 6 semaines, l'agent a modifié en 8.](images/21-trace.webp)
+
+Un choix se défend mieux quand il a été écrit le jour même. L'outil prépare **une page à signer** :
+
+- **Ce qu'il a conseillé, ce que la collectivité a décidé.** Suivre ou non reste libre. Il demande seulement d'écrire pourquoi.
+- **Ce qu'une IA a proposé**, et ce que l'agent en a fait : repris, modifié, écarté.
+- **Ce qui reste ouvert** ce jour-là. Rien n'est coché d'avance, rien n'est caché.
+
+Elle rappelle aussi combien de temps garder le dossier. Cette page aide à expliquer un choix. Elle ne garantit pas de gagner un recours.
 
 ---
 
@@ -251,7 +263,7 @@ Une IA a écrit cet outil, et une IA peut se tromper. Voici ce qui l'en empêche
 
 1. **Chaque règle montre sa preuve.** Le passage officiel est recopié mot à mot. Un clic ouvre le texte complet, passage surligné.
 2. **Un programme contrôle tout avant chaque publication.** Un mot changé dans un passage, un délai absent du texte, une règle sans source : la publication s'arrête.
-3. **Trois relectures contradictoires** ont cherché les fautes, avec l'œil d'un juriste puis d'un acheteur. Elles ont été faites avec une IA. Les erreurs trouvées ont été vérifiées dans les textes, puis corrigées ; les plus graves ont un essai qui les empêche de revenir.
+3. **Quatre relectures contradictoires** ont cherché les fautes, avec l'œil d'un juriste puis d'un acheteur. Elles ont été faites avec une IA. Les erreurs trouvées ont été vérifiées dans les textes, puis corrigées ; les plus graves ont un essai qui les empêche de revenir.
 4. **Sans texte, c'est un conseil.** L'outil écrit alors « Conseil pratique ».
 
 **Ce que cela ne garantit pas.** Le contrôle vérifie que le passage existe et que les chiffres correspondent. Il ne juge pas si l'interprétation est la bonne. **Aucun juriste n'a encore relu l'outil.** Vous l'êtes, ou vous en connaissez un ? [Le carnet de relecture](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/Carnet-de-relecture.html) présente chaque phrase avec son texte, et trois cases à cocher.
@@ -315,9 +327,9 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | 47 007 monuments protégés, 1 059 communes avec un site patrimonial remarquable | Ministère de la Culture |
 | Comptes 2025 : 34 873 communes, 9 075 intercommunalités et syndicats, 10 298 CCAS | Observatoire des finances et de la gestion publique locales |
 | Vacances scolaires | Ministère de l'Éducation nationale |
-| 37 conseils tirés de cinq guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État |
+| 38 conseils tirés de six guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État, direction des affaires juridiques de Bercy |
 | 9 454 codes d'achat | Union européenne |
-| 292 textes officiels, 37 décisions de justice | Légifrance, justice administrative et droit européen, lus avec Libre justice |
+| 296 textes officiels, 39 décisions de justice, 2 avis sur l'accès aux documents | Légifrance, justice administrative, Commission d'accès aux documents administratifs et droit européen, lus avec Libre justice |
 
 **Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 

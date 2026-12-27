@@ -1,7 +1,7 @@
 /* Achat juste — parcours « Comparer » : importer, contrôler les pièces, relire et masquer (RG-06 à RG-09, RG-12, RG-13, RG-20, RG-23, RG-79 à RG-86). */
 'use strict';
 
-function nouvelleComparaison() { return { liens: '', liensNote: '', entreprises: [], suivante: 0, reference: Array.from(crypto.getRandomValues(new Uint8Array(6)), x => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x % 32]).join(''), constats: {}, choix: '', raisons: '', motifs: {}, verifications: [], critere: 0, document: null, date: aujourdhui() }; }
+function nouvelleComparaison() { return { liens: '', liensNote: '', entreprises: [], suivante: 0, reference: Array.from(crypto.getRandomValues(new Uint8Array(6)), x => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x % 32]).join(''), constats: {}, choix: '', raisons: '', motifs: {}, verifications: [], suites: {}, suitesIA: [], critere: 0, document: null, date: aujourdhui() }; }
 const comp = () => { if (!etat.comp.entreprises) etat.comp = nouvelleComparaison(); return etat.comp; };
 const nomEntreprise = e => e.nom || 'Entreprise ' + e.code;
 const criteresAnnonces = () => { const a = etat.achat; if (!Array.isArray(a.criteres) || !a.criteres.length) a.criteres = criteresParDefaut(a); return AJ.trames.criteres(a); };
@@ -119,7 +119,7 @@ function analyserTout() { const c = comp(); c.aRevoir = false; c.entreprises.for
 const aJour = () => { if (comp().aRevoir) analyserTout(); };
 
 /* RG-86 : la comparaison s'enregistre, avec les codes : la réponse d'une IA peut arriver le lendemain. Le fichier contient les offres : il se garde comme elles. */
-const CLES_COMPARAISON = ['liens', 'liensNote', 'suivante', 'reference', 'choix', 'raisons', 'motifs', 'verifications', 'preuvesAvant', 'date', 'constats', 'questions', 'contradictions'], CLES_OFFRE = ['code', 'nom', 'siret', 'source', 'prix', 'prixTexte', 'pieces', 'explications', 'ajouts', 'laisses', 'decisions', 'energie', 'entretien', 'fin'], CLES_DOCUMENT = ['nom', 'alias', 'pages', 'etat', 'sansPages', 'nbPages', 'pagesVides', 'relu'];
+const CLES_COMPARAISON = ['liens', 'liensNote', 'suivante', 'reference', 'choix', 'raisons', 'motifs', 'verifications', 'preuvesAvant', 'date', 'constats', 'questions', 'contradictions', 'suites', 'suitesIA', 'iaNom'], CLES_OFFRE = ['code', 'nom', 'siret', 'source', 'prix', 'prixTexte', 'pieces', 'explications', 'ajouts', 'laisses', 'decisions', 'energie', 'entretien', 'fin'], CLES_DOCUMENT = ['nom', 'alias', 'pages', 'etat', 'sansPages', 'nbPages', 'pagesVides', 'relu'];
 const empreinte = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36) + '.' + t.length; };
 function enregistrerComparaison() {
   aJour(); const c = comp(), garder = (o, cles) => Object.fromEntries(cles.filter(k => o[k] !== undefined).map(k => [k, o[k]]));
@@ -132,7 +132,7 @@ function lireComparaison(texte) {
   // Rien n'est repris tel quel : clés connues, textes, nombres, oui ou non. Un fichier modifié à la main n'ajoute rien d'autre.
   const net = (v, n = 0) => (typeof v === 'string' ? v : typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'boolean' ? v : v == null || n > 4 ? '' : Array.isArray(v) ? v.slice(0, 2000).map(y => net(y, n + 1)) : Object.fromEntries(Object.entries(v).filter(([k]) => !/^(?:__proto__|constructor|prototype)$/.test(k)).slice(0, 2000).map(([k, y]) => [k, net(y, n + 1)]))), prendre = (o, cles) => Object.fromEntries(cles.filter(k => o && o[k] !== undefined).map(k => [k, net(o[k])]));
   const c = { ...nouvelleComparaison(), ...prendre(x.comparaison, CLES_COMPARAISON) }, vus = new Set(), objet = v => (v && typeof v === 'object' && !Array.isArray(v) ? v : {}), liste = v => (Array.isArray(v) ? v : []), texteDe = v => String(v == null ? '' : v);
-  for (const k of ['motifs', 'constats']) c[k] = objet(c[k]); for (const k of ['verifications', 'questions', 'contradictions']) c[k] = liste(c[k]).filter(y => y); c.suivante = Number(c.suivante) || 0;
+  for (const k of ['motifs', 'constats', 'suites']) c[k] = objet(c[k]); for (const k of ['verifications', 'questions', 'contradictions', 'suitesIA']) c[k] = liste(c[k]).filter(y => y); c.suivante = Number(c.suivante) || 0;
   for (const e of x.comparaison.entreprises.slice(0, 200)) {
     const o = prendre(e, CLES_OFFRE); if (!/^[A-Z]{1,2}$/.test(o.code || '') || vus.has(o.code)) return null; vus.add(o.code);
     c.entreprises.push({ groupes: [], ...o, nom: texteDe(o.nom), siret: texteDe(o.siret), prix: typeof o.prix === 'number' ? o.prix : null, prixTexte: texteDe(o.prixTexte), explications: texteDe(o.explications), pieces: objet(o.pieces), decisions: objet(o.decisions), ajouts: liste(o.ajouts).map(texteDe), laisses: liste(o.laisses).map(texteDe), table: AJ.masquage.depuisFichier(e.table),

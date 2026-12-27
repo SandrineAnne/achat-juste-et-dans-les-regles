@@ -2,6 +2,20 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.0] — 2026-12-27
+### Ajouté
+- **La trace du choix.** Une page Word à signer le jour de la décision : ce que l'outil a conseillé, ce que la collectivité a décidé, et pourquoi. L'outil remplit ce qu'il sait ; il ne répond jamais « suivi » à la place de l'agent.
+- **Ce qu'une IA a proposé reste écrit**, même corrigé ou écarté, avec la suite donnée.
+- **Combien de temps garder le dossier** : cinq ans pour les offres, plus longtemps pour le contrat, et jamais de destruction sans l'accord des archives. Dans « Que faire si… ? » : quoi ressortir quand une entreprise conteste, avec une affaire de novembre 2026 où une commune n'avait pas produit son estimation, et quoi masquer quand quelqu'un demande les documents.
+- **Un conseil de plus** pour les achats sur devis, tiré d'une fiche du ministère de l'économie.
+### Corrigé
+- **La note de choix disait toujours « L'analyse a été faite par les agents », même quand une IA avait aidé.** Elle le dit maintenant, avec le nom de l'IA.
+- **Elle disait aussi « L'outil n'a ni noté ni classé les offres ».** C'était inexact : l'outil calcule la note de prix avec la formule annoncée. La phrase est corrigée partout. Il ne donne toujours ni note globale, ni classement.
+- **La note de choix « communicable » montrait le prix des entreprises non retenues.** Avec la formule annoncée, ce prix donne leur note, qui ne se communique qu'à elles (Commission d'accès aux documents administratifs, 26 janvier 2023, n° 20228008). Ces prix y sont maintenant masqués.
+- **Prix bas** : l'outil disait « inférieur à celui des autres ». Il compare en fait au prix médian des autres offres, et le dit.
+### À savoir
+- Une comparaison enregistrée avant cette version s'ouvre toujours. Ce que l'IA avait écrit au départ n'y était pas gardé : la trace le dit.
+
 ## [0.7.0] — 2026-12-23
 ### Ajouté
 - **Peut-on se le permettre ?** Une étape nouvelle dans « Dépenser moins ». Elle montre ce que l'achat pèse dans le budget, qui paie, et ce qu'il coûtera chaque année. Aucun feu vert, aucun feu rouge : la collectivité décide.

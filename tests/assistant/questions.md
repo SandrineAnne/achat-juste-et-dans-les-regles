@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — Achat juste
 
-Version documentée : 0.7.0
+Version documentée : 0.8.0
 
 Une ligne par question, écrite comme un agent la taperait, puis le début du titre de la réponse attendue. Questions écrites par nous : à remplacer par celles des communes pendant les essais.
 
@@ -74,3 +74,7 @@ Une ligne par question, écrite comme un agent la taperait, puis le début du ti
 - est-ce que la commune peut se payer ces travaux → Peut-on se permettre cet achat
 - comment recuperer la tva → Peut-on se permettre cet achat
 - faire un plan de financement → Peut-on se permettre cet achat
+- comment prouver pourquoi on a choisi → À quoi sert la trace du choix
+- le conseil de l'outil n'est pas suivi → À quoi sert la trace du choix
+- je peux jeter un vieux dossier de marché → Combien de temps garder le dossier
+- archiver le marché → Combien de temps garder le dossier

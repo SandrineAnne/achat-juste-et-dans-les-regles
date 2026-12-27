@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.7.0
+Version documentée : 0.8.0
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -64,3 +64,11 @@ Version documentée : 0.7.0
 | 23/12/2026 | L'épargne montrée en mois | « 11 mois d'épargne » se comprend sans connaître les finances locales |
 | 23/12/2026 | FCTVA compté au taux le plus bas | Le budget 2027 est adopté mais pas publié. Se tromper dans ce sens laisse une marge à la collectivité |
 | 23/12/2026 | Le plan n'entre dans la délibération que sur demande | Une délibération engage. L'outil n'y ajoute rien sans un geste de l'agent |
+| 27/12/2026 | La trace du choix est une page à part, à signer | La note de choix explique la décision. La trace dit aussi ce que l'outil et l'IA ont proposé. Mélanger les deux aurait brouillé la note |
+| 27/12/2026 | L'outil ne coche jamais « Suivi » | Une réponse préremplie serait une fausse preuve |
+| 27/12/2026 | Ce qui n'est pas fait est écrit | Une trace qui cache un manque perd sa valeur le jour où elle sert |
+| 27/12/2026 | Durée de conservation : deux articles, pas un | Le premier jet ne citait que cinq ans. Le contrat d'un marché de travaux se garde dix ans après la fin : l'erreur aurait pu faire détruire des pièces utiles |
+| 27/12/2026 | Aucune phrase sur la note de prix et les règles des décisions par algorithme (L. 311-3-1 du CRPA) | Aucune décision trouvée sur leur application aux marchés. Question laissée ouverte, à poser à un juriste |
+| 27/12/2026 | Note communicable : masquer les prix des entreprises non retenues dès que la formule est connue | Avis de la CADA du 26 janvier 2023. Au cas par cas, la commission l'admet parfois ; l'outil prend le parti prudent |
+| 27/12/2026 | Seuil proche : une règle pour les travaux, une autre pour le reste | L'opération de travaux (R. 2121-5) et les achats homogènes (R. 2121-6) ne se comptent pas pareil. Le premier jet citait un seul article pour les deux |
+| 27/12/2026 | « Écrit par la commune » plutôt que « Estimation justifiée » | L'outil ne sait pas si une justification est bonne. Il ne doit pas le laisser croire |

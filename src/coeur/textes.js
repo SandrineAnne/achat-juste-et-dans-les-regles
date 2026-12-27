@@ -805,6 +805,24 @@
   "nota": ""
  },
  {
+  "ref": "R. 2184-12",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729923",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729923/2019-04-01",
+  "texte": "L'acheteur conserve les candidatures et les offres ainsi que les documents relatifs à la procédure de passation pendant une période minimale de cinq ans à compter de la date de signature du marché.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 2184-13",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037729921",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729921/2019-04-01",
+  "texte": "L'acheteur conserve les pièces constitutives du marché pendant une durée minimale de cinq ans pour les marchés de fournitures ou de services et de dix ans pour les marchés de travaux, de maîtrise d'œuvre ou de contrôle technique à compter de la fin de l'exécution du marché.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2185-1",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037729917",
@@ -2092,6 +2110,24 @@
   "nota": ""
  },
  {
+  "ref": "R. 212-14",
+  "code": "Code du patrimoine",
+  "id": "LEGIARTI000042982389",
+  "depuis": "2021-01-02",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982389/2021-01-02",
+  "texte": "La sélection des documents incombe à la personne chargée du contrôle scientifique et technique de l'Etat sur les archives ; toutefois, pour des catégories de documents limitativement définies, des autorisations de sélection et d'élimination peuvent être accordées par celle-ci aux services, établissements et organismes dont proviennent les documents.\nLa personne chargée du contrôle scientifique et technique de l'Etat sur les archives établit les listes des documents dont elle propose l'élimination et les soumet au visa de l'administration d'origine. Toute élimination est interdite sans ce visa.\nLes services, établissements et organismes ne peuvent s'opposer à l'élimination d'archives versées par eux dans les dépôts relevant de la personne chargée du contrôle scientifique et technique de l'Etat sur les archives qu'en raison de nécessités juridiques.\nLorsqu'il n'existe pas de nécessités juridiques justifiant le refus d'élimination, les services, établissements et organismes peuvent reprendre les archives dont l'élimination est proposée.\nCette faculté peut s'exercer dans un délai de trois mois, à l'expiration duquel la personne chargée du contrôle scientifique et technique de l'Etat sur les archives est habilitée à procéder à l'élimination.\nLorsque les services, établissements et organismes désirent éliminer les documents qu'ils jugent inutiles, ils en soumettent la liste au visa de la personne chargée du contrôle scientifique et technique de l'Etat sur les archives. Toute élimination est interdite sans ce visa.\nDans tous les cas, les documents à éliminer sont détruits sous le contrôle technique du service interministériel des archives de France de la direction générale des patrimoines et de l'architecture.",
+  "nota": ""
+ },
+ {
+  "ref": "R. 212-4",
+  "code": "Code du patrimoine",
+  "id": "LEGIARTI000042982422",
+  "depuis": "2021-01-02",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982422/2021-01-02",
+  "texte": "Le contrôle scientifique et technique mentionné à l'article R. 212-3 est exercé sur pièces ou sur place par :\n1° Le service interministériel des archives de France de la direction générale des patrimoines et de l'architecture dans son champ de compétences ;\n2° Les membres du service de l'inspection des patrimoines pour l'ensemble des services et organismes ;\n3° Les chefs des missions des archives et les autres personnels scientifiques et de documentation mis à disposition des services centraux de l'Etat ou des établissements publics nationaux, dans leur ressort ;\n4° Les directeurs des services départementaux d'archives et agents de l'Etat mis à disposition des collectivités territoriales dans la limite de leurs circonscriptions géographiques, sauf en ce qui concerne les services d'archives dont ils ont la direction. En cas de vacance temporaire des fonctions de directeur d'un service départemental d'archives, le contrôle scientifique et technique dans sa circonscription géographique peut être exercé par un agent de l'Etat mis à disposition d'un autre département, désigné par le ministre chargé de la culture.",
+  "nota": ""
+ },
+ {
   "ref": "D. 8222-5",
   "code": "Code du travail",
   "id": "LEGIARTI000046078939",
@@ -3024,6 +3060,50 @@
   "regle": "RG-66",
   "extraits": [
    "à la triple condition qu'elle corresponde à l'objet du marché, que le choix du contenu de la simulation n'ait pas pour effet d'en privilégier un aspect particulier de telle sorte que le critère du prix s'en trouverait dénaturé et que le montant des offres proposées par chaque candidat soit reconstitué en recourant à la même simulation"
+  ]
+ },
+ {
+  "sujet": "Trace de l’analyse",
+  "decision": "Tribunal administratif de Rennes, 26 janvier 2026, n° 2600019",
+  "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA35/DTA_2600019_20260126",
+  "dit": "Recours rejeté : le juge s’est appuyé sur le rapport d’analyse pour vérifier que les notes suivaient les critères annoncés (référé, procédure formalisée)",
+  "regle": "RG-93",
+  "extraits": [
+   "Il ne résulte pas de l’instruction, et notamment du rapport d’analyse des offres, que les notes attribuées aux offres des candidats auraient été déterminées à partir d’autres critères que ceux qui ont été portés à la connaissance des candidats."
+  ]
+ },
+ {
+  "sujet": "Trace de l’estimation",
+  "decision": "Tribunal administratif de Lille, 10 novembre 2026, n° 2402568",
+  "lien": "https://opendata.justice-administrative.fr/recherche/shareFile/TA59/DTA_2402568_20261110",
+  "dit": "La commune n’a pas produit au tribunal les estimations faites avant de lancer ses travaux. Le tribunal retient un manquement sur le choix de la procédure. Il n’annule pas les marchés, déjà exécutés",
+  "regle": "RG-93",
+  "extraits": [
+   "Elle ne produit pas davantage le document contenant l’estimation du montant des travaux réactualisée le 27 janvier 2023, soit quelques jours avant la publication de l’avis d’appel public à la concurrence, dont elle se prévaut. Dans ces conditions, le préfet du Nord est fondé à soutenir que la commune de Bray-Dunes a commis un manquement aux règles de passation des marchés publics en recourant à une procédure adaptée",
+   "Enfin, les marchés ayant été entièrement exécutés à la date du présent jugement, il n’y a pas davantage lieu d’en prononcer la résiliation.",
+   "le préfet s’est fondé sur les mentions du rapport d’analyse des offres transmis par la commune dans le cadre du contrôle de légalité"
+  ]
+ },
+ {
+  "sujet": "Accès aux documents",
+  "decision": "Commission d’accès aux documents administratifs, 18 avril 2024, n° 202401171",
+  "lien": "https://cada.data.gouv.fr/202401171/",
+  "dit": "Une fois le marché signé, toute personne peut demander le rapport d’analyse. Les notes et le classement d’une entreprise non retenue ne se donnent qu’à elle",
+  "regle": "RG-25",
+  "extraits": [
+   "Ce droit de communication, dont bénéficient tant les entreprises non retenues que toute autre personne qui en fait la demande, doit toutefois s'exercer dans le respect du secret des affaires",
+   "les notes et classements des entreprises non retenues ne sont communicables qu'à celles-ci, chacune en ce qui la concerne",
+   "les mentions relatives aux détails techniques et financiers des offres de toutes les entreprises"
+  ]
+ },
+ {
+  "sujet": "Accès aux documents",
+  "decision": "Commission d’accès aux documents administratifs, 26 janvier 2023, n° 20228008",
+  "lien": "https://cada.data.gouv.fr/20228008/",
+  "dit": "Le prix global d’une entreprise non retenue se masque quand la formule connue permet d’en déduire sa note",
+  "regle": "RG-25",
+  "extraits": [
+   "permet de déterminer directement, à partir de l'offre globale de l'ensemble des candidats, la note et le classement obtenus par les candidats non retenus sur le critère du prix, les informations relatives au prix global proposé par ces candidats, figurant dans le rapport d'analyse des offres communiqué aux tiers, à l'attributaire du marché ou aux candidats non retenus, doivent alors être occultées, à l'exception de celles les concernant directement"
   ]
  }
 ]; // nodate : décisions datées

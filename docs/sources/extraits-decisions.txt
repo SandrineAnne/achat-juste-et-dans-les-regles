@@ -95,3 +95,15 @@ doit ainsi être regardé comme entrant dans le champ des marchés ayant pour ob
 inférieur au seuil européen de 750 000 euros soumettant à une procédure formalisée les contrats de la commande publique ayant pour objet de telles prestations
 @@ CETATEXT000054104645
 à la triple condition qu'elle corresponde à l'objet du marché, que le choix du contenu de la simulation n'ait pas pour effet d'en privilégier un aspect particulier de telle sorte que le critère du prix s'en trouverait dénaturé et que le montant des offres proposées par chaque candidat soit reconstitué en recourant à la même simulation
+@@ DTA_2600019_20260126
+Il ne résulte pas de l’instruction, et notamment du rapport d’analyse des offres, que les notes attribuées aux offres des candidats auraient été déterminées à partir d’autres critères que ceux qui ont été portés à la connaissance des candidats.
+@@ DTA_2402568_20261110
+Elle ne produit pas davantage le document contenant l’estimation du montant des travaux réactualisée le 27 janvier 2023, soit quelques jours avant la publication de l’avis d’appel public à la concurrence, dont elle se prévaut. Dans ces conditions, le préfet du Nord est fondé à soutenir que la commune de Bray-Dunes a commis un manquement aux règles de passation des marchés publics en recourant à une procédure adaptée
+Enfin, les marchés ayant été entièrement exécutés à la date du présent jugement, il n’y a pas davantage lieu d’en prononcer la résiliation.
+le préfet s’est fondé sur les mentions du rapport d’analyse des offres transmis par la commune dans le cadre du contrôle de légalité
+@@ 202401171
+Ce droit de communication, dont bénéficient tant les entreprises non retenues que toute autre personne qui en fait la demande, doit toutefois s'exercer dans le respect du secret des affaires
+les notes et classements des entreprises non retenues ne sont communicables qu'à celles-ci, chacune en ce qui la concerne
+les mentions relatives aux détails techniques et financiers des offres de toutes les entreprises
+@@ 20228008
+permet de déterminer directement, à partir de l'offre globale de l'ensemble des candidats, la note et le classement obtenus par les candidats non retenus sur le critère du prix, les informations relatives au prix global proposé par ces candidats, figurant dans le rapport d'analyse des offres communiqué aux tiers, à l'attributaire du marché ou aux candidats non retenus, doivent alors être occultées, à l'exception de celles les concernant directement

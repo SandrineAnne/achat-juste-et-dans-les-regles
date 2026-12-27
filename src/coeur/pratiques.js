@@ -9,6 +9,7 @@
     facture: { nom: 'Bonnes pratiques de facturation et de règlement dans les marchés publics de travaux', qui: 'Observatoire économique de la commande publique', date: 'septembre 2024', lien: 'https://www.economie.gouv.fr/files/files/directions_services/daj/marches_publics/oecp/guide_bonnes_pratiques_facturation/Guide_bonnes_pratiques_facturation_marche_travaux.pdf' },
     prix: { nom: 'Le prix dans les marchés publics', qui: 'Observatoire économique de la commande publique', date: '2023', lien: 'https://www.economie.gouv.fr/files/2024-04/Guide%20prix%202023_20230929-VF.pdf' },
     pme: { nom: 'Faciliter l’accès des TPE/PME à la commande publique', qui: 'Observatoire économique de la commande publique', date: '2019', lien: 'https://www.var.gouv.fr/contenu/telechargement/14743/118176/file/guide_de_bonnes_pratiques-2.pdf' },
+    seuils: { nom: 'Mesures de simplification du droit de la commande publique et rehaussement des seuils', qui: 'Ministère chargé de l’économie, direction des affaires juridiques', date: 'décembre 2025', lien: 'https://www.economie.gouv.fr/files/files/directions_services/daj/media-document/FT_Mesures%20de%20simplification%20du%20droit%20de%20la%20commande%20publique%20et%20rehaussement%20des%20seuils.pdf' },
     sourcing: { nom: 'Le sourcing opérationnel', qui: 'Direction des achats de l’État', date: 'mars 2019, une édition plus récente existe', lien: 'https://daaf.martinique.agriculture.gouv.fr/IMG/pdf/guide_sourcing.pdf' },
   };
   const texte = x => String(x == null ? '' : x).trim(), lignes = x => texte(x).split('\n').filter(l => l.trim()), pluriel = (n, un, des) => n + ' ' + (n > 1 ? des : un);
@@ -46,6 +47,7 @@
     { id: 'methode-avant', ou: ['comparer'], cle: 'prixTexte', t: 'Fixer la façon de noter avant d’ouvrir les offres.', g: 'prix', p: 100 },
     { id: 'separer-prix', ou: ['comparer'], cle: 'constat', t: 'Étudier la qualité à part du prix.', g: 'probite', p: 85 },
     { id: 'analyser-deux', ou: ['comparer'], cle: 'raisons', t: 'Analyser et noter à plusieurs, puis garder la trace des notes.', g: 'probite', p: 85 },
+    { id: 'expliquer-devis', ou: ['comparer'], cle: 'conseils', si: a => a.type === 'devis', t: 'Pouvoir expliquer le choix même sans mise en concurrence : garder les devis, les catalogues regardés et les prix de référence.', g: 'seuils', p: 3 },
     { id: 'demander-absents', ou: ['comparer'], cle: 'choix', t: 'Demander aux entreprises qui ont pris le dossier sans répondre ce qui les a arrêtées.', g: 'probite', p: 82 },
     { id: 'reunion-depart', ou: ['suivre'], cle: 'notification', si: travaux, t: 'Réunir l’entreprise, le maître d’œuvre s’il y en a un et la comptabilité avant le premier jour, pour expliquer les factures.', g: 'facture', p: 5 },
     { id: 'une-personne', ou: ['suivre'], cle: 'entreprise', si: travaux, t: 'Nommer une seule personne pour suivre les paiements.', g: 'facture', p: 5 },
