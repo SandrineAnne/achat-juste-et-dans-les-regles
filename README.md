@@ -17,7 +17,7 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 
 > 🟢 **Utilisable dès maintenant.** Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». L'outil est construit avec l'IA et l'expérience d'une fonctionnaire, 30 ans en collectivité. Il ne remplace ni un expert en marchés, ni un juriste. Les modèles n'ont pas encore été relus par un juriste : pour une vraie consultation, les faire relire avant envoi.
 >
-> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
+> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#achat-juste).
 
@@ -306,7 +306,7 @@ Chaque montant a une date limite. L'outil prévient trois mois avant, puis refus
 
 <details><summary><b>Une adresse ou un achat semble faux</b></summary>
 
-L'outil recopie des sources publiques, qui contiennent parfois des erreurs. [Le signaler ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose), sans aucun nom de personne ni extrait d'offre.
+L'outil recopie des sources publiques, qui contiennent parfois des erreurs. [Le signaler ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose) (compte GitHub gratuit nécessaire), sans aucun nom de personne ni extrait d'offre.
 </details>
 
 <details><summary><b>Peut-on le reprendre pour son territoire ?</b></summary>
@@ -344,7 +344,7 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 - **Essais** : `for t in tests/test_*.js; do node "$t"; done; python3 tests/test_surveillance.py`
 - **Automatismes** (`.github/workflows/`) : contrôle de chaque proposition, publication après acceptation, listes reprises et contrôlées chaque mois, textes officiels comparés chaque semaine.
 - **Pour comprendre** : [les règles de l'outil](SPEC.md) · [les décisions techniques](docs/decisions.md) · [les mises à jour](docs/mise-a-jour.md) · [les composants](docs/composants.md) · [les nouveautés](CHANGELOG.md)
-- **Accessibilité : non conforme.** Aucun audit n'a encore été fait. L'outil est conçu pour le clavier et les lecteurs d'écran ; un blocage se [signale ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose).
+- **Accessibilité : non conforme.** Aucun audit n'a encore été fait. L'outil est conçu pour le clavier et les lecteurs d'écran ; un blocage se [signale ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues/new/choose) (compte GitHub gratuit nécessaire).
 
 </details>
 
