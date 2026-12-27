@@ -1,6 +1,6 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.7.0
+Version documentée : 0.8.0
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
@@ -56,7 +56,7 @@ La surveillance cherche les articles par leur numéro officiel et les nouveaux t
 6. Adapter `seuils.js` ou les trames, ajouter un test, changer le numéro de version, publier à la même adresse.
 
 ## Les guides des bonnes pratiques
-Une fois par an, chercher une nouvelle édition des cinq guides de `src/coeur/pratiques.js`. Pour chaque conseil : ouvrir la page citée, vérifier que le conseil y est toujours, changer la page, la date du guide et `LU_LE`. Le conseil reste écrit avec les mots de l'outil. Première chose à faire : lire l'édition de décembre 2025 du guide du sourçage.
+Une fois par an, chercher une nouvelle édition des six guides de `src/coeur/pratiques.js`. Pour chaque conseil : ouvrir la page citée, vérifier que le conseil y est toujours, changer la page, la date du guide et `LU_LE`. Le conseil reste écrit avec les mots de l'outil. Première chose à faire : lire l'édition de décembre 2025 du guide du sourçage.
 
 ## Les listes embarquées (communes, adresses, codes, achats publiés)
 GitHub s'en charge chaque mois. À faire à la main en janvier, quand l'Insee publie la nouvelle liste des communes : tant que `MILLESIME` n'est pas changé, le contrôle échoue et les anciennes listes restent en ligne.

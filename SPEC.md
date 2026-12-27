@@ -2,7 +2,7 @@
 Statut : prototype à faire essayer par des communes volontaires
 Source : échanges avec l'émettrice du besoin et réactions publiques à un post LinkedIn sur les outils gratuits
 
-En cinq lignes : une commune sans acheteur décrit son achat ; l'outil dit quelle démarche suivre, texte officiel à l'appui, et rédige les documents. Quand les offres arrivent, elle les importe en lot, retrouve les passages utiles critère par critère, choisit et garde une trace. Tout reste sur le poste. L'outil ne note, ne classe et n'écarte personne.
+En cinq lignes : une commune sans acheteur décrit son achat ; l'outil dit quelle démarche suivre, texte officiel à l'appui, et rédige les documents. Quand les offres arrivent, elle les importe en lot, retrouve les passages utiles critère par critère, choisit et garde une trace. Tout reste sur le poste. L'outil calcule la note de prix avec la formule annoncée ; il ne donne ni note globale, ni classement, et n'écarte personne.
 
 ## 1. Le besoin en une phrase
 Acheter dans les règles et savoir l'expliquer, sans service des marchés.
@@ -53,7 +53,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-22 — Les vérifications avant accord (délégation, crédits, écrit, attestations, recours) sont rappelées et tracées.
 - RG-23 — Les liens avec les entreprises sont déclarés avant l'import.
 - RG-24 — Un constat ne se valide qu'avec un passage réellement présent dans l'offre.
-- RG-25 — La note communicable ne contient ni prix unitaires ni détail technique.
+- RG-25 — La note communicable ne contient ni prix unitaires ni détail technique. Si la formule de prix est connue, elle masque aussi le prix des entreprises non retenues : il donnerait leur note.
 - RG-26 — Le courrier de rejet donne les raisons, l'entreprise retenue et le tribunal.
 - RG-27 — L'acheteur se choisit dans la liste officielle ; ce que la source ne donne pas reste à compléter. Une saisie de l'agent n'est jamais remplacée.
 - RG-28 — Une compétence confiée à un groupement est signalée, avec sa source ; l'outil ne conclut pas.
@@ -132,6 +132,11 @@ Comparer, masquer, remettre les noms :
 - RG-90 — Chaque année ensuite : entretien, personnel, économies et échéance. Une case vide reste « à compléter » ; zéro est une réponse. Une dépense courante se compare au contrat qu'elle remplace.
 - RG-91 — L'outil donne des ordres de grandeur. Il n'affiche ni note, ni feu, ni « oui » ou « non ». Le plan n'entre dans la délibération que si l'agent coche la case ; si le prix retenu diffère de l'estimation, il est à refaire.
 - RG-92 — L'étape est proposée quand l'achat atteint un dixième de l'équipement d'une année ordinaire ou de l'épargne d'une année. C'est un choix de l'outil, pas une règle.
+- RG-93 — « La trace du choix » reprend chaque conseil affiché (démarche, montant proche du seuil, prix bas, prix plus bas non retenu, prix au-dessus du seuil) et la suite donnée. Sans réponse de l'agent, la case reste « à compléter ». L'outil ne répond jamais à sa place.
+- RG-94 — Ce qu'une IA a proposé reste dans la trace : constats, contradictions, questions, avec la suite donnée (repris, modifié, pas validé, écarté). Si la réponse d'une IA est reprise deux fois, la dernière compte.
+- RG-95 — Les constats non validés et les vérifications non cochées le jour du choix sont listés, avec une raison demandée. L'écran prévient : un juge, le préfet ou toute personne qui le demande pourra lire ce document. Les réponses entrent dans le fichier de comparaison ; un fichier d'une version d'avant s'ouvre toujours.
+- RG-96 — Un document ne dit jamais « sans IA » ni « sans note » par défaut : il dit si une IA a aidé, laquelle, et si la note de prix a été calculée.
+- RG-97 — La trace rappelle deux durées de conservation, avec deux points de départ : offres et procédure (R. 2184-12), contrat et ses pièces (R. 2184-13). Ensuite, l'accord des archives est nécessaire (R. 212-14 du code du patrimoine).
 
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
@@ -185,6 +190,11 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-30 (RG-89) — 80 000 € d'aides pour 100 000 € HT : rien à signaler. 80 001 € : l'outil prévient.
 - CA-31 (RG-87) — Les recettes 2025 d'Orléans affichées sont celles publiées, à l'euro près.
 - CA-32 (RG-91) — Sans la case cochée, la délibération ne parle pas du plan de financement.
+- CA-33 (RG-93) — Sans réponse à « Conseil suivi ? », la trace affiche « À COMPLÉTER » et le téléchargement prévient.
+- CA-34 (RG-94) — Une proposition « 6 semaines » changée en « 8 semaines » se lit dans la trace avec les deux valeurs.
+- CA-35 (RG-95) — Comparaison enregistrée puis rouverte : la trace est identique, au mot près.
+- CA-36 (RG-96) — Aucune IA utilisée : la note de choix n'en parle pas, et la trace dit qu'aucune proposition n'a été reprise.
+- CA-37 (RG-25) — Formule de prix annoncée : la note communicable masque le prix des entreprises non retenues. Sans points sur le prix, il reste visible.
 
 ## 9. Hors périmètre
 Procédures formalisées, maîtrise d'œuvre, documents propres aux achats innovants, aux petits lots dispensés et aux entités adjudicatrices (eau, énergie, transports : l'outil les signale), collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, accord-cadre, plusieurs lots dans un même travail, lecture optique des scans, notation automatique.

@@ -45,6 +45,7 @@ def lire(dossier):
         elif d.get('id') in JOURNAL: r['jo'][d['id']] = d
         elif d.get('id') in JOURNAL_PARTS: r['parts'][d['id']] = d
         elif 'ecli' in d and d.get('id'): r['decisions'][d['id']] = {**d, 'full_text': d.get('full_text') or d.get('texte') or ''}
+        elif d.get('source_id') == 'cada': r['decisions'][d['doc_id']] = {**d, 'full_text': d['contenu']}
         elif d.get('source_id') == 'ce_avis': r['decisions'][d['doc_id']] = {**d, 'numero': d['numero_officiel'], 'full_text': max((x for x in d.values() if isinstance(x, str)), key=len)}
         elif d.get('textes_d_origine'):
             r['citations'] += [(nu(d['passage']), t['id']) for t in d['textes_d_origine'] if t['correspondance'] == 100]
@@ -106,7 +107,7 @@ def jurisprudence(r):
         ident, *lignes = bloc.strip().split('\n'); passages[ident] = lignes
     for ligne in open('docs/sources/jurisprudence.txt', encoding='utf8'):
         sujet, nom, lien, dit, regle = ligne.rstrip('\n').split('|')
-        ident = lien.rsplit('/', 1)[1].rsplit('%7C', 1)[-1]; d = r['decisions'].get(ident)
+        ident = lien.rstrip('/').rsplit('/', 1)[1].rsplit('%7C', 1)[-1]; d = r['decisions'].get(ident)
         if not d: arret(f'{nom} : décision jamais lue')
         j, m, a = re.search(r', (\d+)\w* (\w+) (\d{4}), n° ', nom).groups()
         date = f'{a}-{MOIS[m]:02d}-{int(j):02d}'; num = nom.split('n° ')[1]

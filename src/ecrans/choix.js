@@ -1,4 +1,4 @@
-/* Achat juste — comparer et choisir (RG-09 à RG-11, RG-17 à RG-19, RG-22, RG-24 à RG-26). L'outil ne note pas, ne classe pas, n'écarte pas. */
+/* Achat juste — comparer et choisir (RG-09 à RG-11, RG-17 à RG-19, RG-22, RG-24 à RG-26). L'outil calcule la note de prix annoncée ; il ne donne ni note globale, ni classement, et n'écarte personne. */
 'use strict';
 const constatDe = (e, nomCritere) => { const c = comp().constats; c[e.code] = c[e.code] || {}; return (c[e.code][nomCritere] = c[e.code][nomCritere] || { constat: '', citation: '', document: '', page: '', valide: false, source: '' }); };
 
@@ -52,7 +52,7 @@ function vuePrix(critere, dessiner) {
       reperes.length ? el('div', {}, el('span', { class: 'aide' }, reperes.some(x => !x.ttc) ? 'Totaux trouvés dans l’offre. Prenez le total hors taxes :' : 'Seul un total avec TVA a été trouvé. Chercher le total hors taxes dans l’offre, ou le demander :'), el('ul', { class: 'liste-simple' }, reperes.map(x => el('li', {}, x.ttc ? el('span', { class: 'ttc' }, x.ligne + ' (avec TVA, à ne pas reprendre)') : el('button', { type: 'button', class: 'lien', onclick: () => { poser(P.afficher(x.montant)); dessiner(); } }, x.ligne), el('span', { class: 'meta' }, ' ' + x.ou + (x.ttc || x.ht ? '' : '. HT ou TTC ? À vérifier.')))))) : null,
       complet ? el('div', {}, el('span', { class: 'aide' }, 'Coût complet, annoncé dans le dossier :'), champ(e, 'energie', 'Énergie par an, en kWh', { exemple: AJ.exemples.OFFRE.energie, type: 'number', apres: differer(dessiner, 900) }), champ(e, 'entretien', 'Entretien et consommables par an', { exemple: AJ.exemples.OFFRE.entretien, type: 'number', apres: differer(dessiner, 900) }), champ(e, 'fin', 'Reprise ou élimination à la fin', { exemple: AJ.exemples.OFFRE.fin, type: 'number', apres: differer(dessiner, 900) }), e.prix != null ? el('p', {}, 'Coût sur ' + (etat.achat.coutAnnees || '…') + ' ans : ', el('strong', {}, P.afficher(cout(e)))) : null) : null,
       notes && notes[i] != null ? el('p', {}, el('strong', {}, notes[i].toLocaleString('fr-FR') + ' points sur ' + critere.points)) : null,
-      bas[i] ? el('div', { class: 'message' }, el('p', {}, 'Prix inférieur de ' + bas[i].ecart + ' % à celui des autres. Un écart ne suffit pas à écarter une offre : demandez des explications. ', refBouton('L. 2152-6')), champ(e, 'explications', 'Réponse de l’entreprise', { exemple: AJ.exemples.OFFRE.explications, lignes: 2 })) : null);
+      bas[i] ? el('div', { class: 'message' }, el('p', {}, 'Prix inférieur de ' + bas[i].ecart + '\u00a0% au prix médian des autres offres. Un écart ne suffit pas à écarter une offre : demandez des explications. ', refBouton('L. 2152-6')), champ(e, 'explications', 'Réponse de l’entreprise', { exemple: AJ.exemples.OFFRE.explications, lignes: 2 })) : null);
   };
   return [el('p', {}, RAPPEL_PRIX + (notes ? (complet ? ' La note suit la formule annoncée : (coût complet le plus bas ÷ coût complet de l’offre) × ' : ' La note suit la formule annoncée : (prix le plus bas ÷ prix de l’offre) × ') + critere.points + '.' : '')), barresPrix(c), el('div', { class: 'colonnes', 'data-tuto': 'comparaison' }, c.entreprises.map(carte)),
     el('p', { class: 'meta' }, 'Le repère de 30 % utilisé pour signaler un prix bas est un choix de l’outil, pas un seuil légal.')].filter(Boolean);
@@ -179,7 +179,8 @@ function reprendreConstat(x) {
   const e = comp().entreprises.find(y => y.code === x.entreprise), k = constatDe(e, x.critere);
   if (k.valide) return false; // ce que l'agent a validé n'est jamais remplacé
   const rien = /^\W*rien trouv/i.test(x.constat), ou = situerReel(e, x);
-  Object.assign(k, { constat: rien ? '' : remettreNoms(x.constat).texte, ...ou, valide: false, absent: false, source: 'ia', rien, retrouvee: Boolean(ou.document), chiffres: x.chiffres || [] }); return true;
+  const constat = rien ? '' : remettreNoms(x.constat).texte;
+  Object.assign(k, { constat, ...ou, valide: false, absent: false, source: 'ia', rien, retrouvee: Boolean(ou.document), chiffres: x.chiffres || [], propose: { constat, citation: ou.citation || '' } }); return true; // RG-94 : la proposition reste, même corrigée
 }
 
 // ——— Contradictions relevées et questions aux entreprises (RG-40) ———
@@ -188,9 +189,11 @@ function reprendreRetours(r) {
   // Les réponses s'ajoutent : une entreprise après l'autre, ou la suite d'une réponse coupée.
   const nouvelles = r.contradictions.map(x => { const e = de(x.entreprise), p = x.passages.map(y => situerReel(e, y)); return { ...x, constat: clair(e, x.constat), passages: p, etat: p.every(y => y.document) && AJ.ia.nu(p[0].citation) !== AJ.ia.nu(p[1].citation) ? 'retrouvee' : 'a-verifier' }; }), cle = k => k.entreprise + AJ.ia.nu(k.passages.map(p => p.citation).join('|'));
   const deja = c.contradictions || []; c.contradictions = deja.concat(nouvelles.filter(x => !deja.some(y => cle(y) === cle(x))));
-  for (const x of r.questions) { const t = clair(de(x.entreprise), x.question); if (!questionsDe(c).some(q => q.code === x.entreprise && q.texte === t)) c.questions.push({ code: x.entreprise, texte: t, raison: clair(de(x.entreprise), x.raison), garder: false }); }
+  for (const x of r.questions) { const t = clair(de(x.entreprise), x.question); if (!questionsDe(c).some(q => q.code === x.entreprise && q.texte === t)) c.questions.push({ code: x.entreprise, texte: t, raison: clair(de(x.entreprise), x.raison), garder: false, ia: true, propose: t }); }
 }
 const questionsDe = c => (c.questions = c.questions || []);
+// RG-94 : une proposition de l'IA écartée ou posée laisse une ligne dans la trace.
+const suiteIA = (quoi, entreprise, texte, suite) => { const c = comp(); (c.suitesIA = c.suitesIA || []).push({ quoi, entreprise, texte, suite }); };
 function blocRetours() {
   const c = comp(), zone = el('section', { 'data-tuto': 'questions' }), docs = el('div');
   const passage = (e, p) => el('div', {}, el('blockquote', {}, p.citation || 'Passage absent'), el('p', { class: 'meta' }, p.document ? [p.document + ((e.documents.find(d => d.nom === p.document) || {}).sansPages ? '. ' : ', page ' + p.page + '. '), el('button', { type: 'button', class: 'lien', onclick: () => voirDansLOffre(p, e) }, 'Voir dans l’offre')] : 'Passage non retrouvé dans l’offre.'));
@@ -198,8 +201,8 @@ function blocRetours() {
     const Q = questionsDe(c), de = code => c.entreprises.find(e => e.code === code), K = (c.contradictions || []).filter(k => de(k.entreprise)); vider(docs);
     vider(zone).append(el('h2', {}, 'À faire préciser'), el('p', {}, 'Une question aide à comprendre une offre, jamais à la changer. Les entreprises restent traitées de la même façon. ', refBouton('L. 3')));
     if (K.length) zone.append(el('h3', {}, 'Contradictions proposées par l’IA'), el('div', { class: 'colonnes' }, K.map(k => el('section', { class: 'carte' }, el('h4', {}, nomEntreprise(de(k.entreprise))), el('p', {}, k.constat), el('p', { class: 'etat ' + (k.etat === 'retrouvee' ? 'ok' : 'ko') }, k.etat === 'retrouvee' ? 'Les deux passages existent dans l’offre.' : 'Un passage manque : à vérifier dans l’offre.'), k.passages.map(p => passage(de(k.entreprise), p)),
-      el('div', { class: 'actions' }, k.etat === 'retrouvee' ? el('button', { type: 'button', class: 'second', onclick: () => { Q.push({ code: k.entreprise, texte: 'Votre offre indique « ' + k.passages[0].citation + ' », puis « ' + k.passages[1].citation + ' ». Quelle information est exacte ?', raison: '', garder: true }); c.contradictions = c.contradictions.filter(y => y !== k); zone.dessiner(); } }, 'En faire une question') : null, el('button', { type: 'button', class: 'lien', onclick: () => { c.contradictions = c.contradictions.filter(y => y !== k); zone.dessiner(); } }, 'Écarter'))))));
-    if (Q.length) zone.append(el('ul', { class: 'liste-simple questions' }, Q.filter(q => de(q.code)).map((q, i) => { const id = 'question' + i, t = el('textarea', { id, rows: 2, oninput: () => { q.texte = t.value; } }); t.value = q.texte; return el('li', { class: 'carte' }, el('label', { for: id }, 'Question à ' + nomEntreprise(de(q.code))), t, q.raison ? el('p', { class: 'meta' }, 'Pourquoi : ' + q.raison) : null, caseACocher('La poser', q.garder, x => { q.garder = x; bouton(); }), el('button', { type: 'button', class: 'lien', onclick: () => { Q.splice(Q.indexOf(q), 1); zone.dessiner(); } }, 'Retirer', el('span', { class: 'cache' }, ' cette question'))); })));
+      el('div', { class: 'actions' }, k.etat === 'retrouvee' ? el('button', { type: 'button', class: 'second', onclick: () => { suiteIA('contradiction', k.entreprise, k.constat, 'Transformée en question'); Q.push({ code: k.entreprise, texte: 'Votre offre indique « ' + k.passages[0].citation + ' », puis « ' + k.passages[1].citation + ' ». Quelle information est exacte ?', raison: '', garder: true }); c.contradictions = c.contradictions.filter(y => y !== k); zone.dessiner(); } }, 'En faire une question') : null, el('button', { type: 'button', class: 'lien', onclick: () => { suiteIA('contradiction', k.entreprise, k.constat, 'Écartée par l’agent'); c.contradictions = c.contradictions.filter(y => y !== k); zone.dessiner(); } }, 'Écarter'))))));
+    if (Q.length) zone.append(el('ul', { class: 'liste-simple questions' }, Q.filter(q => de(q.code)).map((q, i) => { const id = 'question' + i, t = el('textarea', { id, rows: 2, oninput: () => { q.texte = t.value; } }); t.value = q.texte; return el('li', { class: 'carte' }, el('label', { for: id }, 'Question à ' + nomEntreprise(de(q.code))), t, q.raison ? el('p', { class: 'meta' }, 'Pourquoi : ' + q.raison) : null, caseACocher('La poser', q.garder, x => { q.garder = x; bouton(); }), el('button', { type: 'button', class: 'lien', onclick: () => { if (q.ia) suiteIA('question', q.code, q.propose || q.texte, 'Retirée par l’agent'); Q.splice(Q.indexOf(q), 1); zone.dessiner(); } }, 'Retirer', el('span', { class: 'cache' }, ' cette question'))); })));
     zone.append(el('div', { class: 'actions' }, c.entreprises.map(e => el('button', { type: 'button', class: 'second', onclick: () => { Q.push({ code: e.code, texte: '', raison: '', garder: true }); zone.dessiner(); const l = zone.querySelectorAll('textarea'); l[l.length - 1].focus(); } }, 'Une question à ' + nomEntreprise(e)))), actions, docs); bouton();
   };
   const lettres = () => c.entreprises.map(e => [e, questionsDe(c).filter(q => q.code === e.code && q.garder && q.texte.trim()).map(q => q.texte.trim())]).filter(x => x[1].length);
@@ -224,29 +227,53 @@ const verificationsDuChoix = () => { const a = etat.achat, travaux = a.nature ==
 function ecranChoix(m) {
   const c = comp(), a = etat.achat;
   m.append(el('h1', {}, 'Choisir et garder la trace')); if (c.entreprises.length) aJour();
-  textesDeLEtape(['L. 2152-7', 'R. 2181-1', 'R. 2181-2', 'R. 2182-4', ...(etat.achat.genre && etat.achat.genre !== 'commune' ? [delegation()[1]] : ['L. 2122-22', 'L. 2122-21-1']), 'Arrêté du 22/12/2022, art. 1', 'L. 551-1', 'L. 551-4', 'R. 312-11', 'L. 311-6']);
+  textesDeLEtape(['L. 2152-7', 'R. 2181-1', 'R. 2181-2', 'R. 2182-4', ...(etat.achat.genre && etat.achat.genre !== 'commune' ? [delegation()[1]] : ['L. 2122-22', 'L. 2122-21-1']), 'Arrêté du 22/12/2022, art. 1', 'L. 551-1', 'L. 551-4', 'R. 312-11', 'L. 311-1', 'L. 311-6', 'R. 2184-12', 'R. 2184-13', 'R. 212-14']);
   if (sansOffre(m)) return;
   actualiserDemarche();
-  const restants = c.entreprises.flatMap(e => criteresAnnonces().filter(x => !x.prix && !constatDe(e, x.nom).valide).map(x => nomEntreprise(e) + ' : ' + x.nom)), docs = el('div');
+  const restants = constatsRestants(), docs = el('div');
   const maj = () => { vider(docs).append(el('h2', {}, 'Les documents'), zoneDocuments(documentsDuChoix())); };
   if (restants.length) m.append(el('div', { class: 'message' }, el('strong', {}, 'Constats non validés'), el('ul', {}, restants.map(x => el('li', {}, x))), 'La note de choix les indiquera comme non validés.'));
   if (c.choix && etat.suivi.entreprise && etat.suivi.entreprise !== c.choix && !etat.suivi.notification) etat.suivi.entreprise = etat.suivi.montant = '';
   if (a.direct == null) a.direct = '';
   mettre(m, el('p', { class: 'chapo' }, 'La décision revient à la collectivité. L’outil garde seulement ce qui permettra de l’expliquer.'),
     champ(c, 'choix', 'Entreprise retenue', { choix: [['', 'Choisir…']].concat(c.entreprises.map(e => [nomEntreprise(e), nomEntreprise(e)])), apres: () => afficherEtape(false) }),
-    champ(c, 'raisons', 'Pourquoi elle, au regard des critères annoncés', { exemple: AJ.exemples.CHOIX.raisons, lignes: 4 }), ...c.entreprises.filter(e => c.choix && nomEntreprise(e) !== c.choix).map(e => el('div', { 'data-cle': c.motifs[e.code] ? null : 'motif' }, champ(c.motifs, e.code, 'Pourquoi pas ' + nomEntreprise(e), { exemple: AJ.exemples.CHOIX.motif, lignes: 2 }))), ...[
+    champ(c, 'raisons', 'Pourquoi elle, au regard des critères annoncés', { exemple: AJ.exemples.CHOIX.raisons, lignes: 4, apres: revoirConseils }), ...c.entreprises.filter(e => c.choix && nomEntreprise(e) !== c.choix).map(e => el('div', { 'data-cle': c.motifs[e.code] ? null : 'motif' }, champ(c.motifs, e.code, 'Pourquoi pas ' + nomEntreprise(e), { exemple: AJ.exemples.CHOIX.motif, lignes: 2 }))), ...[
     a.signataire ? null : champ(a, 'signataire', 'Signataire'), a.type === 'consultation' && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : null].filter(Boolean),
     a.type === 'consultation' ? boutonsRadio(a, 'direct', 'Comment ce marché est-il conclu ?', [['', 'Après la mise en concurrence'], ['sans-offre', 'Directement : aucune offre n’était arrivée'], ['urgence', 'Directement : urgence imprévisible']], () => afficherEtape(false)) : null, a.type === 'consultation' && a.direct === 'urgence' ? champ(a, 'urgence', 'Quel événement extérieur et imprévisible ?', { lignes: 2 }) : null, a.type === 'consultation' && a.direct ? el('p', { class: 'aide' }, 'La délibération et la décision citeront ce texte. ', refBouton(a.direct === 'urgence' ? 'R. 2122-1' : 'R. 2122-2')) : null,
     el('h2', {}, 'Avant de donner l’accord'), el('p', {}, 'Un devis accepté, même par courriel, engage la collectivité. À vérifier d’abord, car après la signature il est trop tard pour changer d’entreprise :'), champ(c, 'preuvesAvant', 'Preuves de l’entreprise retenue attendues avant le', { type: 'date', aide: 'La lettre est prête dans les documents : « Demande de preuves avant signature ».' }),
-    el('div', { 'data-tuto': 'verifications', 'data-cle': 'verifications' }, verificationsDuChoix().map(([t, r]) => el('div', { class: 'verif' }, caseACocher(t, c.verifications.includes(t), x => { c.verifications = x ? c.verifications.concat(t) : c.verifications.filter(y => y !== t); }), r ? refBouton(r) : null))),
-    el('h2', {}, 'La décision'), blocDecideur(() => afficherEtape(false)), a.decideur && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : '',
+    el('div', { 'data-tuto': 'verifications', 'data-cle': 'verifications' }, verificationsDuChoix().map(([t, r]) => el('div', { class: 'verif' }, caseACocher(t, c.verifications.includes(t), x => { c.verifications = x ? c.verifications.concat(t) : c.verifications.filter(y => y !== t); revoirConseils(); }), r ? refBouton(r) : null))),
+    blocConseils(), el('h2', {}, 'La décision'), blocDecideur(() => afficherEtape(false)), a.decideur && !a.tribunal ? champ(a, 'tribunal', 'Tribunal administratif du lieu d’exécution') : '',
     el('div', { class: 'actions' }, el('button', { type: 'button', class: 'bouton', onclick: () => { maj(); docs.scrollIntoView(); } }, 'Préparer les documents'), c.choix ? el('button', { type: 'button', class: 'second', onclick: () => allerA('suivre', 0) }, 'Contrat signé : passer au suivi') : null), docs, barreEnregistrer());
+}
+// Ce que la trace et la note ont besoin de savoir, avec les vrais noms.
+const constatsRestants = () => comp().entreprises.flatMap(e => criteresAnnonces().filter(x => !x.prix && !constatDe(e, x.nom).valide).map(x => nomEntreprise(e) + ', ' + x.nom));
+const verifsRestantes = () => verificationsDuChoix().map(y => y[0]).filter(t => !comp().verifications.includes(t));
+const pourTrace = () => { const c = comp(); return { ...c, entreprises: c.entreprises.map(e => ({ ...e, nom: nomEntreprise(e) })), liens: c.liens === 'lien' ? c.liensNote : c.liens, restants: constatsRestants(), nonCochees: verifsRestantes() }; };
+const revoirConseils = () => { const z = $('contenu').querySelector('.trace-choix'); if (z) z.redessiner(); };
+/* RG-93, RG-95 : à gauche ce que l'outil a conseillé, à droite ce que l'agent dit avoir fait. Rien n'est coché d'avance. */
+function blocConseils() {
+  const c = comp(), zone = el('section', { class: 'trace-choix', 'data-tuto': 'conseils', 'data-cle': 'conseils' }), ex = AJ.exemples.CHOIX; c.suites = c.suites || {};
+  const versPrix = () => { c.critere = Math.max(0, criteresAnnonces().findIndex(k => k.prix)); allerA('comparer', 3); };
+  const decision = x => x.choix ? [boutonsRadio(c.suites, x.cle, 'Conseil suivi ?', [['oui', 'Oui'], ['non', 'Non']], dessiner), c.suites[x.cle] === 'non' || (x.cle === 'proche' && c.suites.proche) ? champ(c.suites, x.cle + 'Pourquoi', x.cle === 'demarche' ? 'Qu’a-t-on fait à la place, et pourquoi\u00a0?' : c.suites[x.cle] === 'oui' ? 'Qu’a-t-on trouvé\u00a0? (facultatif)' : 'Pourquoi\u00a0?', { exemple: x.type && x.type !== 'devis' ? '' : ex[x.cle + 'Pourquoi'], lignes: 2 }) : null,
+    c.suites[x.cle] === 'non' && x.type && x.type !== 'devis' ? el('p', { class: 'message' }, 'La dispense de mise en concurrence s’arrête au seuil. Demander un avis juridique avant de signer. ', refBouton('R. 2122-8')) : null]
+    : x.pourquoi ? [el('p', {}, compte(x.nombre, 'point reste ouvert', 'points restent ouverts') + '.'), champ(c.suites, x.pourquoi, 'Si l’on signe quand même : pourquoi ?', { exemple: ex[x.pourquoi], lignes: 2 })]
+      : x.champ === 'justification' ? champ(etat.achat, 'justification', 'Comment le montant a-t-il été estimé ?', { lignes: 2 })
+        : x.suite ? el('p', { class: 'etat ok' }, x.suite) : x.champ === 'explications' ? el('button', { type: 'button', class: 'lien', onclick: versPrix }, 'Écrire la réponse de l’entreprise') : el('p', {}, 'À écrire plus haut, dans «\u00a0Pourquoi elle\u00a0».');
+  function dessiner() {
+    const tenait = document.activeElement && zone.contains(document.activeElement) ? [document.activeElement.dataset.cle, document.activeElement.value] : null;
+    mettre(vider(zone), el('h2', {}, 'L’outil a conseillé, la collectivité a décidé'), el('p', {}, 'Dire ici ce qui a été fait. Ces lignes entrent dans le document « La trace du choix », utile le jour où l’achat est contesté.'),
+      el('ul', { class: 'liste-simple' }, AJ.trace.conseils(etat.achat, pourTrace()).map(x => el('li', { class: 'carte face' }, el('div', {}, el('h3', {}, x.sujet), el('p', {}, x.conseil + ' ', x.ref ? refBouton(x.ref) : null)), el('div', { class: 'suite-donnee' }, decision(x))))),
+      AJ.trace.aideIA(c) ? champ(c, 'iaNom', 'Quelle IA a aidé ?', { exemple: ex.iaNom, aide: 'Son nom et la date. La note de choix dira aussi qu’elle a aidé.', comble: 'nom de l’IA utilisée' }) : null,
+      el('p', { class: 'aide' }, 'Une fois le marché signé, un juge, le préfet ou toute personne qui le demande pourra lire ce document. Régler d’abord les points ouverts, puis écrire des faits, sans jugement sur une personne. ', refBouton('L. 311-1')), el('p', { class: 'aide' }, AJ.trace.aGarder(etat.achat) + '. ', refBouton('R. 2184-12'), ' ', refBouton('R. 2184-13')));
+    if (tenait) { const n = [...zone.querySelectorAll('[data-cle="' + tenait[0] + '"]')].find(k => k.value === tenait[1]); if (n) n.focus(); }
+  }
+  dessiner(); zone.redessiner = dessiner; return zone;
 }
 function documentsDuChoix() {
   const c = comp(), a = etat.achat, entreprises = c.entreprises.map(e => ({ ...e, nom: nomEntreprise(e) })), R = AJ.trace;
-  const x = { ...c, entreprises, liens: c.liens === 'lien' ? c.liensNote : c.liens }, bas = AJ.prix.prixAExpliquer(entreprises.map(e => e.prix));
+  const x = pourTrace(), bas = AJ.prix.prixAExpliquer(entreprises.map(e => e.prix));
   const v = verificationsDuChoix().map(y => y[0]), Q = AJ.deliberation, decision = { apres: [Q.deliberationApres(a, x)], avant: [], delegation: [Q.decision(a, x)] }[a.decideur] || [];
-  return [Q.pageDecider(a, x, { restantes: v.filter(t => !c.verifications.includes(t)) }), ...decision, R.noteDeChoix(a, x, 'interne'), R.noteDeChoix(a, x, 'communicable'), R.courrierPressenti(a, x), ...(a.type === 'consultation' ? [] : [R.courrierAccord(a, x)]), ...entreprises.filter(e => c.choix && e.nom !== c.choix).map(e => R.courrierRefus(a, x, e)), ...entreprises.filter((e, i) => bas[i]).map(e => R.demandeExplications(a, e)),
+  return [Q.pageDecider(a, x, { restantes: v.filter(t => !c.verifications.includes(t)) }), ...decision, R.traceDuChoix(a, x), R.noteDeChoix(a, x, 'interne'), R.noteDeChoix(a, x, 'communicable'), R.courrierPressenti(a, x), ...(a.type === 'consultation' ? [] : [R.courrierAccord(a, x)]), ...entreprises.filter(e => c.choix && e.nom !== c.choix).map(e => R.courrierRefus(a, x, e)), ...entreprises.filter((e, i) => bas[i]).map(e => R.demandeExplications(a, e)),
     // RG-33 : seuils de publication de l'article R. 2196-1
     ...(a.total >= AJ.regles.n('donnees') || (a.type === 'devis' && a.total >= AJ.regles.n('donneesSansConcurrence')) ? [AJ.donnees.donneesEssentielles(a, x)] : [])];
 }

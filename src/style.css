@@ -357,3 +357,8 @@ mark{background:#ffe98a;color:inherit;padding:.05em 0}
 .plan-legende{list-style:none;padding:0;margin:0 0 1.2rem;max-width:42rem}.plan-legende li{display:grid;grid-template-columns:1.3rem minmax(0,1fr) auto;gap:.7rem;align-items:center;padding:.28rem 0}.plan-legende i{width:1.3rem;height:1.3rem;border:1.5px solid var(--encre)}.plan-legende strong{font-variant-numeric:tabular-nums}
 @media (max-width:52rem){.aide-ligne{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.aide-ligne>.champ:first-child{grid-column:1/-1}.aide-ligne>.lien{grid-column:1/-1;justify-self:start;margin:0 0 1rem}.trio{grid-template-columns:minmax(0,1fr)}.comptes>div{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.plan-barre i{transition:none}}
+
+/* La trace du choix : le conseil de l'outil à gauche, la décision de la collectivité à droite. */
+.trace-choix{margin:2.6rem 0 0}.trace-choix ul{padding:0;margin:1.2rem 0;max-width:none}.trace-choix li.face{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0;margin:0 0 .9rem}
+.face>div{padding:1.1rem 1.3rem}.face>.suite-donnee{border-left:4px solid var(--jaune);background:var(--fond)}.trace-choix .face .suite-donnee{font-size:1.05rem}.face p,.face .champ{margin:.2rem 0 .5rem}.face .champ:last-child{margin-bottom:0}.face textarea{width:100%}
+@media (max-width:52rem){.trace-choix li.face{grid-template-columns:minmax(0,1fr)}.face>.suite-donnee{border-left:0;border-top:4px solid var(--jaune)}}

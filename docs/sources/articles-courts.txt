@@ -311,3 +311,7 @@ Les conditions d'application ou d'exemption, selon la nature de l'opération env
 @@ CGCT|L1611-9|LEGIARTI000031022130|2015-08-01
 Pour toute opération exceptionnelle d'investissement dont le montant est supérieur à un seuil fixé par décret en fonction de la catégorie et de la population de la collectivité ou de l'établissement, l'exécutif d'une collectivité territoriale ou d'un groupement de collectivités territoriales présente à son assemblée délibérante une étude relative à l'impact pluriannuel de cette opération sur les dépenses de fonctionnement.
 La délibération du département ou de la région tendant à attribuer une subvention d'investissement à une opération décidée ou subventionnée par une collectivité territoriale ou un groupement de collectivités territoriales s'accompagne de l'étude mentionnée au premier alinéa.
+@@ CCP|R2184-12|LEGIARTI000037729923|2019-04-01
+L'acheteur conserve les candidatures et les offres ainsi que les documents relatifs à la procédure de passation pendant une période minimale de cinq ans à compter de la date de signature du marché.
+@@ CCP|R2184-13|LEGIARTI000037729921|2019-04-01
+L'acheteur conserve les pièces constitutives du marché pendant une durée minimale de cinq ans pour les marchés de fournitures ou de services et de dix ans pour les marchés de travaux, de maîtrise d'œuvre ou de contrôle technique à compter de la fin de l'exécution du marché.
