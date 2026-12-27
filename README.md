@@ -15,7 +15,7 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 
 **Sur cette page :** [les parcours en images](#les-parcours-en-images) · [une phrase suffit](#une-phrase-suffit) · [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
-> 🟢 **Utilisable dès maintenant.** Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». L'outil est construit avec l'IA et l'expérience d'une fonctionnaire, plus de 24 ans en collectivité. Il ne remplace ni un expert en marchés, ni un juriste. Les modèles n'ont pas encore été relus par un juriste : pour une vraie consultation, les faire relire avant envoi.
+> 🟢 **Utilisable dès maintenant.** Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». L'outil est construit avec l'IA et l'expérience d'une fonctionnaire, 30 ans en collectivité. Il ne remplace ni un expert en marchés, ni un juriste. Les modèles n'ont pas encore été relus par un juriste : pour une vraie consultation, les faire relire avant envoi.
 >
 > Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 
@@ -34,7 +34,7 @@ Un parcours par onglet. Un clic ouvre la page qui le raconte.
 | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#preparer"><img src="images/2-trois-gestes.webp" alt="" width="270"></a><br>**Préparer**<br>Savoir quelle démarche suivre | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#comparer"><img src="images/7-comparer.webp" alt="" width="270"></a><br>**Comparer**<br>Lire chaque offre de la même façon | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#suivre"><img src="images/12-garanties.webp" alt="" width="270"></a><br>**Suivre**<br>Ne plus oublier une garantie |
 | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#que-faire"><img src="images/11-que-faire-si.webp" alt="" width="270"></a><br>**Que faire si… ?**<br>Savoir quoi écrire quand ça coince | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#depenser-moins"><img src="images/14-depenser-moins.webp" alt="" width="270"></a><br>**Dépenser moins**<br>Dépenser mieux, et l'expliquer | <a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#annee"><img src="images/13-annee.webp" alt="" width="270"></a><br>**Achats de l'année**<br>Voir le seuil arriver |
 
-**À envoyer à un collègue ou à un élu :** [le guide en PDF, 14 pages](docs/Achat-juste-en-images.pdf).
+**À envoyer à un collègue ou à un élu :** [le guide en PDF, 15 pages](docs/Achat-juste-en-images.pdf).
 
 ---
 

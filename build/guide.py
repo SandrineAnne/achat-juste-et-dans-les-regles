@@ -23,7 +23,7 @@ FILM = """<section class="film" id="film"><div class="dedans"><h2>Le film, en 1 
 <li>L’outil compare. La commune choisit.</li>
 <li>Mais l’entreprise ne vient plus. La mise en demeure s’écrit : reprendre le chantier dans un délai de 15 jours (CCAG-Travaux, art. 52.1).</li>
 <li>Toit neuf. Garantie notée.</li>
-<li>Utilisable dès maintenant, et encore à améliorer. Construit avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Il ne remplace ni un expert en marchés, ni un juriste.</li>
+<li>Utilisable dès maintenant, et encore à améliorer. Construit avec l’IA et l’expérience d’une fonctionnaire, 30 ans en collectivité. Il ne remplace ni un expert en marchés, ni un juriste.</li>
 </ol></details></div></section>
 """.replace(' :', '\u00a0:').replace('« ', '«\u00a0').replace(' »', '\u00a0»').replace(' €', '\u00a0€')
 
@@ -59,7 +59,7 @@ def page(pdf=False):
 <header class="une"><div class="dedans"><h1>Achat juste, en images</h1><p class="pour">Un peu acheteur, un peu juriste, pour les petites et moyennes collectivités.</p><p class="libre">Gratuit. Rien ne quitte l’ordinateur. Les entreprises des exemples sont inventées\u00a0; les données publiques sont réelles.</p><div class="gestes"><a class="bouton" href="{OUTIL if pdf else "./"}">Ouvrir l’outil</a>{lien_pdf}</div></div></header>
 <main>
 {film}{corps}
-<section class="vrai"><div class="dedans"><h2>Utilisable dès maintenant, et encore à améliorer.</h2><p>Construit avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. L’outil ne remplace ni un expert en marchés, ni un juriste, et aucun juriste ne l’a encore relu\u00a0: tout se relit avant de s’en servir.</p><div class="gestes"><a class="bouton" href="{OUTIL if pdf else "./"}">Ouvrir l’outil</a></div><p>{OUTIL.replace("https://", "").rstrip("/")}</p></div></section>
+<section class="vrai"><div class="dedans"><h2>Utilisable dès maintenant, et encore à améliorer.</h2><p>Construit avec l’IA et l’expérience d’une fonctionnaire, 30 ans en collectivité. L’outil ne remplace ni un expert en marchés, ni un juriste, et aucun juriste ne l’a encore relu\u00a0: tout se relit avant de s’en servir.</p><div class="gestes"><a class="bouton" href="{OUTIL if pdf else "./"}">Ouvrir l’outil</a></div><p>{OUTIL.replace("https://", "").rstrip("/")}</p></div></section>
 </main>
 </body>
 </html>
