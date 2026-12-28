@@ -1,7 +1,7 @@
 # Chaque semaine : compare les textes officiels aux fichiers ouverts de la DILA. Prépare une proposition à relire. Ne publie jamais.
 name: Surveiller les textes officiels
 on:
-  schedule: [{ cron: '41 3 * * 1' }]
+  schedule: [{ cron: '41 3 * * 1' }, { cron: '11 9 * * 1' }, { cron: '41 3 * * 2' }]  # GitHub saute parfois un passage : le premier qui réussit suffit
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,13 +10,23 @@ jobs:
   textes:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    permissions: { contents: write, issues: write }
+    permissions: { contents: write, issues: write, actions: read }
     steps:
+      - name: Déjà fait cette semaine ?
+        id: quand
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          fait=0
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then fait=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/textes.yml/runs" -f status=success -f created=">=$(date -u -d '2 days ago' +%F)" --jq .total_count || echo 0); fi
+          if [ "$fait" -gt 0 ]; then echo 'Un passage a déjà réussi.'; else echo 'faire=oui' >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.quand.outputs.faire == 'oui'
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.quand.outputs.faire == 'oui'
         with: { python-version: '3.13' }
       - name: Comparer
         id: comparer
+        if: steps.quand.outputs.faire == 'oui'
         run: |
           code=0; python3 build/surveiller_textes.py "$RUNNER_TEMP/rapport.md" --proposer || code=$?
           if [ "$code" != 0 ] && [ "$code" != 3 ]; then exit "$code"; fi
@@ -40,10 +50,18 @@ jobs:
           head -c 60000 "$RUNNER_TEMP/rapport.md" > "$RUNNER_TEMP/court.md"
           gh issue create --title "Textes officiels à relire, $(date +%d/%m/%Y)" --body-file "$RUNNER_TEMP/court.md"
       - name: Noter la date de surveillance
+        if: steps.quand.outputs.faire == 'oui'
         run: |
           git add docs/sources/surveillance.json
           git diff --cached --quiet || { git commit -qm "Textes surveillés jusqu'au $(date +%d/%m/%Y)"; git push origin HEAD:main; }
+      - name: Refermer le signalement d'échec, si tout est repassé
+        if: steps.quand.outputs.faire == 'oui'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh issue list --state open --limit 100 --json number,title --jq '.[] | select(.title | test("^Surveillance des textes en échec")) | .number' | while read -r n; do gh issue close "$n" --comment 'Tout est repassé : fermé par le robot.'; done
       - name: Signaler un échec
         if: failure()
         env: { GH_TOKEN: "${{ github.token }}", ADRESSE: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
-        run: gh issue create --title "Surveillance des textes en échec, $(date +%d/%m/%Y)" --body "Les textes n'ont pas pu être comparés cette semaine. Détail - $ADRESSE"
+        run: |
+          if [ "$(gh issue list --state open --limit 100 --json title --jq '[.[] | select(.title | test("^Surveillance des textes en échec"))] | length')" != 0 ]; then echo 'Déjà signalé.'; exit 0; fi
+          gh issue create --title "Surveillance des textes en échec, $(date +%d/%m/%Y)" --body "Les textes n'ont pas pu être comparés cette semaine. Détail - $ADRESSE"

@@ -6,7 +6,7 @@ Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
 | Quoi | Qui s'en charge | Publié seul ? |
 |---|---|---|
-| Listes (communes, adresses, achats, avis, monuments, vacances, comptes) | GitHub, le 6 du mois (`listes.yml`), avec contrôles | Oui, si tous les contrôles passent |
+| Listes (communes, adresses, achats, avis, monuments, vacances, comptes) | GitHub, du 6 au 9 du mois (`listes.yml`), avec contrôles : la première nuit qui réussit suffit | Oui, si tous les contrôles passent |
 | Textes officiels | GitHub, chaque lundi (`textes.yml`) : signalement et proposition | Non, jamais |
 | L'outil installé sur les postes | Le navigateur, à l'ouverture | Oui, au démarrage suivant |
 | Le fichier téléchargé | La personne qui l'utilise | Non : lien « Vérifier s'il existe une version plus récente » |
