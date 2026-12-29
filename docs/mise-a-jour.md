@@ -1,6 +1,6 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.8.0
+Version documentée : 0.8.2
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
@@ -100,7 +100,7 @@ Points connus : l'annuaire ne donne pas l'adresse de 10 communes, ni le SIRET de
 | 31/12/2026 | Fin du seuil temporaire pour les pompes à chaleur (décret n° 2026-792) |
 | 01/01/2027 | Travaux : 140 000 € HT (loi n° 2026-403, art. 13) ; nouvel avis sur les seuils |
 | Fin janvier 2027 | Deux décisions récentes à revoir : tribunal administratif de Clermont-Ferrand, 17/11/2026, n° 2301083 (appel possible) et cour administrative d'appel de Paris, 06/11/2026, n° 24PA02603 (cassation possible) |
-| À surveiller | Texte fixant les documents à demander à un sous-traitant (L. 8222-1-1 du code du travail) ; décret sur la déclaration pour les établissements de moins de 300 m² (L. 122-3 du code de la construction) |
+| À surveiller | Texte fixant les documents à demander à un sous-traitant (L. 8222-1-1 du code du travail) ; décret sur la déclaration pour les établissements de moins de 300 m² (L. 122-3 du code de la construction) ; arrêté approuvant le nouveau cahier (CCTG) du contrôle technique : revoir alors la phrase « Un nouveau cahier est annoncé » (`avisControleTechnique`, RG-98) |
 | 31/12/2027 | Date limite de vérification de tous les seuils de l'outil |
 
 Validation des changements : personne à désigner.

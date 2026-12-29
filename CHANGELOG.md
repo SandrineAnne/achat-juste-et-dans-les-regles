@@ -2,6 +2,12 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.2] — 2026-12-29
+### Ajouté
+- **Contrôle technique d'une construction : l'ancien cahier n'existe plus.** Le décret n° 2026-1216 du 21 décembre 2026 abroge le cahier technique (CCTG) de 1999. L'outil prévient dès que l'achat porte sur ce sujet, et signale un ancien modèle recopié qui y renvoie encore. Une consultation lancée avant le 23 décembre 2026 garde l'ancien cahier : pas d'alerte dans ce cas.
+### Corrigé
+- « Contrôle technique du camion » ou « de l'ascenseur » était pris pour une fourniture ou des travaux. C'est un service.
+
 ## [0.8.1] — 2026-12-27
 ### Ajouté
 - **« Un mot pour l’atelier ? »** en bas de l’outil : une carte postale pour dire un défaut ou une idée, sans compte. Rien de ce qui est saisi dans l’outil ne part avec.

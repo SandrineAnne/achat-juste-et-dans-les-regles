@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.8.0
+Version documentée : 0.8.2
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -72,3 +72,4 @@ Version documentée : 0.8.0
 | 27/12/2026 | Note communicable : masquer les prix des entreprises non retenues dès que la formule est connue | Avis de la CADA du 26 janvier 2023. Au cas par cas, la commission l'admet parfois ; l'outil prend le parti prudent |
 | 27/12/2026 | Seuil proche : une règle pour les travaux, une autre pour le reste | L'opération de travaux (R. 2121-5) et les achats homogènes (R. 2121-6) ne se comptent pas pareil. Le premier jet citait un seul article pour les deux |
 | 27/12/2026 | « Écrit par la commune » plutôt que « Estimation justifiée » | L'outil ne sait pas si une justification est bonne. Il ne doit pas le laisser croire |
+| 29/12/2026 | Contrôle technique : une alerte, pas un modèle de contrat | Aucun document de l'outil ne cite l'ancien cahier. Le risque vient d'un ancien contrat recopié. Le décret était paru la veille du début de la surveillance automatique ; le Journal officiel du 1er au 29 décembre a été relu par titre, rien d'autre ne manquait |

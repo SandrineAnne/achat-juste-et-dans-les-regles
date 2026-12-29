@@ -2605,6 +2605,24 @@
   "nota": ""
  },
  {
+  "ref": "Décret n° 2026-1216, art. 1",
+  "code": "Journal officiel",
+  "id": "JORFTEXT000055309345#art. 1",
+  "depuis": "2026-12-22",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309345",
+  "texte": "Le décret n° 99-443 du 28 mai 1999 relatif au cahier des clauses techniques générales applicables aux marchés publics de contrôle technique est abrogé.",
+  "nota": ""
+ },
+ {
+  "ref": "Décret n° 2026-1216, art. 2",
+  "code": "Journal officiel",
+  "id": "JORFTEXT000055309345#art. 2",
+  "depuis": "2026-12-22",
+  "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309345",
+  "texte": "Le cahier des clauses techniques générales applicables aux marchés publics de contrôle technique, dans sa rédaction issue du décret n° 99-433 du 28 mai 1999, demeure applicable aux marchés publics qui s'y réfèrent expressément et pour lesquels une consultation a été engagée ou un avis d'appel à la concurrence envoyé à la publication avant l'entrée en vigueur du présent décret.",
+  "nota": ""
+ },
+ {
   "ref": "Décret n° 2026-792, art. 1",
   "code": "Journal officiel",
   "id": "JORFTEXT000054695696",

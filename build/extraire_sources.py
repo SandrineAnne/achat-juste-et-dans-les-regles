@@ -13,7 +13,7 @@ NOMS = {'CCP': 'Code de la commande publique', 'CGCT': 'Code général des colle
         'CJA': 'Code de justice administrative', 'CRPA': 'Code des relations entre le public et l’administration', 'CPatr': 'Code du patrimoine', 'CC': 'Code civil', 'CU': 'Code de l’urbanisme', 'CCH': 'Code de la construction et de l’habitation', 'C.com': 'Code de commerce'}
 LOIS = {'LOI n°2021-1109': 'Loi n° 2021-1109', 'LOI n°2026-403': 'Loi n° 2026-403', 'LOI n°75-1334': 'Loi n° 75-1334'}  # lois non codifiées, citées par leur numéro
 MOIS = {m: i + 1 for i, m in enumerate('janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split())}
-JOURNAL_PARTS = {'JORFTEXT000055298054': ('Décret n° 2026-1213', [(3, 'art. 4'), (4, 'art. 5')])}  # un article précis d'un décret, par son rang
+JOURNAL_PARTS = {'JORFTEXT000055298054': ('Décret n° 2026-1213', [(3, 'art. 4'), (4, 'art. 5')]), 'JORFTEXT000055309345': ('Décret n° 2026-1216', [(0, 'art. 1'), (1, 'art. 2')])}  # un article précis d'un décret, par son rang
 JOURNAL = ('JORFTEXT000055182842', 'JORFTEXT000053346567', 'JORFTEXT000054695696', 'JORFTEXT000046850496')
 # Cahiers officiels, lus dans leur version consolidée (réponse entière). Chaque numéro est pris de son titre au numéro suivant du même rang.
 CCAG = {'LEGITEXT000043315621': ('CCAG-Travaux', '1.1 1.2 3.1.1 4.1 8.1.3 12.3.2 12.4.2 12.4.3 12.4.4 13.4 18.2 19.2 28.1 41.1 41.1.2 41.1.3 41.2 41.3 41.6 41.8 44.1 44.2 50.1.2 50.3.2 52.1 52.2'),

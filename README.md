@@ -331,7 +331,7 @@ Toutes sont publiques, prises à la source et enfermées dans l'outil. État au 
 | Vacances scolaires | Ministère de l'Éducation nationale |
 | 38 conseils tirés de six guides | Observatoire économique de la commande publique, Agence française anticorruption, direction des achats de l'État, direction des affaires juridiques de Bercy |
 | 9 454 codes d'achat | Union européenne |
-| 296 textes officiels, 39 décisions de justice, 2 avis sur l'accès aux documents | Légifrance, justice administrative, Commission d'accès aux documents administratifs et droit européen, lus avec Libre justice |
+| 298 textes officiels, 39 décisions de justice, 2 avis sur l'accès aux documents | Légifrance, justice administrative, Commission d'accès aux documents administratifs et droit européen, lus avec Libre justice |
 
 **Rien n'est inventé.** Une information absente reste à compléter. Dans les achats et les avis publiés, les noms des entreprises retenues et des agents ne sont pas repris.
 
