@@ -1,4 +1,4 @@
-/* Achat juste — relecture automatique de ce que la commune écrit (RG-03, RG-04, RG-15, RG-16, RG-21).
+/* Achat juste — relecture automatique de ce que la commune écrit (RG-03, RG-04, RG-15, RG-16, RG-21, RG-98).
    Ces contrôles alertent, ils ne corrigent rien à la place de l'agent. */
 (function (racine) {
   'use strict';
@@ -37,6 +37,17 @@
   const MOTS_INTERDITS_DEVIS = /proc[ée]dure adapt[ée]e|\bmapa\b|r[èe]glement de (?:la )?consultation|appel d.offres|R\. ?2123-/giu;
   const alertesProcedure = texte => [...String(texte || '').matchAll(MOTS_INTERDITS_DEVIS)].map(m => ({ code: 'procedure', passage: m[0] }));
 
+  /* RG-98 : le cahier technique (CCTG) de 1999 pour le contrôle technique de la construction est abrogé. Un ancien modèle recopié y renvoie encore.
+     Le même mot sert pour un véhicule, un ascenseur ou une vérification périodique : ceux-là ne sont pas concernés. */
+  const FIN_CCTG_1999 = '2026-12-23', AUTRE_CONTROLE = 'vehicule|voiture|camion|fourgon|utilitaire|tracteur|remorque|(?:mini)?bus(?![a-z])|autocar|poids lourd|moto|ambulance|benne|balayeuse|engins?(?![a-z])|ascenseur|monte.charge|aires? de jeux|extincteur|installations? (?:electri|de gaz)|periodique|verification';
+  const plat = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’\u2011]/g, x => (x === '’' ? '\'' : '-')).toLowerCase();
+  function controleConstruction(texte) { const t = plat(texte); return /controles? techniques?(?![a-z])|controleurs? techniques?(?![a-z])|bureaux? de controle/.test(t) && !new RegExp('(?:^|[^a-z])(?:' + AUTRE_CONTROLE + ')').test(t); }
+  function alertesCahierAbroge(texte, date) {
+    if (date && date < FIN_CCTG_1999) return []; // une consultation déjà lancée garde l'ancien cahier (article 2 du décret)
+    const t = String(texte || '').normalize('NFC'), re = /99\s?[-‑–]\s?443(?!\d)|(?:CCTG|cahiers? des clauses techniques g[ée]n[ée]rales)[^.;\n]{0,90}contr[ôo]l(?:e|eur)s? techniques?|contr[ôo]l(?:e|eur)s? techniques?[^.;\n]{0,90}(?:CCTG|cahiers? des clauses techniques g[ée]n[ée]rales)/giu;
+    return [...t.matchAll(re)].map(m => ({ code: 'cctg', passage: extrait(t, m.index, m[0].length) }));
+  }
+
   // RG-21 : durées et délais qui se contredisent d'une pièce à l'autre.
   const SUJETS = [
     ['durée du marché', /dur[ée]e (?:totale )?(?:du march[ée]|du contrat|de l.accord)/giu],
@@ -74,7 +85,7 @@
     else if (g != null && grande && g > G.n('retenueMaxPme')) r.push({ cle: 'retenue', regle: 'retenueMaxPme', texte: 'Pour une petite ou moyenne entreprise, la retenue est ici de 3 % au plus.' });
     return r;
   }
-  const api = { taux, alertesMarque, alertesLocal, alertesProcedure, contradictions, duree };
+  const api = { taux, alertesMarque, alertesLocal, alertesProcedure, controleConstruction, alertesCahierAbroge, FIN_CCTG_1999, contradictions, duree };
   racine.AJ = Object.assign(racine.AJ || {}, { controles: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

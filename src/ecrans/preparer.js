@@ -38,21 +38,21 @@ function ecranAchat(m) {
   const questions = ['Qui achète ?', 'Quel est l’achat ?', 'Combien cela coûte-t-il ?', 'La démarche à suivre'].map(t => el('section', { class: 'question' }, el('h2', {}, t)));
   const pret = etat.toutMontrer ? [true, () => true, () => true, () => true] : [true, () => a.commune || a.objet, () => a.objet && a.famille && a.nature, () => a.montant > 0 && a.objet && a.famille && a.nature];
   const devoiler = () => questions.forEach((q, i) => { const voir = i === 0 || Boolean(pret[i]()); if (voir && q.hidden) { q.hidden = false; q.classList.add('devoile'); if (i === 2) comparables.actualiser(); } });
-  const poids = el('div', { 'aria-live': 'polite' });
+  const poids = el('div', { 'aria-live': 'polite' }), technique = el('div', { 'aria-live': 'polite' });
   const remplacer = (n, x) => { vider(n); if (x) n.append(x); };
   const maj = () => {
     vider(chaleur);
     if (a.nature === 'travaux' && AJ.seuils.SEUILS_DISPENSE.some(s => s.cas === 'chaleur' && a.date >= s.du && a.date <= s.au)) chaleur.append(caseACocher('Il s’agit d’installer une pompe à chaleur ou de raccorder un bâtiment au réseau de chaleur urbain', a.cas === 'chaleur', x => { a.cas = x ? 'chaleur' : ''; maj(); }));
     else a.cas = '';
     regle.maj({ nature: a.nature, date: a.date, cas: a.cas, montant: AJ.seuils.montantEntier(a.montant, a.autres) });
-    vider(zone).append(resultatDemarche()); remplacer(deja, avisDejaAchete()); remplacer(competence, avisCompetence()); remplacer(poids, avisPoids()); devoiler(); majFeuille();
+    vider(zone).append(resultatDemarche()); remplacer(deja, avisDejaAchete()); remplacer(competence, avisCompetence()); remplacer(poids, avisPoids()); remplacer(technique, avisControleTechnique(a.objet, a.date)); devoiler(); majFeuille();
   };
   const chercheComparables = differer(() => { if (!questions[2].hidden) comparables.actualiser(); }, 300), proposeCodes = differer(() => codes.actualiser(), 300);
   const choisirFamille = k => { const f = AJ.familles.FAMILLES[k]; a.famille = k; if (f.nature) a.nature = f.nature; a.conditionEnv = ''; a.criteres = null; dessinerNature(); codes.actualiser(); maj(); };
   questions[0].append(acheteurChoisi() ? carteAcheteur(() => afficherEtape(false)) : rechercheAcheteur(() => afficherEtape(false), { aide: 'L’outil remplit l’adresse, le SIRET, le tribunal et les interlocuteurs.' }));
   if (!acheteurChoisi()) questions[0].append(el('details', { class: 'plis', open: a.commune ? true : null }, el('summary', {}, 'Collectivité introuvable ?'), champ(a, 'commune', 'Nom de la collectivité', { apres: devoiler }), champ(a, 'adresse', 'Adresse'), champ(a, 'siret', 'SIRET', { aide: '14 chiffres.' })));
   else if (!a.adresse || !a.siret || !acheteurChoisi().adresse || !acheteurChoisi().siret) questions[0].append(champ(a, 'adresse', 'Adresse', { aide: 'La source officielle ne la donne pas en entier.' }), champ(a, 'siret', 'SIRET', { aide: '14 chiffres.' }));
-  questions[1].append(champ(a, 'objet', 'L’achat en une phrase', { aide: 'Comme pour l’expliquer à un voisin.', apres: () => { devoiler(); proposeCodes(); chercheComparables(); } }), tuilesFamille(choisirFamille), naturez, competence, codes);
+  questions[1].append(champ(a, 'objet', 'L’achat en une phrase', { aide: 'Comme pour l’expliquer à un voisin.', apres: () => { devoiler(); proposeCodes(); chercheComparables(); remplacer(technique, avisControleTechnique(a.objet, a.date)); } }), technique, tuilesFamille(choisirFamille), naturez, competence, codes);
   questions[2].append(el('div', {}, annees, champ(a, 'montant', 'Estimation, hors taxes', { type: 'montant', grand: true, tuto: 'montant', apres: maj, aide: 'Montant inconnu ? Ce que d’autres ont payé s’affiche plus bas.' }), regle, champ(a, 'autres', 'Achats liés, hors taxes', { type: 'montant', apres: maj, aide: 'Les autres travaux de la même opération, ou les achats semblables de l’année. Laissez vide s’il n’y en a pas.' }), el('p', { class: 'aide' }, 'Découper un achat pour rester sous un seuil est interdit. ', refBouton('R. 2121-4'))), deja, comparables,
     champ(a, 'justification', 'Pourquoi cette estimation ?', { lignes: 3, aide: 'Devis précédent, achat comparable… Cette note reste dans le fichier de travail.' }));
   questions[2].append(poids);
@@ -106,7 +106,7 @@ function tableauQuantites(a) {
 function ecranBesoin(m) {
   const a = etat.achat, f = AJ.familles.FAMILLES[a.famille] || AJ.familles.FAMILLES.autre, avis = el('div', { 'aria-live': 'polite' });
   const patrimoine = blocPatrimoine(), vacances = blocVacances(() => { const c = $('contenu').querySelector('[data-cle=contraintes]'); if (c) c.value = a.contraintes || ''; majFeuille(); }), revoirVacances = differer(() => vacances.actualiser(), 400);
-  const relire = () => { revoirVacances(); const t = [a.contexte, a.attendu, a.contraintes].filter(Boolean).join('\n'), x = listeAlertes([...AJ.controles.alertesMarque(t), ...AJ.controles.alertesLocal(t)]); vider(avis); if (x) avis.append(x); };
+  const relire = () => { revoirVacances(); const t = [a.contexte, a.attendu, a.contraintes].filter(Boolean).join('\n'), x = listeAlertes([...AJ.controles.alertesMarque(t), ...AJ.controles.alertesLocal(t), ...AJ.controles.alertesCahierAbroge(t, a.date)]); vider(avis); if (x) avis.append(x); };
   mettre(m, el('h1', {}, 'Quel est le besoin ?'), el('p', { class: 'chapo' }, 'Des mots simples suffisent. Une case vide ne bloque rien : elle reste en jaune dans le document.'),
     el('section', { class: 'info' }, el('strong', {}, 'Pour ne rien oublier'), el('ul', {}, f.questions.map(q => el('li', {}, q)))),
     el('div', { class: 'duo' }, champ(a, 'lieu', 'Où exactement ?', { apres: revoirVacances }), chercheur('Dans quelle commune ?', { cle: 'lieuCommune', valeur: a.lieuCommune, aide: 'Elle décide du tribunal compétent.', chercher: t => AJ.ref.chercherAcheteur(t, { communesSeules: true }), choisir: x => { const c = AJ.ref.acheteur(x.id); a.lieuInsee = c.insee; a.lieuCommune = c.commune; preremplir({ tribunal: c.tribunal }); etat.enregistre = false; annoncer('Tribunal compétent : ' + c.tribunal + '.'); patrimoine.actualiser(); vacances.actualiser(); majFeuille(); } })), champ(a, 'contexte', 'La situation aujourd’hui', { lignes: 3, aide: 'Ce qui ne va plus, depuis quand, et qui utilise le lieu. Deux ou trois phrases suffisent.', apres: relire }),
