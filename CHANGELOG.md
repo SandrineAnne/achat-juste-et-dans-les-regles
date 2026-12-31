@@ -2,6 +2,10 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.5] — 2026-12-31
+### Ajouté
+- **Mettre à jour sans crainte** : un lien en bas de l'outil dit si le fichier téléchargé est à jour, et une page explique comment le remplacer, pas à pas, sans perdre son travail. Rien ne part tout seul : il faut cliquer.
+
 ## [0.8.4] — 2026-12-31
 ### Corrigé
 - **« Les achats de l'année » : une opération de travaux étalée sur deux ans.** Le seuil se compare au total de l'opération, pas à celui de l'année (R. 2121-5). L'outil montre maintenant les deux totaux quand le même nom de groupe existe les années d'avant. L'agent dit si c'est la même opération.

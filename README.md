@@ -19,6 +19,8 @@ Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoy
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=achat-juste), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
+> **Déjà téléchargé ?** [Le mettre à jour, pas à pas](https://sandrineanne.github.io/mettre-a-jour/#achat-juste). Rien d'urgent, rien à casser : l'ancien fichier reste là, et le travail se garde.
+>
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#achat-juste).
 
 ---

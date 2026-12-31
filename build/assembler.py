@@ -16,7 +16,7 @@ donnees = json.dumps({'travail': exemple, 'offres': offres}, ensure_ascii=False)
 police = lambda nom, fichier, poids, style='normal': f"@font-face{{font-family:'{nom}';font-style:{style};font-weight:{poids};font-display:swap;src:url(data:font/woff2;base64,{base64.b64encode((R / 'src/polices' / fichier).read_bytes()).decode()}) format('woff2')}}"
 polices = '\n'.join([police('Figtree', 'figtree.woff2', '300 900'), police('Literata', 'literata.woff2', '200 900')])
 referentiels = '<script type="application/octet-stream" id="donnees-ref">' + base64.b64encode((R / 'src/referentiels/referentiels.zip').read_bytes()).decode() + '</script>\n<script type="application/json" id="etat-ref">' + lire('src/referentiels/etat.json').replace('<', '\\u003c') + '</script>\n'
-page = lire('src/index.html')
+page = lire('src/index.html').replace('__VERSION__', lire('VERSION').strip())   # le lien « Vérifier si cette version est à jour »
 publication = 'const PUBLICATION = ' + json.dumps(json.loads(lire('src/publication.json'))) + ';'
 # RG-61 : l'outil dit lui-même qui a relu ses règles, et quand. Les chiffres viennent du registre, jamais d'une phrase écrite à la main.
 relues = json.loads(lire('docs/relecture/registre.json'))['relues'].values(); dates = sorted(x['ia'] for x in relues if 'ia' in x)
