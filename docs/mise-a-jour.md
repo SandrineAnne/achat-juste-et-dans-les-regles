@@ -1,6 +1,6 @@
 # Mettre à jour les textes officiels
 
-Version documentée : 0.8.2
+Version documentée : 0.8.3
 
 Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
@@ -13,13 +13,13 @@ Trois choses vieillissent : les textes, les listes et l'outil lui-même.
 
 Dans tous les cas, l'outil connaît la date limite de ses seuils, prévient 90 jours avant, puis refuse de proposer une démarche.
 
-## À faire dès la publication du budget de l'État pour 2027
-L'outil compte la TVA rendue par l'État (FCTVA) à 11,404 %, d'après un texte adopté le 18 décembre 2026 et pas encore publié au Journal officiel le 23. Cette baisse est contestée devant le Conseil constitutionnel (affaire n° 2026-919 DC) : s'il l'annule, le taux reste à 16,404 %. Le contrôle du lundi signalera la publication. À ce moment-là :
-1. Lire l'article L. 1615-6 du code général des collectivités territoriales dans sa nouvelle version, et l'arrêté qui fixe les dépenses gardées à 16,404 %.
+## À faire dès la publication de l'arrêté sur le FCTVA
+La loi de finances pour 2027 est publiée (loi n° 2026-1330, Journal officiel du 31 décembre 2026, article 107). L'État rend 11,404 % de la plupart des dépenses. La transition écologique, la voirie, certains bâtiments scolaires et certaines dépenses des services d'incendie gardent 16,404 %, sur des comptes fixés par un arrêté. Le 31 décembre 2026, cet arrêté n'était pas paru. À sa publication :
+1. Lire l'arrêté, puis l'article L. 1615-6 du code général des collectivités territoriales dans sa nouvelle version.
 2. Refaire la base avec `build/extraire_sources.py`, puis changer `fctva` dans `src/coeur/regles.js` et `FCTVA_2027` dans `src/coeur/soutenir.js`.
-3. Corriger les trois phrases de `src/ecrans/soutenir.js` qui disent que le texte est adopté, contesté et pas encore publié.
+3. Dire dans `src/ecrans/soutenir.js` quelles dépenses gardent 16,404 %.
 
-Passé le 31 janvier 2027 sans cette relecture, l'écran prévient de lui-même.
+Passé le 31 mars 2027 sans cette relecture, l'écran prévient de lui-même.
 
 ## Accepter une proposition, ou revenir en arrière
 Toute modification passe par une proposition (« pull request »). GitHub rejoue alors les contrôles de la publication (`verifier.yml`).

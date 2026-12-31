@@ -33,7 +33,7 @@ function test_rg89_qui_paie() {
   pres(B.bilan(a({ fctva: 'plein' })).fctva, 19684.8); assert.equal(B.bilan(a({ fctva: 'aucun' })).fctva, 0); assert.equal(B.bilan(a({ sorte: 'courant' })).fctva, 0); assert.equal(B.bilan(a({ tva: '0' })).ttc, 100000); assert.equal(B.bilan(a({ tva: '5.5' })).ttc, 105500);
   assert.equal(B.bilan(a({ aides: [{ montant: 80000 }] })).aidesEnTrop, false); assert.equal(B.bilan(a({ aides: [{ montant: 80001 }] })).aidesEnTrop, true); assert.equal(B.bilan(a({ aides: [{ montant: 120000 }] })).tropDeRecettes, true);
 }
-function test_rg89_le_taux_prudent_dit_sa_date() { const F = B.FCTVA_2027; assert(F.taux < G.n('fctva')); assert(F.adopte <= F.lu && F.lu < F.revoir); assert(F.lien.startsWith('https://www.assemblee-nationale.fr/')); }
+function test_rg89_le_taux_prudent_dit_sa_date() { const F = B.FCTVA_2027; assert(F.taux < G.n('fctva')); assert(F.publie <= F.lu && F.lu < F.revoir); assert(F.lien.startsWith('https://www.legifrance.gouv.fr/')); }
 function test_annuite() { pres(B.annuite(30000, 3.5, 15), 2604.75); assert.equal(B.annuite(12000, 0, 12), 1000); assert.equal(B.annuite(0, 3, 10), 0); assert.equal(B.annuite(1000, 3, ''), 0); assert.equal(B.bilan(a({ emprunt: 1000 })).empruntIncomplet, true); }
 function test_rg90_chaque_annee() {
   assert.equal(B.bilan(a({})).chaqueAnnee, null); assert.equal(B.bilan(a({ entretien: 0 })).chaqueAnnee, 0); assert.equal(B.bilan(a({ entretien: 600, economies: 2500 })).chaqueAnnee, -1900);

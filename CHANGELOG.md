@@ -2,6 +2,12 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.3] — 2026-12-31
+### Corrigé
+- **TVA rendue par l'État (FCTVA)** : la loi de finances pour 2027 est publiée. L'outil disait encore « pas encore publié ». Le taux compté ne change pas : 11,404 %, par prudence, tant que l'arrêté qui garde certaines dépenses à 16,404 % n'est pas paru.
+### Ajouté
+- En bas de l'outil : trois précautions avant de s'en servir au travail, et les mentions légales. Demandé par un utilisateur.
+
 ## [0.8.2] — 2026-12-29
 ### Ajouté
 - **Contrôle technique d'une construction : l'ancien cahier n'existe plus.** Le décret n° 2026-1216 du 21 décembre 2026 abroge le cahier technique (CCTG) de 1999. L'outil prévient dès que l'achat porte sur ce sujet, et signale un ancien modèle recopié qui y renvoie encore. Une consultation lancée avant le 23 décembre 2026 garde l'ancien cahier : pas d'alerte dans ce cas.

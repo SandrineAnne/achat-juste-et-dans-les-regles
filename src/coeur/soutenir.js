@@ -6,9 +6,9 @@
   const T = nodeReq ? require('./trames.js') : racine.AJ.trames, G = nodeReq ? require('./regles.js') : racine.AJ.regles, R = nodeReq ? require('./referentiels.js') : racine.AJ.ref;
   const nb = x => { const n = Number(x); return Number.isFinite(n) ? n : 0; }, dit = x => x !== '' && x != null, arrondi = n => Math.round(n * 100) / 100;
 
-  /* RG-89 : le taux du FCTVA change avec le budget de l'État pour 2027, adopté, contesté devant le Conseil constitutionnel (affaire 2026-919 DC), pas encore publié. L'outil compte au plus bas tant que la loi n'est pas publiée.
-     Valable jusqu'au 2027-01-31 : à relire dès la publication au Journal officiel (docs/mise-a-jour.md). */
-  const FCTVA_2027 = { taux: 11.404, article: 'article 107', adopte: '2026-12-18', lu: '2026-12-23', revoir: '2027-01-31', lien: 'https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf' }; // nodate : texte adopté, daté
+  /* RG-89 : le taux du FCTVA baisse avec la loi de finances pour 2027, publiée le 31 décembre 2026 (loi n° 2026-1330, article 107 ; mesure maintenue par le Conseil constitutionnel, décision 2026-919 DC). L'outil compte au plus bas tant que l'arrêté qui fixe les dépenses gardées à 16,404 % n'est pas publié.
+     Valable jusqu'au 2027-03-31 : à relire dès la publication de l'arrêté (docs/mise-a-jour.md). */
+  const FCTVA_2027 = { taux: 11.404, article: 'article 107', publie: '2026-12-31', lu: '2026-12-31', revoir: '2027-03-31', lien: 'https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620' }; // nodate : loi publiée, datée
   const tauxFctva = f => (f.sorte === 'courant' || f.fctva === 'aucun' ? 0 : f.fctva === 'plein' ? G.n('fctva') : FCTVA_2027.taux);
 
   const CLES = ['cout', 'tva', 'sorte', 'fctva', 'emprunt', 'taux', 'duree', 'entretien', 'personnel', 'economies', 'avant', 'saisis', 'recettes', 'epargne', 'rembourse', 'dette', 'reserves', 'equipement', 'deliberer'];
