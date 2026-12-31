@@ -1,15 +1,15 @@
-[![L'écran d'accueil. On écrit « refaire le toit de l'école, environ 160 000 € » : une grande balance pèse l'achat, indique qu'il faut une consultation, et la lettre commence à s'écrire. Puis on écrit « l'entreprise ne vient plus » : la mise en demeure apparaît.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
-
 # Achat juste, et dans les règles
 
 <p align="center">
-<a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="205" alt="Ouvrir l'outil, sans compte"></a>
-<a href="https://sandrineanne.github.io/#telecharger-achat-juste"><img src="https://sandrineanne.github.io/images/boutons/telecharger.png" width="205" alt="Télécharger, pour s'en servir sans internet"></a>
-<a href="https://sandrineanne.github.io/mettre-a-jour/#achat-juste"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="205" alt="Mettre à jour, pas à pas, sans rien casser"></a>
-<a href="https://sandrineanne.github.io/ecrire/?outil=achat-juste"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="205" alt="Poser une question sur une carte postale"></a>
+<a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="200" alt="Ouvrir l'outil, sans compte"></a>
+<a href="https://sandrineanne.github.io/#telecharger-achat-juste"><img src="https://sandrineanne.github.io/images/boutons/telecharger.png" width="200" alt="Télécharger, pour s'en servir sans internet"></a>
+<a href="https://sandrineanne.github.io/mettre-a-jour/#achat-juste"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="200" alt="Mettre à jour, pas à pas, sans rien casser"></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=achat-juste"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="200" alt="Poser une question sur une carte postale"></a>
 </p>
 
 <p align="center"><b>Première visite ici ?</b> Rien à comprendre, rien à casser, pas de compte à créer. <a href="https://sandrineanne.github.io/premiere-visite/">GitHub, en deux minutes</a></p>
+
+[![L'écran d'accueil. On écrit « refaire le toit de l'école, environ 160 000 € » : une grande balance pèse l'achat, indique qu'il faut une consultation, et la lettre commence à s'écrire. Puis on écrit « l'entreprise ne vient plus » : la mise en demeure apparaît.](images/1-banniere-animee.webp)](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)
 
 **Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre et écrit les documents. Il aide à comparer les offres, à décider, puis à suivre le contrat jusqu'à la fin des garanties.
 
