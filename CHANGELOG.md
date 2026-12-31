@@ -2,6 +2,10 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.4] — 2026-12-31
+### Corrigé
+- **« Les achats de l'année » : une opération de travaux étalée sur deux ans.** Le seuil se compare au total de l'opération, pas à celui de l'année (R. 2121-5). L'outil montre maintenant les deux totaux quand le même nom de groupe existe les années d'avant. L'agent dit si c'est la même opération.
+
 ## [0.8.3] — 2026-12-31
 ### Corrigé
 - **TVA rendue par l'État (FCTVA)** : la loi de finances pour 2027 est publiée. L'outil disait encore « pas encore publié ». Le taux compté ne change pas : 11,404 %, par prudence, tant que l'arrêté qui garde certaines dépenses à 16,404 % n'est pas paru.

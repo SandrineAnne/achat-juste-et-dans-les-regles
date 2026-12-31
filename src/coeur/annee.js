@@ -20,9 +20,14 @@
     for (const x of achats.filter(y => y.date.startsWith(String(annee)) && y.nature && y.montant > 0)) {
       const seuilDe = x.nature === 'travaux' ? 'travaux' : 'fournitures', nom = x.groupe.trim(), cle = seuilDe + '|' + (nom ? plie(nom) : 'seul|' + m.size + '|' + x.objet);
       if (!m.has(cle)) m.set(cle, { nom: nom || x.objet, sansGroupe: !nom, nature: seuilDe, achats: [], total: 0, derniere: '' });
-      const g = m.get(cle); g.achats.push(x); g.total = arrondi(g.total + x.montant); if (x.date > g.derniere) g.derniere = x.date;
+      const g = m.get(cle); g.cle = nom ? cle : ''; g.achats.push(x); g.total = arrondi(g.total + x.montant); if (x.date > g.derniere) g.derniere = x.date;
     }
+    /* R. 2121-5 : une opération de travaux se compte en entier, même étalée sur plusieurs années. L'outil additionne aussi les années d'avant qui portent le même nom de groupe ;
+       c'est à l'agent de dire si c'est la même opération : les deux totaux restent visibles. */
+    const avant = g => (g.nature === 'travaux' && g.cle ? arrondi(achats.reduce((t, y) => t + (y.nature === 'travaux' && y.montant > 0 && y.date && y.date.slice(0, 4) < String(annee) && 'travaux|' + plie(y.groupe.trim()) === g.cle ? y.montant : 0), 0)) : 0);
     return [...m.values()].map(g => {
+      const a = avant(g), s0 = S.seuilDispense(g.nature, g.derniere); return { ...g, avant: a, operation: arrondi(g.total + a), operationDepasse: !!(a && s0 && g.total + a >= s0.montant) };
+    }).map(g => {
       const s = S.seuilDispense(g.nature, g.derniere), reste = s ? arrondi(s.montant - g.total) : null;
       return { ...g, seuil: s ? s.montant : null, source: s ? s.source : '', reste, part: s ? g.total / s.montant * 100 : null, etat: !s ? 'inconnu' : g.total >= s.montant ? (g.achats.every(x => x.concurrence === 'oui') ? 'couvert' : 'depasse') : g.total >= s.montant * 0.8 ? 'proche' : 'sous' };
     }).sort((a, b) => (b.part || 0) - (a.part || 0) || b.total - a.total);

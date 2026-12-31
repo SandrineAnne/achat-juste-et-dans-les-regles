@@ -83,7 +83,7 @@ Acheter dans les règles et savoir l'expliquer, sans service des marchés.
 - RG-51 — Les dates à tenir par la collectivité dans le calendrier tombent un jour ouvré (onze fêtes légales) ; un délai en jours francs ne compte ni le jour de l'envoi ni celui de la séance. Hors jours propres à l'Alsace et à la Moselle.
 - RG-52 — La délibération prise avant l'achat fixe l'étendue du besoin et le montant prévisionnel ; prise après, elle indique l'objet, le montant exact et l'entreprise. Par délégation, une décision est écrite. Les mots et l'article changent avec l'acheteur.
 - RG-53 — La page pour décider reprend ce qui est déjà saisi, en une page, avec les vérifications qui restent.
-- RG-54 — Dans les achats de l'année, le regroupement appartient à l'agent ; l'outil additionne et compare au seuil de la date du dernier achat. Il ne qualifie pas une irrégularité.
+- RG-54 — Dans les achats de l'année, le regroupement appartient à l'agent ; l'outil additionne et compare au seuil de la date du dernier achat. Il ne qualifie pas une irrégularité. Pour des travaux, les années d'avant du même groupe s'ajoutent à part : c'est le total de l'opération qui se compare au seuil (R. 2121-5), si l'agent dit que c'est la même.
 - RG-55 — L'export pour tableur neutralise les cellules qui commencent par un signe de calcul.
 - RG-56 — Le parcours « première fois » pose une question par écran, avec un exemple inventé, et remplit le même achat que le parcours complet. Il saute ce que la phrase d'accueil a déjà donné (RG-75). « Je ne sais pas encore » laisse la zone à compléter.
 - RG-57 — Le fichier de travail contient aussi le suivi, le calendrier et « Dépenser moins » ; à la lecture, seules les clés connues sont reprises, en texte ou en nombre.
