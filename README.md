@@ -2,16 +2,22 @@
 
 # Achat juste, et dans les règles
 
+<p align="center">
+<a href="https://sandrineanne.github.io/achat-juste-et-dans-les-regles/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="205" alt="Ouvrir l'outil, sans compte"></a>
+<a href="https://sandrineanne.github.io/#telecharger-achat-juste"><img src="https://sandrineanne.github.io/images/boutons/telecharger.png" width="205" alt="Télécharger, pour s'en servir sans internet"></a>
+<a href="https://sandrineanne.github.io/mettre-a-jour/#achat-juste"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="205" alt="Mettre à jour, pas à pas, sans rien casser"></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=achat-juste"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="205" alt="Poser une question sur une carte postale"></a>
+</p>
+
+<p align="center"><b>Première visite ici ?</b> Rien à comprendre, rien à casser, pas de compte à créer. <a href="https://sandrineanne.github.io/premiere-visite/">GitHub, en deux minutes</a></p>
+
 **Refaire le toit de l'école, changer le photocopieur, choisir un traiteur pour la cantine : une petite commune achète sans service des marchés.** Cet outil dit quelle démarche suivre et écrit les documents. Il aide à comparer les offres, à décider, puis à suivre le contrat jusqu'à la fin des garanties.
 
 Gratuit, libre, sans compte. Il fonctionne sur l'ordinateur : **rien n'est envoyé, rien n'est gardé.**
 
 ### [➜ Ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [➜ Le découvrir en images](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html) · [➜ Voir le film, 1 min 42](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film)
 
-> ### Première visite sur GitHub ?
-> Ce site est fait pour les informaticiens. Il n'y a rien à y comprendre, et rien à casser.
->
-> **[Ouvrir directement l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/)**, puis cliquer sur « Essayer avec un exemple inventé ».
+> **Pour commencer** : [ouvrir l'outil](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/), puis cliquer sur « Essayer avec un exemple inventé ».
 
 **Sur cette page :** [les parcours en images](#les-parcours-en-images) · [une phrase suffit](#une-phrase-suffit) · [trois gestes](#trois-gestes-pour-commencer) · [remplir les cases](#quoi-écrire-dans-les-cases-) · [un problème ?](#quelque-chose-coince-) · [quand commencer](#quand-commencer-) · [après la signature](#une-fois-le-contrat-signé) · [les achats de l'année](#les-achats-de-lannée) · [devis ou consultation](#devis-ou-consultation-) · [ce que les autres ont payé](#combien-les-autres-ont-ils-payé-) · [le poids du prix](#quel-poids-donner-au-prix-) · [comparer les offres](#comparer-les-offres-reçues) · [et l'IA](#et-lia-) · [les règles à retenir](#trois-règles-à-retenir) · [l'installer](#linstaller) · [questions](#questions-fréquentes) · [d'où viennent les données](#doù-viennent-les-données)
 
