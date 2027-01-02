@@ -2,6 +2,14 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.7] — 2027-01-02
+### Ajouté
+- **Ce qui est déjà dépensé se reprend d'un clic.** Le fichier « Achats de l'année » est ouvert ? En préparant un achat, l'outil montre les totaux déjà notés : « Mobilier, 25 000 € ». Un clic remplit « Achats liés », et la démarche suit. L'agent dit si c'est le même besoin. Sans fichier ouvert, rien ne change. Idée venue d'un commentaire public.
+- Une fois l'achat ajouté à la liste de l'année, il rejoint tout seul le groupe choisi.
+- « À regrouper avec » accepte aussi un numéro de nomenclature, pour les collectivités qui en ont une.
+### Corrigé
+- Un achat déjà compté dans la liste de l'année n'est plus proposé une seconde fois parmi les achats publiés.
+
 ## [0.8.6] — 2027-01-02
 ### Ajouté
 - **Sous le montant, ce qu'on oublie souvent de compter.** Pour des travaux : les options, et le matériel fourni à l'entreprise. Pour le reste : les options, et les achats semblables des autres services. Le calcul ne change pas ; l'article R. 2121-2 du code de la commande publique s'ouvre d'un clic.

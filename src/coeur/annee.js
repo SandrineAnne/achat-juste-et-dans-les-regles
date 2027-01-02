@@ -1,4 +1,4 @@
-/* Achat juste — les achats de l'année : regrouper, comparer au seuil, voir les fins de contrat (RG-54, RG-55). */
+/* Achat juste — les achats de l'année : regrouper, comparer au seuil, voir les fins de contrat (RG-54, RG-55, RG-100). */
 (function (racine) {
   'use strict';
   const nodeReq = typeof require === 'function' && typeof module !== 'undefined';
@@ -32,6 +32,24 @@
       return { ...g, seuil: s ? s.montant : null, source: s ? s.source : '', reste, part: s ? g.total / s.montant * 100 : null, etat: !s ? 'inconnu' : g.total >= s.montant ? (g.achats.every(x => x.concurrence === 'oui') ? 'couvert' : 'depasse') : g.total >= s.montant * 0.8 ? 'proche' : 'sous' };
     }).sort((a, b) => (b.part || 0) - (a.part || 0) || b.total - a.total);
   }
+  /* RG-100 : ce que le fichier de l'année sait déjà, pour remplir « Achats liés ». Travaux : l'opération entière, toutes années (R. 2121-5). Le reste : l'année de l'achat préparé (R. 2121-7).
+     L'outil propose des totaux ; l'agent dit si c'est le même besoin. L'achat préparé, s'il est déjà dans la liste, ne se compte pas deux fois. */
+  const sorteDe = n => (n === 'travaux' ? 'travaux' : 'fournitures'), cleDe = x => sorteDe(x.nature) + '|' + (x.groupe.trim() ? plie(x.groupe) : 'seul|' + plie(x.objet) + '|' + x.date + '|' + x.montant), singulier = m => plie(m).replace(/[sx]$/, '');
+  function semblables(achats, a, suivi, mots) {
+    if (!NATURES.includes(a.nature) || !D.bonne(a.date)) return [];
+    const sorte = sorteDe(a.nature), annee = a.date.slice(0, 4), s = suivi || {}, cherches = (mots || []).map(singulier).filter(Boolean), m = new Map();
+    const lui = x => plie(x.objet) === plie(a.objet) && (x.date + '|' + x.montant === a.ajoute || ([a.date, s.notification].includes(x.date) && [Number(a.montant), Number(s.montant)].includes(x.montant)));
+    for (const x of achats) {
+      const nom = x.groupe.trim(), an = x.date.slice(0, 4);
+      if (!x.nature || sorteDe(x.nature) !== sorte || !(x.montant > 0) || !an || lui(x) || (an !== annee && !(sorte === 'travaux' && nom))) continue;
+      const cle = cleDe(x); if (!m.has(cle)) m.set(cle, { cle, nom: nom || x.objet, sansGroupe: !nom, achats: [], total: 0, depuis: an, proche: false });
+      const g = m.get(cle); g.achats.push(x); g.total = arrondi(g.total + x.montant); if (an < g.depuis) g.depuis = an;
+      if (plie(nom + ' ' + x.objet).split(' ').some(t => cherches.includes(singulier(t)))) g.proche = true;
+    }
+    return [...m.values()].map(g => ({ ...g, depuis: g.depuis < annee ? g.depuis : '' })).sort((x, y) => y.proche - x.proche || y.total - x.total);
+  }
+  // Le nom du groupe choisi, pour ranger l'achat signé au même endroit. Un achat sans groupe n'en a pas.
+  const nomGroupe = (achats, cle) => { const x = cle && achats.find(y => y.nature && y.groupe.trim() && cleDe(y) === cle); return x ? x.groupe.trim() : ''; };
   // « avance » : combien de mois avant la fin l'agent veut commencer à préparer la suite. Aucun texte ne le fixe.
   function fins(achats, aujourdhui) {
     return achats.filter(x => x.fin && x.fin >= D.plusMois(aujourdhui, -1)).map(x => { const preparer = x.avance ? D.plusMois(x.fin, -x.avance) : ''; return { ...x, preparer, jours: D.ecart(aujourdhui, x.fin), etat: x.fin < aujourdhui ? 'fini' : preparer && preparer <= aujourdhui ? 'maintenant' : 'plus-tard' }; }).sort((a, b) => a.fin.localeCompare(b.fin));
@@ -50,7 +68,7 @@
     if (!x || x.format !== 'achat-juste-annee' || !Array.isArray(x.achats)) return null;
     return { annee: /^\d{4}$/.test(String(x.annee)) ? String(x.annee) : '', acheteurId: String(x.acheteurId || '').slice(0, 20), achats: x.achats.slice(0, 2000).map(propre) };
   }
-  const api = { NATURES, propre, groupes, fins, aPublier, csv, lire };
+  const api = { NATURES, propre, groupes, semblables, nomGroupe, fins, aPublier, csv, lire };
   racine.AJ = Object.assign(racine.AJ || {}, { annee: api });
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

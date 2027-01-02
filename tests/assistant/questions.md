@@ -1,6 +1,6 @@
 # Questions d'essai de l'assistant — Achat juste
 
-Version documentée : 0.8.6
+Version documentée : 0.8.7
 
 Une ligne par question, écrite comme un agent la taperait, puis le début du titre de la réponse attendue. Questions écrites par nous : à remplacer par celles des communes pendant les essais.
 
@@ -78,3 +78,5 @@ Une ligne par question, écrite comme un agent la taperait, puis le début du ti
 - le conseil de l'outil n'est pas suivi → À quoi sert la trace du choix
 - je peux jeter un vieux dossier de marché → Combien de temps garder le dossier
 - archiver le marché → Combien de temps garder le dossier
+- où mettre ma ligne de nomenclature → Comment suivre les achats de l’année
+- combien on a déjà dépensé cette année → Comment suivre les achats de l’année

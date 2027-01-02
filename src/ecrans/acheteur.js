@@ -129,7 +129,7 @@ function blocComparables(apres) {
 }
 function avisDejaAchete() {
   const a = etat.achat, x = acheteurChoisi(); if (!x || !a.cpv || !a.date) return null;
-  const depuis = String(Number(a.date.slice(0, 4)) - 1) + a.date.slice(4), r = AJ.ref.dejaAchetes(x, a.cpv, depuis); if (!r.length) return null;
+  const depuis = String(Number(a.date.slice(0, 4)) - 1) + a.date.slice(4), vus = achatsLies().flatMap(g => g.achats), r = AJ.ref.dejaAchetes(x, a.cpv, depuis).filter(k => !vus.some(v => v.date === k.date && v.montant === k.montant)); if (!r.length) return null;
   return el('div', { class: 'info' }, el('p', {}, el('strong', {}, r.length > 1 ? r.length + ' achats de la même famille déjà publiés depuis un an.' : 'Un achat de la même famille déjà publié depuis un an.'), ' S’ils répondent au même besoin ou à la même opération, ajoutez-les dans « Achats liés ». ', refBouton('R. 2121-4')), el('ul', {}, r.slice(0, 5).map(k => el('li', {}, AJ.trames.euros(k.montant) + ', ' + AJ.trames.dateFr(k.date) + ' : ' + k.objet))));
 }
 

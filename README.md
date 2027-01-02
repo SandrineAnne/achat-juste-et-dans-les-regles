@@ -233,6 +233,11 @@ Elle rappelle aussi combien de temps garder le dossier. Cette page aide à expli
 - **Regrouper** ce qui se ressemble, et voir ce qui reste avant le seuil.
 - **Reprendre d'un clic** les achats que la collectivité a déjà publiés.
 - **Voir venir les fins de contrat**, et calculer quand lancer le suivant.
+- **Préparer un achat sans refaire l'addition.** Si la liste est ouverte, l'outil montre ce qui est déjà dépensé. Un clic, et la bonne démarche s'affiche.
+
+![Pourquoi ce total change tout. Du mobilier à 40 000 euros : seul, des devis suffisent. Avec 25 000 euros de mobilier déjà achetés dans l'année, le total fait 65 000 euros, au-dessus du seuil de 60 000 euros : il faut une consultation.](images/22-deja-depense.webp)
+
+**Une nomenclature d'achats ?** Elle n'est pas demandée. Un nom simple suffit : « Mobilier », « Espaces verts ». Un numéro de ligne convient aussi.
 
 La liste se garde dans un petit fichier, à enregistrer sur l'ordinateur.
 
