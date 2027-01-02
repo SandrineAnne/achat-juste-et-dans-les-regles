@@ -1,6 +1,6 @@
 # Composants — Achat juste
 
-Version documentée : 0.8.4
+Version documentée : 0.8.6
 
 | Composant | Version | Rôle et licence | Fin de support | Source vérifiée |
 |---|---|---|---|---|

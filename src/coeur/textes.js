@@ -436,6 +436,15 @@
   "nota": ""
  },
  {
+  "ref": "R. 2121-2",
+  "code": "Code de la commande publique",
+  "id": "LEGIARTI000037730907",
+  "depuis": "2019-04-01",
+  "lien": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730907/2019-04-01",
+  "texte": "Lorsqu'un acheteur est composé d'unités opérationnelles distinctes, la valeur totale estimée des marchés passés pour les besoins des différentes unités opérationnelles est prise en compte. Toutefois, lorsqu'une unité opérationnelle est responsable de manière autonome de ses marchés ou de certaines catégories d'entre eux, la valeur du besoin peut être estimée au niveau de l'unité en question.",
+  "nota": ""
+ },
+ {
   "ref": "R. 2121-3",
   "code": "Code de la commande publique",
   "id": "LEGIARTI000037730905",

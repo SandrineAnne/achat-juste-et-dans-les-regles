@@ -315,3 +315,5 @@ La délibération du département ou de la région tendant à attribuer une subv
 L'acheteur conserve les candidatures et les offres ainsi que les documents relatifs à la procédure de passation pendant une période minimale de cinq ans à compter de la date de signature du marché.
 @@ CCP|R2184-13|LEGIARTI000037729921|2019-04-01
 L'acheteur conserve les pièces constitutives du marché pendant une durée minimale de cinq ans pour les marchés de fournitures ou de services et de dix ans pour les marchés de travaux, de maîtrise d'œuvre ou de contrôle technique à compter de la fin de l'exécution du marché.
+@@ CCP|R2121-2|LEGIARTI000037730907|2019-04-01
+Lorsqu'un acheteur est composé d'unités opérationnelles distinctes, la valeur totale estimée des marchés passés pour les besoins des différentes unités opérationnelles est prise en compte. Toutefois, lorsqu'une unité opérationnelle est responsable de manière autonome de ses marchés ou de certaines catégories d'entre eux, la valeur du besoin peut être estimée au niveau de l'unité en question.
