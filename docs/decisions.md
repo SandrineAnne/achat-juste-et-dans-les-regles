@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.8.6
+Version documentée : 0.8.7
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -74,3 +74,5 @@ Version documentée : 0.8.6
 | 27/12/2026 | « Écrit par la commune » plutôt que « Estimation justifiée » | L'outil ne sait pas si une justification est bonne. Il ne doit pas le laisser croire |
 | 29/12/2026 | Contrôle technique : une alerte, pas un modèle de contrat | Aucun document de l'outil ne cite l'ancien cahier. Le risque vient d'un ancien contrat recopié. Le décret était paru la veille du début de la surveillance automatique ; le Journal officiel du 1er au 29 décembre a été relu par titre, rien d'autre ne manquait |
 | 02/01/2027 | Calcul du total : une phrase de rappel, pas de nouveaux champs | Le calcul était juste. Oublier une option ou un autre service fait sous-estimer l'achat. Restent de côté, car sans risque : la dispense des petits lots de fournitures et de services (R. 2122-8), et le maximum des accords-cadres (R. 2121-8) |
+| 02/01/2027 | Achats de l'année : un total proposé, pas de nomenclature imposée | Un acheteur a rappelé que 40 000 € se traitent autrement selon ce qui est déjà dépensé sur la ligne. C'est exact. Mais Bercy écrit qu'une nomenclature n'a pas de valeur juridique, même si elle sert de référence (fiche du 16 juin 2023 sur les livres, point 3.1) : en exiger une compliquerait l'achat des petites communes. Un nom de groupe suffit, un numéro de ligne convient aussi |
+| 02/01/2027 | Fournitures et services : l'année de la date de lancement, pas les douze mois glissants | R. 2121-7 permet les deux. Douze mois glissants compteraient deux fois un achat qui revient chaque année |
