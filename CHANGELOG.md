@@ -2,6 +2,10 @@
 
 Une entrée par version livrée, en langage métier : ce que l'agent verra de nouveau.
 
+## [0.8.6] — 2027-01-02
+### Ajouté
+- **Sous le montant, ce qu'on oublie souvent de compter.** Pour des travaux : les options, et le matériel fourni à l'entreprise. Pour le reste : les options, et les achats semblables des autres services. Le calcul ne change pas ; l'article R. 2121-2 du code de la commande publique s'ouvre d'un clic.
+
 ## [0.8.5] — 2026-12-31
 ### Ajouté
 - **Mettre à jour sans crainte** : un lien en bas de l'outil dit si le fichier téléchargé est à jour, et une page explique comment le remplacer, pas à pas, sans perdre son travail. Rien ne part tout seul : il faut cliquer.

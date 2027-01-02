@@ -1,6 +1,6 @@
 # Décisions techniques — Achat juste
 
-Version documentée : 0.8.4
+Version documentée : 0.8.6
 
 | Date | Décision | Raison |
 |---|---|---|
@@ -73,3 +73,4 @@ Version documentée : 0.8.4
 | 27/12/2026 | Seuil proche : une règle pour les travaux, une autre pour le reste | L'opération de travaux (R. 2121-5) et les achats homogènes (R. 2121-6) ne se comptent pas pareil. Le premier jet citait un seul article pour les deux |
 | 27/12/2026 | « Écrit par la commune » plutôt que « Estimation justifiée » | L'outil ne sait pas si une justification est bonne. Il ne doit pas le laisser croire |
 | 29/12/2026 | Contrôle technique : une alerte, pas un modèle de contrat | Aucun document de l'outil ne cite l'ancien cahier. Le risque vient d'un ancien contrat recopié. Le décret était paru la veille du début de la surveillance automatique ; le Journal officiel du 1er au 29 décembre a été relu par titre, rien d'autre ne manquait |
+| 02/01/2027 | Calcul du total : une phrase de rappel, pas de nouveaux champs | Le calcul était juste. Oublier une option ou un autre service fait sous-estimer l'achat. Restent de côté, car sans risque : la dispense des petits lots de fournitures et de services (R. 2122-8), et le maximum des accords-cadres (R. 2121-8) |

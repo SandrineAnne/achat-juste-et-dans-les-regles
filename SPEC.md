@@ -138,6 +138,7 @@ Comparer, masquer, remettre les noms :
 - RG-96 — Un document ne dit jamais « sans IA » ni « sans note » par défaut : il dit si une IA a aidé, laquelle, et si la note de prix a été calculée.
 - RG-97 — La trace rappelle deux durées de conservation, avec deux points de départ : offres et procédure (R. 2184-12), contrat et ses pièces (R. 2184-13). Ensuite, l'accord des archives est nécessaire (R. 212-14 du code du patrimoine).
 - RG-98 — Contrôle technique d'une construction : l'outil dit que le cahier technique (CCTG) de 1999 est abrogé depuis le 23 décembre 2026 (décret n° 2026-1216) et signale un texte recopié qui y renvoie. Rien pour un véhicule, un ascenseur ou une vérification périodique, ni pour une consultation lancée avant cette date (article 2).
+- RG-99 — Sous le montant, l'outil rappelle ce qui s'ajoute au total : options (R. 2121-1) ; pour des travaux, matériel fourni à l'entreprise (R. 2121-5) ; pour le reste, achats semblables des autres services, sauf service autonome (R. 2121-2). Il rappelle, il n'additionne pas à la place de l'agent.
 
 ## 5. Données et logiciels en jeu
 - Entrées : ZIP, PDF, Word (.docx), texte ; fichier de travail .json produit par l'outil
@@ -197,6 +198,7 @@ L'aide par IA envoie des offres masquées hors de l'ordinateur, par la main de l
 - CA-36 (RG-96) — Aucune IA utilisée : la note de choix n'en parle pas, et la trace dit qu'aucune proposition n'a été reprise.
 - CA-37 (RG-25) — Formule de prix annoncée : la note communicable masque le prix des entreprises non retenues. Sans points sur le prix, il reste visible.
 - CA-38 (RG-98) — « Contrôle technique pour l'extension de l'école » : l'alerte s'affiche. « Contrôle technique du camion » : rien.
+- CA-39 (RG-99) — Travaux : la phrase parle du matériel fourni, pas des autres services. Fournitures : l'inverse. Nature non choisie : pas de phrase.
 
 ## 9. Hors périmètre
 Procédures formalisées, maîtrise d'œuvre, documents propres aux achats innovants, aux petits lots dispensés et aux entités adjudicatrices (eau, énergie, transports : l'outil les signale), collectivités d'outre-mer ayant leurs propres règles d'achat, recherche d'une adresse de rue, publication des avis, signature électronique, calcul des intérêts de retard, révision des prix, accord-cadre, plusieurs lots dans un même travail, lecture optique des scans, notation automatique.
